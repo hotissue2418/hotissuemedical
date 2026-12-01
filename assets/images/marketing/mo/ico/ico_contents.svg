@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon">
+<g id="Vector">
+<path d="M2 5C2 4.44772 1.55228 4 1 4C0.447715 4 0 4.44772 0 5C0 5.55228 0.447715 6 1 6C1.55228 6 2 5.55228 2 5Z" fill="white"/>
+<path d="M2 10C2 9.44772 1.55228 9 1 9C0.447715 9 0 9.44772 0 10C0 10.5523 0.447715 11 1 11C1.55228 11 2 10.5523 2 10Z" fill="white"/>
+<path d="M2 15C2 14.4477 1.55228 14 1 14C0.447715 14 0 14.4477 0 15C0 15.5523 0.447715 16 1 16C1.55228 16 2 15.5523 2 15Z" fill="white"/>
+<path d="M20 5.75H4V4.25H20V5.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+<path d="M20 10.75H4V9.25H20V10.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+<path d="M20 15.75H4V14.25H20V15.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+</g>
+</svg>

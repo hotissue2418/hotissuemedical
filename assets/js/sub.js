@@ -558,19 +558,21 @@ function strengthTouchAction(){
 
 /* .article-control (marketing_01): 스크롤 위치에 맞춰 목차 활성(.on)·쪽수·읽기 진행률을 갱신, 목차를 누르면 해당 ISSUE 로 이동
    - 활성 기준선: 화면 높이의 40% 지점을 지난 마지막 ISSUE
-   - 진행률: 본문 시작이 화면 맨 위에 닿을 때 0%, 본문 끝이 화면 맨 아래에 닿을 때 100% */
+   - 진행률: 본문 시작이 화면 맨 위에 닿을 때 0%, 본문 끝이 화면 맨 아래에 닿을 때 100%
+   - 1279px 이하: 화면 하단 고정 바, .btn-contents 로 목록을 펼치고(.open) dim·목차 클릭·Esc 로 닫음 */
 function articleControlAction(){
     const $control = $(".article-control"),
         $cont = $(".article-cont"),
         $issues = $(".sect-issue"),
-        $list = $control.find(".contents-list"),
+        $btn = $control.find(".btn-contents"),
         $items = $control.find(".contents-item"),
         $page = $control.find(".page-now"),
         $per = $control.find(".reading-tit .per"),
         $progress = $control.find(".reading-bar"),
         $bar = $progress.find(".bar"),
         mq = window.matchMedia("(max-width:1279px)");
-    let nowIndex = 0;
+    let nowIndex = 0,
+        btnRotate = 180;
 
     if(!$control.length) return;
 
@@ -591,9 +593,17 @@ function articleControlAction(){
         $items.removeClass("on").find("a").removeAttr("aria-current");
         $item.addClass("on").find("a").attr("aria-current", "true");
         $page.text("0" + (index + 1));
+    }
 
-        /* 1279px 이하 가로 탭: 활성 항목을 가운데로 (.contents-list 가 position:relative 라 offsetLeft 는 목록 기준) */
-        if(mq.matches) $list.stop().animate({scrollLeft:$item[0].offsetLeft - ($list.width() - $item.width()) / 2}, 300);
+    /* 1279px 이하 하단 바: 목록 펼침(.open) / 닫힘
+       - 버튼은 열릴 때·닫힐 때 모두 시계 방향으로 180도씩 더 돎 (--rot 누적) */
+    function listToggle(isOpen){
+        if(isOpen === $control.hasClass("open")) return;
+
+        btnRotate += 180;
+        $btn.css("--rot", btnRotate + "deg");
+        $control.toggleClass("open", isOpen);
+        $btn.attr({"aria-expanded":isOpen, "aria-label":isOpen ? "목차 닫기" : "목차 열기"});
     }
 
     function controlUpdate(){
@@ -614,13 +624,25 @@ function articleControlAction(){
     }
 
     $(".contents-link, .insights-link").on("click", function(e){
-        const $target = $($(this).attr("href")),
-            gap = mq.matches ? $control.outerHeight() + 30 : 100;
+        const $target = $($(this).attr("href"));
 
         if(!$target.length) return;
 
         e.preventDefault();
-        scrollMove(Math.round($target.find(".issue-tit-area").offset().top - gap), 1);
+        listToggle(false);
+        scrollMove(Math.round($target.find(".issue-tit-area").offset().top - 100), 1);
+    });
+
+    $btn.on("click", function(){
+        listToggle(!$control.hasClass("open"));
+    });
+
+    $control.find(".article-dim").on("click", function(){
+        listToggle(false);
+    });
+
+    $(document).on("keydown", function(e){
+        if(e.key === "Escape" && $control.hasClass("open")) listToggle(false);
     });
 
     $(".btn-article-top").on("click", function(){
@@ -630,6 +652,7 @@ function articleControlAction(){
     $(window).on("scroll resize load", controlUpdate);
     mq.addEventListener("change", function(){
         nowIndex = -1;
+        listToggle(false);
         controlUpdate();
     });
     controlUpdate();
