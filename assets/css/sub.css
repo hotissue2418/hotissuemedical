@@ -840,6 +840,7 @@
 @media (hover:hover) and (min-width:1280px) {
 	.contents-link:hover,
 	.insights-link:hover {color:var(--font-color-black);}
+	.insights-link:hover .txt {text-decoration-color:var(--color-black);}
 	.btn-article-top:hover img {transform:translateY(-4px);}
 }
 .reading-area {display:flex; flex-direction:column; gap:calc(15 * var(--px)); padding:calc(25 * var(--px)) calc(20 * var(--px)); background-color:var(--color-black); color:var(--font-color-white);}
@@ -862,6 +863,7 @@
 .insights-list {display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); row-gap:calc(10 * var(--px));}
 .insights-link {display:flex; align-items:center; gap:16px; min-height:calc(40 * var(--px)); padding:calc(10 * var(--px)) 0; color:var(--font-color-on-dark-primary); font-size:max(14px, calc(16 * var(--px))); letter-spacing:-0.05em; line-height:1.5; transition:color 0.3s ease;}
 .insights-link .num {flex-shrink:0; width:25px; color:var(--font-color-black); font-family:var(--font-family-bebas); font-size:max(22px, calc(28 * var(--px))); letter-spacing:-0.01em;}
+.insights-link .txt {text-decoration:underline 1px; text-decoration-color:transparent; text-underline-offset:4px; transition:text-decoration-color 0.3s ease;}	/* 밑줄은 hover 시 투명 → 검정으로 fade */
 
 /* issue: 본문 간격 기본 50, 예외만 따로 지정 */
 .sect-issue {margin-top:calc(150 * var(--px)); padding-top:calc(80 * var(--px)); border-top:1px solid var(--color-black);}
