@@ -959,6 +959,50 @@
 .btn-article-top {display:flex; align-items:flex-end; gap:10px; padding:10px 0; background:none; color:var(--font-color-black); font-family:inherit; letter-spacing:inherit; line-height:inherit;}
 .btn-article-top img {display:block; transition:transform 0.3s ease;}
 
+/* =========================================================
+   marketing_02 (병원마케팅, html/marketing_02.html) — figma-values-medical-marketing-pc.md 기준
+   marketing_01 구조·클래스를 그대로 쓰고, 다른 점과 새 컴포넌트만 .medical-marketing 아래에 추가
+   1279px 이하는 marketing_01 반응형을 따름 — 파일 하단 responsive 블록
+   ========================================================= */
+.medical-marketing .medical-visual-area .sub {font-weight:500;}
+.medical-marketing .sect-issue-03 {padding-bottom:calc(150 * var(--px)); border-bottom:1px solid var(--color-black);}
+@media screen and (min-width:1280px) {
+	.medical-marketing .medical-visual-area .line-02 {justify-self:end; margin-left:0;}	/* MARKETING 오른쪽 끝 = 영역 오른쪽 끝(병원광고와 같음) */
+	.medical-marketing .sect-issue-01 .issue-quote {color:var(--font-color-black);}
+}
+.issue-img-detail {aspect-ratio:1060 / 711;}
+.issue-img-wide {aspect-ratio:1060 / 450;}
+.sect-issue > .issue-img-detail + * {margin-top:calc(60 * var(--px));}	/* 시안: 이 이미지 뒤만 60 */
+
+/* 선 박스: 아래 선(기본) / 위아래 선 + 문단 2개 / 위 선만 */
+.issue-box {padding:calc(30 * var(--px)) 0; border-bottom:1px solid var(--border-color-on-light-primary);}
+.issue-box-full {display:flex; flex-direction:column; gap:calc(50 * var(--px)); padding:calc(50 * var(--px)) 0; border-top:1px solid var(--border-color-on-light-primary);}
+.issue-box-top {padding:calc(50 * var(--px)) 0 0; border-top:1px solid var(--border-color-on-light-primary); border-bottom:0;}
+
+/* research: CMI RESEARCH 통계 박스 + 설명 박스 + 출처 */
+.research-area {padding:calc(40 * var(--px)) 0 calc(10 * var(--px)); border-top:1px solid var(--color-black); border-bottom:1px solid var(--color-black);}
+.research-list {display:flex; align-items:flex-end; justify-content:space-between; margin-top:calc(20 * var(--px)); padding:calc(30 * var(--px)) 0;}
+.research-item {display:flex; flex-direction:column; gap:calc(40 * var(--px)); width:calc(285 * var(--px));}
+.research-item + .research-item {width:calc(420 * var(--px)); padding-left:calc(40 * var(--px)); border-left:1px solid var(--border-color-on-light-primary);}
+.research-item .per {display:flex; align-items:flex-start; font-family:var(--font-family-bebas); letter-spacing:-0.01em; line-height:1;}
+.research-item .per .num {font-size:calc(140 * var(--px));}
+.research-item .per .unit {font-size:calc(80 * var(--px));}
+.research-item + .research-item .per {color:var(--font-color-on-dark-primary);}
+.research-item + .research-item .per .num {font-size:calc(100 * var(--px));}
+.research-item + .research-item .per .unit {font-size:calc(60 * var(--px));}
+.research-item .txt {font-size:max(14px, calc(16 * var(--px))); letter-spacing:-0.05em; line-height:1.5;}
+.research-wrap .survey-txt {margin-top:calc(30 * var(--px));}
+.source-link {margin-left:4px; font-size:max(11px, calc(12 * var(--px))); text-decoration:underline; text-underline-offset:3px;}
+
+/* compare: MESSAGE / DELIVERY 2칸 */
+.compare-area {display:flex; padding:calc(40 * var(--px)) 0; border-top:1px solid var(--color-black); border-bottom:1px solid var(--color-black);}
+.compare-item {display:flex; flex:1 0 0; flex-direction:column; gap:calc(40 * var(--px)); min-width:0; padding-right:calc(30 * var(--px));}
+.compare-item + .compare-item {padding:0 0 0 calc(30 * var(--px)); border-left:1px solid var(--border-color-on-light-primary);}
+.compare-item .label {font-family:var(--font-family-bebas); font-size:max(28px, calc(40 * var(--px))); letter-spacing:-0.01em; line-height:1;}
+.compare-item .txt-area {display:flex; flex-direction:column; gap:calc(20 * var(--px));}
+.compare-item .sub {color:var(--font-color-on-dark-primary); font-size:max(12px, calc(14 * var(--px))); letter-spacing:-0.05em; line-height:1.5;}
+.compare-item .tit {font-size:max(20px, calc(32 * var(--px))); font-weight:600; letter-spacing:-0.05em; line-height:1.3125;}
+
 /* responsive: 태블릿·모바일 (1279px 이하) — figma-values-medical-ads-mo.md (MO 390 시안) 기준
    태블릿(768~1279)은 시안 없음 → MO 구조 그대로, 본문만 최대 1024 가운데 정렬
    목차는 화면 하단 고정 바(진행 막대 + 펼침 목록 + CONTENTS 바), 채널 표는 매체별 카드 7개 */
@@ -1157,4 +1201,36 @@
 	/* article end */
 	.article-end {margin-top:10px; font-size:18px; line-height:1.6667;}
 	.btn-article-top {gap:5px;}
+
+	/* marketing_02 (병원마케팅): 시안 없음 → marketing_01 모바일 규칙에 맞춰 정함 */
+	.medical-marketing .sect-issue-03 {padding-bottom:150px;}
+	.issue-img-detail {aspect-ratio:1060 / 711;}	/* 글자가 든 이미지라 잘리지 않게 PC 비율 유지 */
+	.issue-img-wide {aspect-ratio:1060 / 450;}
+	.sect-issue > .issue-img-detail + * {margin-top:50px;}
+	.issue-box {padding:20px 0;}
+	.issue-box-full {gap:30px; padding:40px 0;}
+	.issue-box-top {padding:40px 0 0;}
+
+	/* research: 29% / 58% 2칸 가로 (compare-area 와 같은 방식) */
+	.research-area {padding:30px 0 10px;}
+	.research-list {margin-top:10px; padding:20px 0;}
+	.research-item,
+	.research-item + .research-item {flex:1 0 0; gap:25px; width:auto; min-width:0;}
+	.research-item {padding-right:15px;}
+	.research-item + .research-item {padding:0 0 0 15px;}
+	.research-item .per .num {font-size:90px;}
+	.research-item .per .unit {font-size:50px;}
+	.research-item + .research-item .per .num {font-size:70px;}
+	.research-item + .research-item .per .unit {font-size:40px;}
+	.research-item .txt {font-size:13px; line-height:1.5385;}
+	.research-wrap .survey-txt {margin-top:20px;}
+	.source-link {font-size:11px;}
+
+	/* compare: 2칸 유지 */
+	.compare-area {padding:30px 0;}
+	.compare-item {gap:25px; padding-right:15px;}
+	.compare-item + .compare-item {padding-left:15px;}
+	.compare-item .label {font-size:28px;}
+	.compare-item .sub {font-size:12px;}
+	.compare-item .tit {margin-top:5px; font-size:18px; line-height:1.4444;}
 }
