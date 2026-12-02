@@ -783,27 +783,31 @@
 .btn-contents,
 .article-dim {display:none;}
 
-/* sect-medical-visual: 1620x594 영역을 grid 1칸에 겹치고 margin 으로 배치, 값은 --g 기준 */
-.sect-medical-visual {padding-top:calc(160 * var(--px));}
+/* sect-medical-visual: 1620x643 영역을 grid 1칸에 겹치고 margin 으로 배치, 값은 --g 기준 — figma-values-medical-ads-visual.md
+   padding-top 없음, 영역과 아래 선 사이 간격 없음
+   최소 높이 = 화면 높이. 남는 공간은 영역 위아래로 똑같이 나뉨(세로 중앙), 아래 선은 섹션 맨 아래 */
+.sect-medical-visual {display:flex; flex-direction:column; min-height:100vh; min-height:100svh;}
+.sect-medical-visual .inner-wide {display:flex; flex-direction:column; flex-grow:1; width:100%;}
 .sect-medical-visual .inner-wide::after {height:1px; background-color:var(--color-black);}
-.medical-visual-area {--g:var(--px); display:grid; grid-template-columns:100%; grid-template-rows:100%; align-items:start; justify-items:start; height:calc(594 * var(--g)); margin-bottom:calc(120 * var(--px));}
+/* 영역 최소 높이 = 화면 높이. 배치 칸(643)은 1줄 grid 트랙으로 두고 align-content 로 세로 가운데 */
+.medical-visual-area {--g:var(--px); display:grid; grid-template-columns:100%; grid-template-rows:calc(643 * var(--g)); align-content:center; align-items:start; justify-items:start; min-height:100vh; min-height:100svh; margin:auto 0;}
 .medical-visual-area > *,
 .medical-visual-area .tit > * {grid-area:1 / 1;}
-.medical-visual-area .focus-frame {--corner:calc(40 * var(--g)); width:calc(940 * var(--g)); height:calc(519 * var(--g)); margin:calc(75 * var(--g)) 0 0 calc(340 * var(--g));}
-.medical-visual-area .img-area {overflow:hidden; transition-property:opacity, filter; width:calc(900 * var(--g)); height:calc(480 * var(--g)); margin:calc(95 * var(--g)) 0 0 calc(360 * var(--g));}
+.medical-visual-area .focus-frame {--corner:calc(40 * var(--g)); width:calc(940 * var(--g)); height:calc(519 * var(--g)); margin:calc(74 * var(--g)) 0 0 calc(340 * var(--g));}
+.medical-visual-area .img-area {overflow:hidden; transition-property:opacity, filter; width:calc(900 * var(--g)); height:calc(480 * var(--g)); margin:calc(94 * var(--g)) 0 0 calc(360 * var(--g));}
 .medical-visual-area .img-area img {display:block; width:100%; height:100%; object-fit:cover; transform:scale(1.2);}
 /* 이미지 천천히 축소: 페이드 인(.on)과 함께 1.2 → 1 */
 .medical-visual-area .img-area.on img {transform:scale(1); transition:transform 6s cubic-bezier(0.25, 0.46, 0.45, 0.94);}
-.medical-visual-area .tit {display:contents; font-family:var(--font-family-bebas); font-size:calc(160 * var(--g)); font-weight:400; letter-spacing:-0.01em; line-height:normal; white-space:nowrap;}
-.medical-visual-area .tit .reveal-mask {z-index:2; height:0.72em; font-size:calc(160 * var(--g));}
-.medical-visual-area .line-01 {margin:calc(14.4 * var(--g)) 0 0;}
-.medical-visual-area .line-02 {margin:calc(424.4 * var(--g)) 0 0 calc(1011 * var(--g));}
-.medical-visual-area .sub {z-index:2; display:flex; flex-direction:column; gap:calc(7 * var(--g)); margin-top:calc(303 * var(--g)); font-size:calc(24 * var(--g)); font-weight:500; letter-spacing:-0.05em; line-height:calc(29 * var(--g)); white-space:nowrap;}
+.medical-visual-area .tit {display:contents; font-family:var(--font-family-bebas); font-size:calc(200 * var(--g)); font-weight:400; letter-spacing:-0.01em; line-height:normal; white-space:nowrap;}
+.medical-visual-area .tit .reveal-mask {z-index:2; height:0.72em; font-size:calc(200 * var(--g));}
+.medical-visual-area .line-01 {margin:0;}
+.medical-visual-area .line-02 {margin:calc(499 * var(--g)) 0 0 calc(861 * var(--g));}
+.medical-visual-area .sub {z-index:2; display:flex; flex-direction:column; gap:calc(7 * var(--g)); margin-top:calc(302 * var(--g)); font-size:calc(24 * var(--g)); font-weight:400; letter-spacing:-0.05em; line-height:calc(29 * var(--g)); white-space:nowrap;}
 /* 등장 순서: MEDICAL → ADVERTISING(0.3s) → 한글 1줄(0.6s) → 한글 2줄(0.75s) */
 .medical-visual-area.reveal-area.on .line-02 .reveal-txt {transition-delay:0.3s;}
 .medical-visual-area.reveal-area.on .sub .reveal-mask .reveal-txt {transition-delay:0.6s;}
 .medical-visual-area.reveal-area.on .sub .reveal-mask:nth-child(2) .reveal-txt {transition-delay:0.75s;}
-.medical-visual-area .arrow {width:calc(19.3287 * var(--g)); margin:calc(314 * var(--g)) 0 0 calc(1601.336 * var(--g)); animation:medicalArrow 1.6s ease-in-out infinite;}
+.medical-visual-area .arrow {width:calc(19.3287 * var(--g)); margin:calc(313 * var(--g)) 0 0 calc(1601.336 * var(--g)); animation:medicalArrow 1.6s ease-in-out infinite;}
 .medical-visual-area .arrow img {display:block; width:100%; height:auto;}
 @keyframes medicalArrow {
 	0%, 100% {transform:translateY(0);}
@@ -960,24 +964,28 @@
 	.medical {padding-bottom:210px; word-break:keep-all;}
 	.medical .inner-wide {padding:0 3.846%;}
 
-	/* visual (390x844): 원점 (15,58), 360x786 + 아래 선 1px. MEDICAL 위·ADVERTISING 아래 여백(77.2)을 빼서 영역 높이 631.6, 안쪽 top 값은 시안 -77.2. sect-company-visual(about) 과 같은 방식
-	   --m 은 폭 기준 최대 2배, 높이 기준은 767px 이하에서만 (파일 하단 767px 블록)
-	   위아래 여백 최소값 = header 높이(58). 화면이 더 높으면 남는 공간은 위아래로 똑같이 나뉨 (세로 중앙)
-	   화면 높이 기준은 하단 고정 목차 바(.contents-area .tit-area 60)를 뺀 값 */
-	.sect-medical-visual {display:flex; flex-direction:column; justify-content:center; min-height:calc(100vh - 60px); min-height:calc(100svh - 60px); padding-top:0; border-bottom:1px solid var(--color-black); container-type:inline-size;}
-	.sect-medical-visual .inner-wide {--m:min(calc(100cqw / 390), 2px); display:flex; flex-direction:column; align-items:center; padding:58px 0;}
+	/* visual (390x636) — figma-values-medical-ads-visual.md 4-2. 원점 (15,58), contents 360x575 + pb 60 + 아래 선 1px
+	   MEDICAL 글자 위(40.1)를 잘라 영역 높이 495.8(MEDICAL 위 ~ ADVERTISING 아래), 안쪽 top 값은 시안 -40.1
+	   위아래 여백 = header 높이(58). --m 은 폭 기준(390) 배율, 최대 2배
+	   최소 높이 = 화면 높이(PC 와 같음), 남는 공간은 위아래로 똑같이 나뉨 */
+	.sect-medical-visual {border-bottom:1px solid var(--color-black); container-type:inline-size;}
+	.sect-medical-visual .inner-wide {--m:min(calc(100cqw / 390), 2px); align-items:center; margin-bottom:60px; padding:58px 0;}
 	.sect-medical-visual .inner-wide::after {display:none;}	/* 아래 선은 섹션 border-bottom 으로 */
-	.medical-visual-area {--g:var(--m); width:calc(360 * var(--g)); height:calc(631.6 * var(--g)); margin:0;}
-	.medical-visual-area .tit .reveal-mask {font-size:calc(80 * var(--g));}
+	.medical-visual-area {--g:var(--m); grid-template-rows:calc(495.8 * var(--g)); width:calc(360 * var(--g)); min-height:0;}	/* PC 의 최소 높이(화면 높이) 해제 */
+	.medical-visual-area .tit .reveal-mask {font-size:calc(90 * var(--g));}
 	.medical-visual-area .line-01 {margin:0;}
-	.medical-visual-area .line-02 {justify-self:end; margin:calc(574 * var(--g)) 0 0;}
-	.medical-visual-area .sub {display:contents; font-size:calc(18 * var(--g)); font-weight:400; line-height:calc(29 * var(--g));}
+	.medical-visual-area .line-02 {justify-self:end; margin:calc(431 * var(--g)) 0 0;}
+	.medical-visual-area .sub {display:contents; font-size:calc(18 * var(--g)); line-height:calc(29 * var(--g));}
 	.medical-visual-area .sub > * {grid-area:1 / 1; z-index:2; height:calc(29 * var(--g));}
-	.medical-visual-area .sub > :first-child {margin-top:calc(66.8 * var(--g));}
-	.medical-visual-area .sub > :last-child {justify-self:end; margin-top:calc(535.8 * var(--g));}
-	.medical-visual-area .focus-frame {--corner:calc(25 * var(--g)); width:calc(290 * var(--g)); height:calc(410 * var(--g)); margin:calc(110.8 * var(--g)) 0 0 calc(35 * var(--g));}
-	.medical-visual-area .img-area {width:calc(260 * var(--g)); height:calc(380 * var(--g)); margin:calc(125.8 * var(--g)) 0 0 calc(50 * var(--g));}
-	.medical-visual-area .arrow {width:calc(9.6644 * var(--g)); margin:calc(305.8 * var(--g)) 0 0 calc(350.668 * var(--g));}
+	.medical-visual-area .sub > :first-child {margin-top:calc(73.9 * var(--g));}
+	.medical-visual-area .sub > :last-child {justify-self:end; margin-top:calc(392.9 * var(--g));}
+	.medical-visual-area .focus-frame {--corner:calc(25 * var(--g)); width:calc(330 * var(--g)); height:calc(250 * var(--g)); margin:calc(122.9 * var(--g)) 0 0 calc(15 * var(--g));}
+	.medical-visual-area .img-area {width:calc(300 * var(--g)); height:calc(220 * var(--g)); margin:calc(137.9 * var(--g)) 0 0 calc(30 * var(--g));}
+	.medical-visual-area .arrow {width:calc(9.6644 * var(--g)); margin:calc(237.9 * var(--g)) 0 0 calc(350.668 * var(--g));}
+	/* 등장 순서 (MO·태블릿): MEDICAL → 한글 1줄(0.3s) → 한글 2줄(0.45s) → ADVERTISING(0.75s) */
+	.medical-visual-area.reveal-area.on .sub .reveal-mask .reveal-txt {transition-delay:0.3s;}
+	.medical-visual-area.reveal-area.on .sub .reveal-mask:nth-child(2) .reveal-txt {transition-delay:0.45s;}
+	.medical-visual-area.reveal-area.on .line-02 .reveal-txt {transition-delay:0.75s;}
 
 	/* article control → 하단 고정 바. 푸터가 보이면 퀵메뉴와 같이 --quick-lift 만큼 올라감 */
 	.article-area {display:block; margin-top:0; padding-bottom:0;}
@@ -1015,8 +1023,9 @@
 	.contents-area .tit {position:relative; padding-left:35px; font-size:30px;}
 	.contents-area .tit::before {content:""; position:absolute; bottom:0; left:0; width:20px; height:20px; background:url("../images/marketing/mo/ico/ico_contents.svg") center/100% no-repeat;}
 	.contents-area .page {gap:4px; margin-left:auto; font-size:14px; letter-spacing:-0.01em;}
-	.btn-contents {display:block; flex-shrink:0; width:30px; height:30px; margin-left:10px; background:url("../images/marketing/mo/ico/ico_chevron_down.svg") center/100% no-repeat; transform:rotate(var(--rot, 180deg)); transition:transform 0.6s ease; will-change:transform;}
-	/* 회전 각도는 sub.js(listToggle)가 --rot 로 180도씩 더해서 열고 닫을 때 모두 시계 방향 */
+	.btn-contents {display:block; flex-shrink:0; width:30px; height:30px; margin-left:10px; background:url("../images/marketing/mo/ico/ico_chevron_down.svg") center/100% no-repeat; transform:rotate(var(--rot, 180deg)); transition:transform 0.4s ease; will-change:transform;}
+	/* 회전 각도는 sub.js(listToggle)가 --rot 로 정함: 열 때 시계 방향, 닫을 때 반시계 방향 */
+	.btn-contents:focus {transition:transform 0.4s ease;}	/* reset.css 의 button:focus {transition:none} 이 클릭(포커스) 순간 회전을 끊어서 다시 지정 */
 
 	/* 하단 바(62) 높이만큼 퀵메뉴를 올림 */
 	.wrapper:has(.article-control) .quick-menu {bottom:calc(127px + var(--quick-lift, 0px));}
@@ -1110,6 +1119,7 @@
 	.channel-table tbody td {text-box-trim:trim-both; text-box-edge:cap alphabetic;}
 	.channel-table tbody th {padding:20px 15px; border-bottom:1px solid var(--color-black); background-color:var(--color-surface-light); font-size:16px; line-height:1.5;}
 	.channel-table tbody td {position:relative; height:auto; padding:20px 15px 20px 135px; border-bottom:1px solid var(--border-color-on-light-primary); font-size:13px; line-height:1.5385;}
+	.channel-table tbody td:last-child {border-bottom:0;}
 	.channel-table tbody td::before {content:attr(data-label); position:absolute; top:0; bottom:0; left:0; display:flex; align-items:center; justify-content:center; width:120px; border-right:1px solid var(--border-color-on-light-primary); color:var(--font-color-on-dark-primary); line-height:1.8462;}
 	.channel-table td br {display:none;}
 	.channel-table .note {color:var(--font-color-on-dark-primary);}
@@ -1145,10 +1155,4 @@
 	/* article end */
 	.article-end {margin-top:10px; font-size:18px; line-height:1.6667;}
 	.btn-article-top {gap:5px;}
-}
-
-/* responsive: 모바일 (767px 이하) */
-@media screen and (max-width:767px) {
-	/* visual: sect-company-visual 과 같이 --m 을 폭 기준(390)과 높이 기준 중 작은 값으로 → 내용 높이(631.6 + 선 1) + 위아래 여백(58x2) + 하단 목차 바(60)가 화면 안에 다 들어옴 */
-	.sect-medical-visual .inner-wide {--m:min(calc(100cqw / 390), calc((100svh - 177px) / 631.6), 2px);}
 }

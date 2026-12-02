@@ -596,11 +596,11 @@ function articleControlAction(){
     }
 
     /* 1279px 이하 하단 바: 목록 펼침(.open) / 닫힘
-       - 버튼은 열릴 때·닫힐 때 모두 시계 방향으로 180도씩 더 돎 (--rot 누적) */
+       - 버튼은 열릴 때 시계 방향(+180), 닫힐 때 반시계 방향(-180)으로 돎 */
     function listToggle(isOpen){
         if(isOpen === $control.hasClass("open")) return;
 
-        btnRotate += 180;
+        btnRotate += isOpen ? 180 : -180;
         $btn.css("--rot", btnRotate + "deg");
         $control.toggleClass("open", isOpen);
         $btn.attr({"aria-expanded":isOpen, "aria-label":isOpen ? "목차 닫기" : "목차 열기"});
