@@ -1319,3 +1319,96 @@
 	.news-cont .tit {font-size:20px; line-height:1.4;}
 	.news-cont .txt {font-size:13px; line-height:1.5385;}
 }
+
+/* =========================================================
+   marketing_04 (피부과마케팅, html/marketing_04.html) — figma-values-marketing04-pc.md 기준
+   marketing_01·02·03 구조·클래스를 그대로 쓰고, 다른 점과 새 컴포넌트(SEARCH 박스)만 추가
+   1279px 이하는 marketing_01 반응형을 따름 — 파일 하단 responsive 블록
+   ========================================================= */
+.medical-derma .medical-visual-area .sub {font-weight:500;}
+.medical-derma .sect-issue-03 {padding-bottom:calc(150 * var(--px)); border-bottom:1px solid var(--color-black);}
+.medical-derma .issue-img-wide {aspect-ratio:1060 / 480;}
+.medical-derma .survey-txt a {text-decoration:underline; text-underline-offset:3px;}
+@media screen and (min-width:1280px) {
+	.medical-derma .medical-visual-area .line-02 {justify-self:end; margin-left:0;}	/* MARKETING 오른쪽 끝 = 영역 오른쪽 끝 */
+	.medical-derma .sect-issue-01 .issue-quote {color:var(--font-color-black);}
+	.medical-derma .compare-area-3 .compare-item .sub {font-size:calc(16 * var(--px));}	/* 시안: 16 / 큰 글 24 */
+	.medical-derma .compare-area-3 .compare-item .tit {font-size:calc(24 * var(--px)); line-height:1.75;}
+}
+.sect-issue > .search-wrap + * {margin-top:calc(80 * var(--px));}	/* 시안: 출처 → 다음 문단 80 */
+
+/* search: SEARCH 타임라인 박스 + 출처 */
+.search-area {padding-top:calc(40 * var(--px)); border-top:1px solid var(--color-black); border-bottom:1px solid var(--color-black);}
+.search-tit {display:flex; align-items:center; gap:8px;}
+.search-tit .sub {font-size:max(16px, calc(20 * var(--px))); font-weight:600; letter-spacing:-0.05em; line-height:1.5;}
+.search-list {margin-top:calc(10 * var(--px));}
+.search-item {display:flex; align-items:flex-start; gap:calc(40 * var(--px)); padding:calc(40 * var(--px)) 0; letter-spacing:-0.05em;}
+.search-item + .search-item {border-top:1px solid var(--border-color-on-light-primary);}
+.search-item .date {flex-shrink:0; width:calc(160 * var(--px)); font-family:var(--font-family-bebas); font-size:calc(60 * var(--px)); letter-spacing:-0.01em; line-height:1;}
+.search-item .txt-area {display:flex; flex:1 0 0; flex-direction:column; gap:calc(20 * var(--px)); min-width:0;}
+.search-item .tit {font-size:max(18px, calc(22 * var(--px))); font-weight:600; line-height:1.5;}
+.search-item .txt {color:var(--font-color-on-dark-primary); font-size:max(14px, calc(16 * var(--px))); line-height:1.5;}
+.search-item .note {color:var(--font-color-on-dark-secondary); font-size:max(12px, calc(14 * var(--px))); line-height:1.5;}
+
+@media screen and (max-width:1279px) {
+	/* marketing_04 (피부과마케팅): 시안 없음 → marketing_01 모바일 규칙에 맞춰 정함 */
+	.medical-derma .sect-issue-03 {padding-bottom:150px;}
+	.medical-derma .issue-img-wide {aspect-ratio:360 / 184;}
+	.sect-issue > .search-wrap + * {margin-top:50px;}
+	.search-area {padding-top:30px;}
+	.search-list {margin-top:0;}
+	.search-item {flex-direction:column; gap:15px; padding:30px 0;}
+	.search-item .date {width:auto; font-size:40px;}
+	.search-item .txt-area {flex:none; gap:10px;}
+	.search-item .tit {font-size:18px;}
+	.search-item .txt {font-size:13px; line-height:1.5385;}
+	.search-item .note {font-size:12px;}
+}
+
+/* =========================================================
+   marketing_05 (치과마케팅, html/marketing_05.html) — figma-values-marketing05-pc.md 기준
+   marketing_01~04 구조·클래스를 그대로 쓰고, 다른 점과 새 컴포넌트(step·keyword 박스)만 추가
+   1279px 이하는 marketing_01 반응형을 따름 — 파일 하단 responsive 블록
+   ========================================================= */
+.medical-dental .medical-visual-area .sub {font-weight:500;}
+.medical-dental .sect-issue-03 {padding-bottom:calc(150 * var(--px)); border-bottom:1px solid var(--color-black);}
+.medical-dental .issue-box-full {border-bottom:0;}	/* 시안: 위 선만 */
+@media screen and (min-width:1280px) {
+	.medical-dental .medical-visual-area .line-02 {justify-self:end; margin-left:0;}	/* MARKETING 오른쪽 끝 = 영역 오른쪽 끝 */
+	.medical-dental .sect-issue-01 .issue-quote {color:var(--font-color-black);}
+	.medical-dental .compare-area-3 .compare-item .sub {font-size:calc(16 * var(--px));}	/* 시안: 16 / 큰 글 24 */
+	.medical-dental .compare-area-3 .compare-item .tit {font-size:calc(24 * var(--px)); line-height:1.75;}
+}
+
+/* step (01 문제 인식 · 02 상황의 접점 · 03 해결 방식) / keyword (COST · SIDE EFFECTS · TIMING): 열 gap 30, 열 오른쪽 선 */
+.step-area,
+.keyword-area {display:flex; gap:calc(30 * var(--px)); padding:calc(40 * var(--px)) 0; border-top:1px solid var(--color-black); border-bottom:1px solid var(--color-black);}
+.step-item,
+.keyword-item {display:flex; flex:1 0 0; flex-direction:column; min-width:0; padding-right:calc(30 * var(--px)); letter-spacing:-0.05em;}
+.step-item:not(:last-child),
+.keyword-item:not(:last-child) {border-right:1px solid var(--border-color-on-light-primary);}
+.step-item {gap:calc(40 * var(--px));}
+.keyword-item {gap:calc(30 * var(--px));}
+.step-item .num {font-family:var(--font-family-bebas); font-size:max(36px, calc(50 * var(--px))); letter-spacing:-0.01em; line-height:1;}
+.step-item .txt-area {display:flex; flex-direction:column; gap:calc(25 * var(--px));}
+.step-item .tit {font-size:max(18px, calc(24 * var(--px))); line-height:1.5;}
+.step-item .sub {color:var(--font-color-on-dark-primary); font-size:max(14px, calc(16 * var(--px))); line-height:1.5;}
+.keyword-item .label {font-family:var(--font-family-bebas); font-size:max(28px, calc(40 * var(--px))); letter-spacing:-0.01em; line-height:1;}
+.keyword-item .tit {font-size:max(18px, calc(24 * var(--px))); font-weight:600; line-height:1.75;}
+
+@media screen and (max-width:1279px) {
+	/* marketing_05 (치과마케팅): 시안 없음 → marketing_01 모바일 규칙에 맞춰 정함 */
+	.medical-dental .sect-issue-03 {padding-bottom:150px;}
+	.step-area,
+	.keyword-area {flex-direction:column; gap:0; padding:5px 0;}
+	.step-item,
+	.keyword-item {gap:15px; padding:25px 0;}
+	.step-item:not(:last-child),
+	.keyword-item:not(:last-child) {border-right:0; border-bottom:1px solid var(--border-color-on-light-primary);}
+	.step-item .num {font-size:36px;}
+	.step-item .txt-area {gap:10px;}
+	.step-item .tit {font-size:18px;}
+	.step-item .sub {font-size:13px; line-height:1.5385;}
+	.keyword-item .label {font-size:28px;}
+	.keyword-item .tit {font-size:18px; line-height:1.4444;}
+}

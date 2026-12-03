@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<title>피부과마케팅 | 핫이슈메디컬</title>
+	<meta name="viewport" id="meta_viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=3, user-scalable=no">
+	<link rel="stylesheet" href="../assets/style.css">
+	<script src="../assets/js/jquery-3.7.1.js"></script>
+	<script src="../assets/js/plugin/lenis/lenis.min.js"></script>
+	<script src="../assets/js/plugin/swiper/swiper.min.js"></script>
+	<script src="../assets/js/common.js"></script>
+	<script src="../assets/js/main.js"></script>
+	<script src="../assets/js/sub.js"></script>
+</head>
+<body>
+	<div id="skipMenu" class="skip-menu">
+		<a href="#container">본문 바로가기</a>
+	</div>
+	<div id="wrapper" class="wrapper">
+		<header id="header" class="header">
+			<div class="header-wrap">
+				<h1 class="logo">
+					<a href="./main.html">
+						<img class="part1" src="../assets/images/main/ico/logo_part1.svg" alt="">
+						<img class="part2" src="../assets/images/main/ico/logo_part2.svg" alt="">
+						<img class="part3" src="../assets/images/main/ico/logo_part3.svg" alt="">
+						<span class="blind">핫이슈메디컬</span>
+					</a>
+				</h1>
+				<nav class="gnb" aria-label="주요 메뉴">
+					<ul class="gnb-menu">
+						<li class="gnb-menu-item"><a href="./main.html" class="gnb-menu-link trim">HOME</a></li>
+						<li class="gnb-menu-item"><a href="./about.html" class="gnb-menu-link trim">ABOUT</a></li>
+						<li class="gnb-menu-item" data-depth="1">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PLATFORM</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="2">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">MARKETING</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="3">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PORTFOLIO</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="4">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">INQUIRY</a>
+						</li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="btn-contact trim">CONTACT</a>
+				<button type="button" class="btn-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="moMenu"><span></span><span></span></button>
+			</div>
+		</header>
+		<div class="gnb-depth-area">
+			<ul class="gnb-depth" data-depth="1">
+				<li><a href="javascript:void(0);">데일리뷰</a></li>
+				<li><a href="./platform_02.html">올인스튜디오</a></li>
+				<li><a href="javascript:void(0);">마켓뷰티</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="2">
+				<li><a href="./marketing_01.html">병원광고</a></li>
+				<li><a href="./marketing_02.html">병원마케팅</a></li>
+				<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+				<li><a href="./marketing_04.html" aria-current="page">피부과마케팅</a></li>
+				<li><a href="./marketing_05.html">치과마케팅</a></li>
+				<li><a href="javascript:void(0);">비용안내</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="3">
+				<li><a href="javascript:void(0);">브랜드필름</a></li>
+				<li><a href="javascript:void(0);">홈페이지</a></li>
+				<li><a href="javascript:void(0);">SNS광고</a></li>
+				<li><a href="javascript:void(0);">브랜드블로그</a></li>
+				<li><a href="javascript:void(0);">이벤트비주얼</a></li>
+			</ul>
+		</div>
+
+		<nav id="moMenu" class="mo-menu" aria-label="모바일 메뉴" data-lenis-prevent>
+			<ul class="mo-menu-list">
+				<li class="mo-menu-item"><a href="./main.html" class="mo-menu-link trim">HOME</a></li>
+				<li class="mo-menu-item"><a href="./about.html" class="mo-menu-link trim">ABOUT</a></li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PLATFORM</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="javascript:void(0);">데일리뷰</a></li>
+						<li><a href="./platform_02.html">올인스튜디오</a></li>
+						<li><a href="javascript:void(0);">마켓뷰티</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">MARKETING</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./marketing_01.html">병원광고</a></li>
+						<li><a href="./marketing_02.html">병원마케팅</a></li>
+						<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+						<li><a href="./marketing_04.html" aria-current="page">피부과마케팅</a></li>
+						<li><a href="./marketing_05.html">치과마케팅</a></li>
+						<li><a href="javascript:void(0);">비용안내</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PORTFOLIO</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="javascript:void(0);">브랜드필름</a></li>
+						<li><a href="javascript:void(0);">홈페이지</a></li>
+						<li><a href="javascript:void(0);">SNS광고</a></li>
+						<li><a href="javascript:void(0);">브랜드블로그</a></li>
+						<li><a href="javascript:void(0);">이벤트비주얼</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item"><a href="javascript:void(0);" class="mo-menu-link trim">INQUIRY</a></li>
+			</ul>
+			<a href="javascript:void(0);" class="mo-menu-contact trim">CONTACT</a>
+		</nav>
+
+		<main id="container" class="container medical medical-derma">
+			<!-- 01. visual -->
+			<section class="sect sect-medical-visual">
+				<div class="inner inner-wide">
+					<div class="medical-visual-area reveal-area">
+						<div class="focus-frame" aria-hidden="true">
+							<span class="corner corner-lt"></span>
+							<span class="corner corner-rt"></span>
+							<span class="corner corner-lb"></span>
+							<span class="corner corner-rb"></span>
+						</div>
+						<div class="img-area ani-fade-in"><img src="../assets/images/marketing04/visual/img_visual.png" alt="" width="1800" height="960"></div>
+						<h2 class="tit" aria-label="DERMA MARKETING">
+							<span class="reveal-mask line-01" aria-hidden="true"><span class="reveal-txt trim">DERMA</span></span>
+							<span class="reveal-mask line-02" aria-hidden="true"><span class="reveal-txt trim">MARKETING</span></span>
+						</h2>
+						<p class="sub">
+							<span class="reveal-mask"><span class="reveal-txt">트렌드를 따라가는 피부과보다,</span></span>
+							<span class="reveal-mask"><span class="reveal-txt">자신만의 기준을 가진 브랜드로.</span></span>
+						</p>
+						<span class="arrow" aria-hidden="true"><picture><source media="(max-width:1279px)" srcset="../assets/images/marketing/mo/ico/ico_arrow_down.svg"><img src="../assets/images/marketing/ico/ico_arrow_down.svg" alt=""></picture></span>
+					</div>
+				</div>
+			</section>
+
+			<!-- 02. article -->
+			<div class="sect-medical-article">
+				<div class="inner inner-wide">
+					<div class="article-area">
+						<aside class="article-side">
+							<div class="article-control">
+								<div class="article-dim" aria-hidden="true"></div>
+								<nav class="contents-area" aria-label="목차">
+									<div class="tit-area">
+										<p class="tit trim">CONTENTS</p>
+										<p class="page"><span class="page-now">01</span><span>/</span><span>03</span></p>
+										<button type="button" class="btn-contents" aria-expanded="false" aria-controls="contentsList" aria-label="목차 열기"></button>
+									</div>
+									<ul id="contentsList" class="contents-list">
+										<li class="contents-item on"><a href="#issue01" class="contents-link" aria-current="true"><span class="num trim">01</span><span class="txt trim">피부과의 생존 전략</span></a></li>
+										<li class="contents-item"><a href="#issue02" class="contents-link"><span class="num trim">02</span><span class="txt trim">잘되는 피부과가 피하는 두 가지</span></a></li>
+										<li class="contents-item"><a href="#issue03" class="contents-link"><span class="num trim">03</span><span class="txt trim">광고 반응과 예약의 차이</span></a></li>
+									</ul>
+								</nav>
+								<div class="reading-area">
+									<p class="reading-tit"><span class="tit trim">READING PROGRESS</span><span class="per trim">0%</span></p>
+									<div class="reading-bar" role="progressbar" aria-label="읽기 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="bar"></span></div>
+								</div>
+							</div>
+						</aside>
+
+						<article class="article-cont">
+							<!-- insights -->
+							<section class="sect-medical-insights">
+								<div class="insights-tit-area">
+									<p class="label trim">INSIGHTS</p>
+									<div class="tit-area">
+										<h2 class="tit trim">무작정 신환만 늘리는 피부과마케팅이 <br>오히려 병원을 망치는 이유.</h2>
+										<p class="sub trim">유입은 시작일 뿐, 진짜 경쟁력은 그다음에 있습니다.</p>
+									</div>
+									<p class="reading-time"><picture><source media="(max-width:1279px)" srcset="../assets/images/marketing/mo/ico/ico_time.svg"><img src="../assets/images/marketing/ico/ico_time.svg" alt=""></picture><span class="trim">핵심만 읽는 7분 아티클</span></p>
+								</div>
+								<div class="insights-table">
+									<p class="box-tit trim">IN THIS ARTICLE</p>
+									<ul class="insights-list">
+										<li class="insights-item"><a href="#issue01" class="insights-link"><span class="num trim">01</span><span class="txt trim">한 건물 건너 하나씩 생기는 피부과, 결국 살아남는 병원은 '이 싸움'을 합니다.</span></a></li>
+										<li class="insights-item"><a href="#issue02" class="insights-link"><span class="num trim">02</span><span class="txt trim">경쟁이 치열할수록, 잘되는 피부과는 절대 이 '두 가지'를 말하지 않습니다.</span></a></li>
+										<li class="insights-item"><a href="#issue03" class="insights-link"><span class="num trim">03</span><span class="txt trim">피부과마케팅? 광고 반응은 분명 있는데도, 정작 예약으로 이어지지 않는 진짜 이유</span></a></li>
+									</ul>
+								</div>
+							</section>
+
+							<!-- issue 01 -->
+							<section id="issue01" class="sect-issue sect-issue-01">
+								<div class="issue-tit-area">
+									<p class="num-area"><span class="label trim">ISSUE</span><span class="num trim">01</span></p>
+									<h3 class="tit trim">한 건물 건너 하나씩 생기는 피부과, 결국 살아남는 병원은 '이 싸움'을 합니다.</h3>
+								</div>
+								<div class="issue-img"><img src="../assets/images/marketing04/article/img_article01.png" alt="피부과 개원 경쟁을 보여주는 이미지" loading="lazy" width="1931" height="1087"></div>
+								<p class="issue-txt trim"><strong>새로운 피부과가 문을 열었다는 소식이 연일 들려올 만큼, 요즘 개원 경쟁은 원장님들이 체감하실 정도입니다.</strong> <br>길만 나서면 피부과 간판이 보일 정도니, 원장님들 사이에서 '이제는 환자보다 병원이 더 많다'는 이야기가 나오는 것도 무리가 아닐 테죠. <br><br><strong>병원이 이렇게 많아졌다는 건, 환자 입장에서는 굳이 우리 병원이 아니어도 갈 곳이 얼마든지 넘쳐난다는 뜻입니다.</strong> <br>돈을 써서 노출을 늘리는 만큼, 옆 건물에 새로 생긴 피부과도 똑같이 광고를 쏟아내고 있으니까요. <br><br><strong>결국 이 수많은 병원들을 뚫고 환자의 눈에 먼저 띄어야 하는 '노출 싸움'이 그 어느 때보다 중요해졌습니다.</strong> <br>하지만 이미 마케팅을 해보신 원장님들이라면 아시겠지만, 요즘은 남들 하는 만큼 물량을 쏟아부어도 정작 환자가 검색했을 때 우리 병원은 아예 보이지도 않는 일이 허다합니다. <br><br>예전처럼 광고하고 있는데, 예전처럼 보이지 않을 수 있습니다. <br>같은 방식으로 글을 올리고 있는데 노출이 예전 같지 않다면, 발행량만 늘리기 전에 살펴볼 것이 있습니다. <br>우리 글이 올라가는 검색 화면 자체가 달라지지는 않았는지입니다.</p>
+								<div class="issue-img"><img src="../assets/images/marketing04/article/img_article02.png" alt="검색 결과 화면 이미지" loading="lazy" width="1672" height="941"></div>
+								<blockquote class="issue-quote"><p class="trim">실제로 네이버는 검색 결과의 구성과 노출 방식을 바꾸는 개편과 테스트를 발표해 왔습니다.</p></blockquote>
+								<div class="search-wrap">
+									<div class="search-area">
+										<p class="search-tit"><span class="box-tit trim">SEARCH</span><span class="sub trim">·</span><span class="sub trim">달라지는 검색 결과의 구성과 노출 방식</span></p>
+										<ul class="search-list">
+											<li class="search-item">
+												<p class="date trim">2024.02</p>
+												<div class="txt-area">
+													<p class="tit trim">검색 결과 구성 개편</p>
+													<p class="txt trim">VIEW 영역을 '인기글' 스마트블록으로 전환하고, 블로그·카페 탭을 분리했습니다.</p>
+												</div>
+											</li>
+											<li class="search-item">
+												<p class="date trim">2025.11</p>
+												<div class="txt-area">
+													<p class="tit trim">통합 랭킹 모델 테스트 발표</p>
+													<p class="txt trim">웹·블로그·카페 등 문서 유형을 넘어, 출처의 신뢰도를 기준으로 콘텐츠를 함께 보여주는 모델의 테스트를 안내했습니다.</p>
+													<p class="note trim">일부 사용자 대상 테스트 공지</p>
+												</div>
+											</li>
+										</ul>
+									</div>
+									<p class="survey-txt trim">출처: <a href="https://www.etnews.com/20240201000022" target="_blank" rel="noopener" title="새 창 열림">전자신문(2024.02.01.)</a>, <a href="https://blog.naver.com/naver_search/224083616020" target="_blank" rel="noopener" title="새 창 열림">네이버 검색 공식 공지(2025.11.24.)</a> / 발표 내용 요약</p>
+								</div>
+								<p class="issue-txt trim">이처럼 대표적인 포털사이트인 네이버만 보더라도, 단순히 글을 많이 올리는 곳이 아니라 '출처의 신뢰도'와 바뀐 기준에 맞는 콘텐츠를 보여주기 위해 노출 방식을 계속해서 바꾸고 있죠. 네이버뿐만 아니라 요즘 환자들이 정보를 찾는 다른 매체들도 사정은 마찬가지입니다. <br><br>실제로 업계에서 '예전에 잘되던 병원이 요즘 갑자기 안 된다'는 경우를 들여다보면, <strong>광고를 오래 해보지 않았거나 할 줄 몰라서가 아닙니다.</strong> 노출을 결정하는 로직과 화면 구성이 예전과 비교할 수 없을 만큼 바뀌었는데, 그 흐름에 제때 대응하지 못해 자연스레 순위에서 밀려난 셈이죠. <br><br>결국 병원 광고는 환자의 눈에 띄지 않으면 매출 자체가 나올 수 없는 구조이기에, 지금 시대의 노출 싸움은 무작정 손만 바쁘게 움직이는 물량전이 아니라 수시로 바뀌는 매체별 로직을 정확히 읽고 <strong>어떻게든 상단 순위를 지켜내는 '로직 싸움'일 수밖에 없습니다.</strong> <br><br>그래서 예전 같지 않다면, 무작정 광고 개수부터 늘릴 것이 아니라 현재 우리 병원이 바뀐 검색 환경과 로직에 맞게 제대로 노출되고 있는지부터 점검해 보셔야 합니다. <br>실제로 이 노출의 흐름을 어떻게 잡아야 하는지에 대해서는 따로 정리해 둔 글이 있으니, 함께 읽어보시면 도움이 될 것 같습니다.</p>
+								<a href="./marketing_01.html" class="issue-link trim">[관련 글 보기] '병원광고' 편 보러 가기 ↗</a>
+							</section>
+
+							<!-- issue 02 -->
+							<section id="issue02" class="sect-issue sect-issue-02">
+								<div class="issue-tit-area">
+									<p class="num-area"><span class="label trim">ISSUE</span><span class="num trim">02</span></p>
+									<h3 class="tit trim">경쟁이 치열할수록, 잘되는 피부과는 절대 이 '두 가지'를 말하지 않습니다.</h3>
+								</div>
+								<blockquote class="issue-quote"><p class="trim">노출이 피부과마케팅의 시작이자 대부분이라는 건 틀림없는 사실입니다.</p></blockquote>
+								<p class="issue-txt trim">그렇다면 바뀐 로직에 잘 대응해서 우리 병원을 검색 화면 상단에 띄웠다고 해보겠습니다. 원장님들께서 가장 원하시던 '노출'에 성공한 것입니다. <br>그런데 정작 환자가 우리 병원 글을 클릭해 들어왔다가, <strong>단 몇 초 만에 아무런 예약도 하지 않고 창을 닫아버린다면 어떨까요?</strong> <br><br>노출은 잘 되고 있는데도 <strong>정작 예약으로 이어지지 않는 병원들을 들여다보면 한 가지 공통점</strong>이 보입니다. <br>주변 경쟁이 치열하다 보니 한 명의 환자라도 더 데려오고 싶은 마음에, 광고 안에서 절대 함께 가져갈 수 없는 이 '두 가지'를 동시에 말하고 있는 것입니다.</p>
+								<div class="issue-img issue-img-wide"><img src="../assets/images/marketing04/article/img_article03.png" alt="병원 내부 이미지" loading="lazy" width="1911" height="823"></div>
+								<p class="issue-txt trim">하나는 '시간을 들여 꼼꼼하고 깊이 있게 진료하는 병원'이라는 모습이고, 다른 하나는 '누구나 가격 부담 없이 가볍게 시술받을 수 있는 병원'이라는 모습입니다. <br>원장님 입장에서는 실력에 대한 신뢰도 주고 싶고 당장 내원 문턱도 낮추고 싶으니 두 가지를 다 어필하고 싶으실 수밖에 없습니다.</p>
+								<h4 class="issue-mid-tit"><span class="trim">다 가져가려 할수록 색깔은 흐려지고, <br>하나를 덜어낼수록 설득력은 강해집니다.</span></h4>
+								<p class="issue-txt trim">이해가 안 되는 건 아닙니다만, <strong>이 두 가지 방향을 한꺼번에 말하는 것이 오히려 병원에 독이 된다는 생각, 혹시 해보신 적 있으신가요?</strong> <br>광고를 계속 돌리면서도 '어딘가 이상한데' 하고 한 번쯤 의심해 보셨을 수도 있습니다. <br><br>다 하고 싶고, 어느 환자 하나 놓치고 싶지 않은 마음은 당연합니다.</p>
+								<blockquote class="issue-quote"><p class="trim">하지만 현실적으로 이 두 가지는 한 병원 안에서 공존할 수가 없습니다.</p></blockquote>
+								<p class="issue-txt trim">꼼꼼하고 수준 높은 진료를 찾는 환자와 부담 없는 가격을 찾는 환자는 원하는 가치부터가 전혀 다른데, 두 가지를 한꺼번에 말하면 결국 어느 쪽의 마음도 움직이지 못하는 애매한 병원이 되어버리기 때문입니다. <br><br>분명한 기준 없이 두 가지를 다 내세워서는 환자의 발길을 끌기도 어렵고, 설령 한두 번 방문하더라도 우리 병원에 정착하지 않고 금세 빠져나가 버립니다. <br>결국 매달 빈자리를 채우려고 밑 빠진 독에 물 붓기식으로 광고비만 쓰게 되는 이유가 바로 여기에 있습니다</p>
+								<div class="issue-img"><img src="../assets/images/marketing04/article/img_article04.png" alt="병원 상담 공간 이미지" loading="lazy" width="1619" height="971"></div>
+								<p class="issue-txt trim">오랫동안 이 일을 해오면서 확신하게 된 한 가지는, <strong>소비자들도 '효과가 너무 좋은 프리미엄인데 이유 없이 가격까지 싸다'고 생각하지 않는다는 점입니다.</strong></p>
+								<blockquote class="issue-quote"><p class="trim">명분 없이 두 가지를 다 말하면 오히려 둘 다 믿지 않게 되는 것이죠.</p></blockquote>
+								<p class="issue-txt trim">가령 환자들의 부담을 덜어주는 이벤트를 열더라도 단순히 '저렴하다'고 내세우는 것과, 잘못된 시술로 고생하는 분들이 안타까워 원장님이 잠시 문턱을 낮추게 된 배경을 콘텐츠로 자연스럽게 풀어내는 것은 환자가 받아들이는 신뢰의 무게부터 다릅니다. <br><br><strong>반대로 프리미엄을 지향한다면 가격 경쟁에는 아예 눈길도 주지 말아야 합니다.</strong> 그렇다고 대놓고 '우리 원장님 실력이 좋습니다'라고 말하라는 뜻이 아닙니다. <br>시술을 대하는 의학적인 깊이, 부작용을 줄이기 위해 고집하는 원장님만의 기준과 디테일을 콘텐츠 곳곳에 묵직하게 녹여내어, 글을 읽는 환자 스스로 '여기는 돈이 좀 들더라도 내 얼굴을 맡길 만한 진짜 실력 좋은 의사구나'라고 느끼게 만드는 <strong>브랜딩</strong>을 해야 합니다. <br><br>결국 핵심은 두 가지를 모호하게 섞지 않고, 우리 병원의 강점을 분명하게 선택해 콘텐츠 속에 원장님만의 '브랜딩'을 심어주는 것입니다.</p>
+							</section>
+
+							<!-- issue 03 -->
+							<section id="issue03" class="sect-issue sect-issue-03">
+								<div class="issue-tit-area">
+									<p class="num-area"><span class="label trim">ISSUE</span><span class="num trim">03</span></p>
+									<h3 class="tit trim">피부과마케팅? 광고 반응은 분명 있는데도, 정작 예약으로 이어지지 않는 진짜 이유.</h3>
+								</div>
+								<p class="issue-txt trim">아마 여기까지 읽으시면서 속으로 이런 생각이 드셨을지도 모릅니다.</p>
+								<blockquote class="issue-quote issue-quote-small"><p class="trim">"피부과마케팅 브랜딩이고 콘텐츠고 다 좋지만, 결국 당장 우리 병원에 신환이 들어와야 소용이 있는 것 아닌가?"</p></blockquote>
+								<p class="issue-txt trim">실제로 적지 않은 예산을 쓰고 있는데 정작 병원에 오는 '신환'이 늘지 않는다면, 광고 지표상으로는 반응이 확인된다는 말도 원장님들께는 아무런 위로가 되지 않을 것입니다. <br><br>결국 신환으로 이어지지 않으면 광고를 하는 의미가 없다고 생각하시는 것이고, <strong>마케팅을 직접 다루는 제가 보더라도 그 말씀이 맞습니다.</strong></p>
+								<div class="issue-img"><img src="../assets/images/marketing04/article/img_article05.png" alt="태블릿으로 자료를 확인하는 이미지" loading="lazy" width="1672" height="941"></div>
+								<p class="issue-txt trim">그런데 실제로 광고를 운영하다 보면 이런 경우가 있습니다. 분명히 노출도 잘 되고 있고, <strong>사람들이 들어와서 콘텐츠를 끝까지 읽는 것까지 숫자로 다 찍히는데 정작 '신환 유입'으로만 이어지지 않는 경우</strong>입니다. <br><br>이유를 알기 위해서는, 같은 병원 마케팅이라도 '피부과마케팅'은 본질부터가 다르다는 점을 먼저 짚어봐야 합니다.</p>
+								<h4 class="issue-mid-tit"><span class="trim">똑같이 광고해도, <br>유독 피부과마케팅만 효과가 없는 이유.</span></h4>
+								<p class="issue-txt trim">누구도 감기약 하나 타러 가면서 이 병원이 잘하는 곳인지 밤새워 고민하지는 않습니다. 너무 당연한 이야기입니다. <br><br>시술 가격도 적지 않고, 무엇보다 본인이 가진 분명한 고민을 해결하려고 큰마음을 먹고 가는 곳입니다. <br>돈을 지불하는 만큼 '실패 없이 꼭 효과를 보고 싶다'는 <strong>심리가 가장 강하게 작동하는, 그야말로 고관여 중의 고관여 영역인 셈</strong>인 것입니다. <br><br>사정이 이렇다 보니, 피부과 환자들은 단 하나의 채널에 노출되었다고 해서 쉽게 움직이지 않습니다. <br><br><strong>예를 들어 메타 광고로 우리 병원 콘텐츠를 보고 관심이 생겼더라도 그 자리에서 바로 예약하는 것이 아니라, 정말 효과를 볼 수 있는 곳인지 블로그나 플레이스 같은 다른 매체들을 추가로 찾아서 확인할 확률이 훨씬 높습니다.</strong> <br><br>그렇기 때문에 이렇게 신중한 피부과 환자를 실제 예약까지 움직이려면 방법은 두 가지뿐입니다.</p>
+								<ol class="line-list line-list-num">
+									<li class="line-item"><span class="num trim">01</span><p class="txt trim">환자가 추가로 찾아보는 여러 매체마다 일관된 이야기를 담아&nbsp; 어디를 보든 흔들리지 않는 믿음을 주거나</p></li>
+									<li class="line-item"><span class="num trim">02</span><p class="txt trim">처음 마주한 콘텐츠 하나가 다른 곳을 더 검색해 볼 필요조차 없을 만큼 뛰어나서 <br>그 자리에서 바로 확신을 주고 예약 버튼을 누르게 만드는 것</p></li>
+								</ol>
+								<blockquote class="issue-quote"><p class="trim">어느 쪽이든 결국 핵심은, 우리 병원이 활용하고 있는 매체들을 제대로 점검하고 그 안에 담고 있는 '메시지'가 확실해야 한다는 데 있습니다.</p></blockquote>
+								<p class="issue-txt trim"><strong>하지만 솔직히 말씀드리면, 환자를 움직이는 이 '메시지'를 잡는 것이 마케팅에서 가장 어렵습니다.</strong> <br>결코 짧은 시간 안에 가볍게 만들어낼 수 있는 영역이 아니기 때문입니다. <br>앞서 짚어드린 우리 병원만의 '브랜딩'이 먼저 뿌리를 내려야 그 위에서 진짜 메시지가 나오고, 동시에 지금의 피부과 시장과 환자들의 심리를 정확히 꿰뚫어 보고 있어야만 비로소 설득력이 만들어집니다.</p>
+								<ul class="compare-area compare-area-3">
+									<li class="compare-item">
+										<p class="label trim">LOGIC</p>
+										<div class="txt-area">
+											<p class="sub trim">변화하는 매체의 로직을</p>
+											<p class="tit trim">정확히 읽는 기본기</p>
+										</div>
+									</li>
+									<li class="compare-item">
+										<p class="label trim">BRANDING</p>
+										<div class="txt-area">
+											<p class="sub trim">우리 병원만의</p>
+											<p class="tit trim">선명한 브랜딩</p>
+										</div>
+									</li>
+									<li class="compare-item">
+										<p class="label trim">MESSAGE</p>
+										<div class="txt-area">
+											<p class="sub trim">환자를 끝까지</p>
+											<p class="tit trim">설득하는 메시지</p>
+										</div>
+									</li>
+								</ul>
+								<p class="issue-txt trim">처음에 드렸던 말씀처럼, 지금처럼 피부과가 넘쳐나는 시대에 아무런 기준 없이 무작정 신환만 늘리려 하는 마케팅은 오히려 병원을 지치게 만들 뿐입니다. <br>변화하는 매체의 로직을 정확히 읽는 기본기 위에, 우리 병원만의 선명한 브랜딩과 환자를 끝까지 설득하는 메시지를 차곡차곡 쌓아가는 것. <br><br>그것이 결국 광고비를 허수로 날리지 않고, 우리 병원을 믿고 찾아오는 진짜 환자를 늘려가는 가장 확실한 방법입니다. <br>지금 우리 병원의 마케팅은 과연 그 기준 위에서 움직이고 있는지, 한 번쯤 차분히 돌아보시는 계기가 되었으면 합니다.</p>
+							</section>
+
+							<div class="article-end">
+								<p class="txt trim">END OF ARTICLE</p>
+								<button type="button" class="btn-article-top"><span class="trim">BACK TO TOP</span><picture><source media="(max-width:1279px)" srcset="../assets/images/marketing/mo/ico/ico_arrow_top.svg"><img src="../assets/images/marketing/ico/ico_arrow_top.svg" alt=""></picture></button>
+							</div>
+						</article>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<footer id="footer" class="footer">
+			<div class="inner inner-wide">
+				<div class="footer-area">
+					<div class="footer-tit">
+						<p class="tit trim">HOT<br>ISSUE<br>MEDICAL</p>
+						<p class="copy">© 2026 Hotissue-medical. All Rights Reserved.</p>
+					</div>
+					<div class="footer-txt">
+						<a href="https://hotissuemedical.com/data/file/config/5d1ef0591698f4536eb8da9277d54f29_UkdZfQEo_d2fd67064d3707cd9753b0d0bb7b5df5d5bef48a.pdf" class="footer-download"><span>회사소개서</span><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_download.svg"><img src="../assets/images/main/ico/ico_download.svg" alt=""></picture></a>
+						<div class="footer-wrap">
+							<div class="footer-info">
+								<div class="footer-info-block">
+									<p class="tit">COMPANY</p>
+									<p class="txt"><span class="name">주식회사 핫이슈메디컬</span><br>대표 : 홍봉기<br>사업자등록번호 : 475-81-02711<br>핫이슈메디컬(법인) : 서울특별시 구로구 디지털로34길 55, 304호<br>데이뷰마케팅그룹(법인) : 서울특별시 구로구 디지털로34길 55, 305호</p>
+								</div>
+								<div class="footer-info-block">
+									<p class="tit">CONTACT</p>
+									<p class="txt">대표번호 : 02-862-9236<br>이메일 : hotissue8254@naver.com</p>
+								</div>
+							</div>
+							<a href="javascript:void(0);" class="footer-contact">
+								<picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/btn_contact_circle.svg"><img src="../assets/images/main/ico/btn_contact_circle.svg" alt=""></picture>
+								<span class="txt trim">프로젝트 문의하기</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<div class="quick-menu">
+			<ul class="quick-menu-list">
+				<li><a href="tel:02-862-9236" class="quick-menu-link"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_tel.svg"><img src="../assets/images/main/ico/ico_quick_tel.svg" alt="전화 문의"></picture></a></li>
+				<li><a href="https://pf.kakao.com/_lxdCVK" class="quick-menu-link quick-menu-kakao"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_kakao.svg"><img src="../assets/images/main/ico/ico_quick_kakao.svg" alt="카카오톡 문의"></picture></a></li>
+			</ul>
+			<button type="button" class="btn-quick-toggle" aria-expanded="false" aria-label="빠른 문의 열기"><img src="../assets/images/main/mo/ico/ico_quick_close.svg" alt=""></button>
+		</div>
+		<button type="button" class="btn-quick-top"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_top.svg"><img src="../assets/images/main/ico/ico_quick_top.svg" alt="맨 위로"></picture></button>
+	</div>
+</body>
+</html>
