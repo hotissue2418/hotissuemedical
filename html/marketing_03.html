@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<title>병원마케팅회사 | 핫이슈메디컬</title>
+	<meta name="viewport" id="meta_viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=3, user-scalable=no">
+	<link rel="stylesheet" href="../assets/style.css">
+	<script src="../assets/js/jquery-3.7.1.js"></script>
+	<script src="../assets/js/plugin/lenis/lenis.min.js"></script>
+	<script src="../assets/js/plugin/swiper/swiper.min.js"></script>
+	<script src="../assets/js/common.js"></script>
+	<script src="../assets/js/main.js"></script>
+	<script src="../assets/js/sub.js"></script>
+</head>
+<body>
+	<div id="skipMenu" class="skip-menu">
+		<a href="#container">본문 바로가기</a>
+	</div>
+	<div id="wrapper" class="wrapper">
+		<header id="header" class="header">
+			<div class="header-wrap">
+				<h1 class="logo">
+					<a href="./main.html">
+						<img class="part1" src="../assets/images/main/ico/logo_part1.svg" alt="">
+						<img class="part2" src="../assets/images/main/ico/logo_part2.svg" alt="">
+						<img class="part3" src="../assets/images/main/ico/logo_part3.svg" alt="">
+						<span class="blind">핫이슈메디컬</span>
+					</a>
+				</h1>
+				<nav class="gnb" aria-label="주요 메뉴">
+					<ul class="gnb-menu">
+						<li class="gnb-menu-item"><a href="./main.html" class="gnb-menu-link trim">HOME</a></li>
+						<li class="gnb-menu-item"><a href="./about.html" class="gnb-menu-link trim">ABOUT</a></li>
+						<li class="gnb-menu-item" data-depth="1">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PLATFORM</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="2">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">MARKETING</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="3">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PORTFOLIO</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="4">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">INQUIRY</a>
+						</li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="btn-contact trim">CONTACT</a>
+				<button type="button" class="btn-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="moMenu"><span></span><span></span></button>
+			</div>
+		</header>
+		<div class="gnb-depth-area">
+			<ul class="gnb-depth" data-depth="1">
+				<li><a href="javascript:void(0);">데일리뷰</a></li>
+				<li><a href="./platform_02.html">올인스튜디오</a></li>
+				<li><a href="javascript:void(0);">마켓뷰티</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="2">
+				<li><a href="./marketing_01.html">병원광고</a></li>
+				<li><a href="./marketing_02.html">병원마케팅</a></li>
+				<li><a href="./marketing_03.html" aria-current="page">병원마케팅회사</a></li>
+				<li><a href="javascript:void(0);">피부과마케팅</a></li>
+				<li><a href="javascript:void(0);">치과마케팅</a></li>
+				<li><a href="javascript:void(0);">비용안내</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="3">
+				<li><a href="javascript:void(0);">브랜드필름</a></li>
+				<li><a href="javascript:void(0);">홈페이지</a></li>
+				<li><a href="javascript:void(0);">SNS광고</a></li>
+				<li><a href="javascript:void(0);">브랜드블로그</a></li>
+				<li><a href="javascript:void(0);">이벤트비주얼</a></li>
+			</ul>
+		</div>
+
+		<nav id="moMenu" class="mo-menu" aria-label="모바일 메뉴" data-lenis-prevent>
+			<ul class="mo-menu-list">
+				<li class="mo-menu-item"><a href="./main.html" class="mo-menu-link trim">HOME</a></li>
+				<li class="mo-menu-item"><a href="./about.html" class="mo-menu-link trim">ABOUT</a></li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PLATFORM</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="javascript:void(0);">데일리뷰</a></li>
+						<li><a href="./platform_02.html">올인스튜디오</a></li>
+						<li><a href="javascript:void(0);">마켓뷰티</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">MARKETING</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./marketing_01.html">병원광고</a></li>
+						<li><a href="./marketing_02.html">병원마케팅</a></li>
+						<li><a href="./marketing_03.html" aria-current="page">병원마케팅회사</a></li>
+						<li><a href="javascript:void(0);">피부과마케팅</a></li>
+						<li><a href="javascript:void(0);">치과마케팅</a></li>
+						<li><a href="javascript:void(0);">비용안내</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PORTFOLIO</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="javascript:void(0);">브랜드필름</a></li>
+						<li><a href="javascript:void(0);">홈페이지</a></li>
+						<li><a href="javascript:void(0);">SNS광고</a></li>
+						<li><a href="javascript:void(0);">브랜드블로그</a></li>
+						<li><a href="javascript:void(0);">이벤트비주얼</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item"><a href="javascript:void(0);" class="mo-menu-link trim">INQUIRY</a></li>
+			</ul>
+			<a href="javascript:void(0);" class="mo-menu-contact trim">CONTACT</a>
+		</nav>
+
+			<main id="container" class="container medical medical-agency">
+				<!-- 01. visual -->
+				<section class="sect sect-medical-visual">
+					<div class="inner inner-wide">
+						<div class="medical-visual-area reveal-area">
+							<div class="focus-frame" aria-hidden="true">
+								<span class="corner corner-lt"></span>
+								<span class="corner corner-rt"></span>
+								<span class="corner corner-lb"></span>
+								<span class="corner corner-rb"></span>
+							</div>
+							<div class="img-area ani-fade-in"><picture><img src="../assets/images/marketing03/visual/img_visual.jpg" alt=""></picture></div>
+							<h2 class="tit" aria-label="MEDICAL AGENCY">
+								<span class="reveal-mask line-01" aria-hidden="true"><span class="reveal-txt trim">MEDICAL</span></span>
+								<span class="reveal-mask line-02" aria-hidden="true"><span class="reveal-txt trim">AGENCY</span></span>
+							</h2>
+							<p class="sub">
+								<span class="reveal-mask"><span class="reveal-txt">감각은 날카롭게,</span></span>
+								<span class="reveal-mask"><span class="reveal-txt">전략은 정교하게.</span></span>
+							</p>
+							<span class="arrow" aria-hidden="true"><picture><source media="(max-width:1279px)" srcset="../assets/images/marketing/mo/ico/ico_arrow_down.svg"><img src="../assets/images/marketing/ico/ico_arrow_down.svg" alt=""></picture></span>
+						</div>
+					</div>
+				</section>
+
+				<!-- 02. article -->
+				<div class="sect-medical-article">
+					<div class="inner inner-wide">
+						<div class="article-area">
+							<aside class="article-side">
+								<div class="article-control">
+									<div class="article-dim" aria-hidden="true"></div>
+									<nav class="contents-area" aria-label="목차">
+										<div class="tit-area">
+											<p class="tit trim">CONTENTS</p>
+											<p class="page"><span class="page-now">01</span><span>/</span><span>04</span></p>
+											<button type="button" class="btn-contents" aria-expanded="false" aria-controls="contentsList" aria-label="목차 열기"></button>
+										</div>
+										<ul id="contentsList" class="contents-list">
+											<li class="contents-item on"><a href="#issue01" class="contents-link" aria-current="true"><span class="num trim">01</span><span class="txt trim">노출 중심 마케팅의 한계</span></a></li>
+											<li class="contents-item"><a href="#issue02" class="contents-link"><span class="num trim">02</span><span class="txt trim">마케팅회사 선택 기준</span></a></li>
+											<li class="contents-item"><a href="#issue03" class="contents-link"><span class="num trim">03</span><span class="txt trim">장기적인 성과의 차이</span></a></li>
+											<li class="contents-item"><a href="#issue04" class="contents-link"><span class="num trim">04</span><span class="txt trim">병원마케팅의 전문성</span></a></li>
+										</ul>
+									</nav>
+									<div class="reading-area">
+										<p class="reading-tit"><span class="tit trim">READING PROGRESS</span><span class="per trim">0%</span></p>
+										<div class="reading-bar" role="progressbar" aria-label="읽기 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="bar"></span></div>
+									</div>
+								</div>
+							</aside>
+
+							<article class="article-cont">
+								<!-- insights -->
+								<section class="sect-medical-insights">
+									<div class="insights-tit-area">
+										<p class="label trim">INSIGHTS</p>
+										<div class="tit-area">
+											<h2 class="tit trim">병원마케팅회사를 고른다는 건, <br>결국 '일하는 방식'을 고르는 일입니다.</h2>
+											<p class="sub trim">결과는 마지막에 보이지만, 차이는 시작부터 만들어집니다.</p>
+										</div>
+										<p class="reading-time"><picture><source media="(max-width:1279px)" srcset="../assets/images/marketing/mo/ico/ico_time.svg"><img src="../assets/images/marketing/ico/ico_time.svg" alt=""></picture><span class="trim">핵심만 읽는 7분 아티클</span></p>
+									</div>
+									<div class="insights-table">
+										<p class="box-tit trim">IN THIS ARTICLE</p>
+										<ul class="insights-list">
+											<li class="insights-item"><a href="#issue01" class="insights-link"><span class="num trim">01</span><span class="txt trim">많이 올려주고, 많이 노출해 주는 병원마케팅회사가 반갑지만은 않은 이유.</span></a></li>
+											<li class="insights-item"><a href="#issue02" class="insights-link"><span class="num trim">02</span><span class="txt trim">제대로 된 병원 마케팅 회사인지는, 딱 한 가지 '이것'만 보면 알 수 있습니다.</span></a></li>
+											<li class="insights-item"><a href="#issue03" class="insights-link"><span class="num trim">03</span><span class="txt trim">시작은 비슷해 보여도, 시간이 갈수록 성과가 갈리는 결정적인 차이.</span></a></li>
+											<li class="insights-item"><a href="#issue04" class="insights-link"><span class="num trim">04</span><span class="txt trim">마케팅을 잘하는 회사와, '병원 마케팅'을 잘하는 회사는 완전히 다릅니다.</span></a></li>
+										</ul>
+									</div>
+								</section>
+
+								<!-- issue 01 -->
+								<section id="issue01" class="sect-issue sect-issue-01">
+									<div class="issue-tit-area">
+										<p class="num-area"><span class="label trim">ISSUE</span><span class="num trim">01</span></p>
+										<h3 class="tit trim">많이 올려주고 많이 노출해 주는 병원마케팅회사가 반갑지만은 않은 이유.</h3>
+									</div>
+									<blockquote class="issue-quote"><p class="trim">먼저 오해하지 않으셨으면 하는 것은, 노출이 중요하지 않다는 뜻이 아닙니다.</p></blockquote>
+									<p class="issue-txt trim">병원을 운영하는 입장에서 우리 병원이 검색 상단에 많이 보이기를 바라는 것은 당연하고, <strong>실제로도 노출조차 제대로 만들지 못하는 병원마케팅회사는 논외로 해야 맞습니다.</strong> <br><br>다만 저희가 현장에서 안타깝게 보는 것은, <strong>'많이 올리고 노출만 시키면 환자가 알아서 올 것'이라고 믿는 옛날 방식입니다.</strong> <br><br>물론 이 업계에서 병원 마케팅을 오랫동안 제대로 해온 곳이라면, 설마 아직도 그렇게 일할까 싶기는 합니다. <br>이에 대한 자세한 내용은 앞서 정리해 둔 아래 글을 한 번 참고해 주시면 좋습니다.</p>
+									<a href="./marketing_02.html" class="issue-link trim">[관련 글 보기] '병원마케팅' 편 보러 가기 ↗</a>
+									<div class="issue-img"><img src="../assets/images/marketing03/article/img_article01.jpg" alt="유리판과 데이터 분석 화면이 어우러진 이미지" loading="lazy" width="1672" height="941"></div>
+									<p class="issue-txt trim">이렇듯 단순히 많이 올려주고 많이 노출시키는 것만으로는 더 이상 마케팅이 끝나지 않습니다. 여기에 요즘 원장님들을 더욱 힘들게 만드는 문제가 하나 있습니다.</p>
+									<div class="issue-mid-tit"><p class="trim">바로 플랫폼의 '알고리즘'이 <br>숨 가쁘게 바뀐다는 점입니다.</p></div>
+									<p class="issue-txt trim">실제로 포털이 검색 로직을 바꿀 때마다, 어떤 시기에는 공장식 글들이 상단에 뜰 때도 있고 또 어떤 시기에는 하루아침에 전부 사라지기도 합니다. <br><strong>문제는 대부분의 업체가 이 로직의 변화를 제대로 읽어내지 못한다는 데 있습니다.</strong> <br><br>왜 노출이 되고 안 되는지 정확한 원리를 모르니, 그저 예전처럼 물량만 많이 찍어내면 된다고 생각합니다.</p>
+									<div class="issue-img"><img src="../assets/images/marketing03/article/img_article02.jpg" alt="마케팅 인사이트 브로슈어와 카드가 놓인 이미지" loading="lazy" width="1672" height="941"></div>
+									<p class="issue-txt trim">하지만 <strong>검색 기준이 계속해서 바뀌는 지금 같은 때일수록, 단순히 글 개수만 채우는 방식으로는 절대 꾸준한 결과를 낼 수 없습니다.</strong> <br><br>바뀐 로직 속에서 지금 어떤 방식이 통하고 있는지 정확한 근거로 흐름을 읽어내야 하고, 동시에 어렵게 상단에 노출시켰을 때 클릭하고 들어온 환자가 그냥 창을 닫고 나가지 않도록 글 안의 알맹이까지 탄탄하게 잡고 있어야 합니다. <br><br>운 좋게 상위 노출이 되었더라도, 정작 그 안의 내용이 환자를 납득시키지 못하면 실제 내원으로 이어지지 않습니다. <br><br>결국 시시각각 변하는 알고리즘과 로직에 얼마나 빠르게 대응할 수 있는지가 좋은 병원마케팅회사를 가르는 첫 번째 기준입니다. <br>이런 흐름은 읽지 못한 채 그저 "많이 올려주고 많이 노출해 주겠다"는 말만 앞세우는 회사가 반갑지만은 않은 이유가 바로 여기에 있습니다.</p>
+								</section>
+
+								<!-- issue 02 -->
+								<section id="issue02" class="sect-issue sect-issue-02">
+									<div class="issue-tit-area">
+										<p class="num-area"><span class="label trim">ISSUE</span><span class="num trim">02</span></p>
+										<h3 class="tit trim">제대로 된 병원마케팅회사인지는, 딱 한 가지 '이것'만 보면 알 수 있습니다.</h3>
+									</div>
+									<p class="issue-txt trim">저희를 찾아오시는 곳들 중에는 물론 새로 문을 여는 신규 개원 병원도 있지만, 굳이 굳이 따지자면 이미 오랫동안 병원을 운영하며 여러 병원마케팅회사를 거쳐오신 원장님들이 훨씬 더 많습니다. <br><br>그런데 원장님들과 이야기를 나누다 보면 <span class="txt-gray">"여태껏 마케팅을 하면서 제대로 효과를 본 적이 한 번도 없다"</span>는 말씀을 생각보다 정말 많이 하십니다. <br>솔직히 처음에는 어떻게 단 한 번도 효과가 없었을까 도무지 납득이 되지 않았습니다. <br><br>이해가 안 되는 문제는 끝까지 원인을 찾아내야만 직성이 풀리는 저희이다 보니, 도대체 어디서부터 어긋난 것인지 그동안 진행하셨던 마케팅의 흐름을 하나하나 되짚어 본 적이 있는데요, <strong>그 이유를 곰곰이 뜯어보니 결정적인 공통점 하나가 보였습니다.</strong></p>
+									<blockquote class="issue-quote"><p class="trim">바로 마케팅이 '세분화'되어 있지 않고, 체계 없이 한 덩어리로 돌아가고 있었다는 점입니다.</p></blockquote>
+									<div class="issue-img"><img src="../assets/images/marketing03/article/img_article03.jpg" alt="태블릿과 보고서, 책이 놓인 업무 공간 이미지" loading="lazy" width="1448" height="738"></div>
+									<div class="issue-mid-tit issue-mid-tit-lead">
+										<div class="txt-area">
+											<p class="sub trim">냉정하게 말씀드리면, 지금의 병원광고마케팅은</p>
+											<p class="tit trim">한두 사람이 넓고 얕게 챙겨서 <br>이길 수 있는 판이 아닙니다.</p>
+										</div>
+									</div>
+									<p class="issue-txt trim">병원 광고는 생각해야 할 것이 정말 많은 전략적인 분야입니다.</p>
+									<ul class="role-area">
+										<li class="role-item">
+											<p class="label trim">PLANNING</p>
+											<div class="txt-area">
+												<p class="tit trim">기획</p>
+												<p class="sub trim">환자가 무엇에 반응할지 <br>전체 판을 기획하는 일</p>
+											</div>
+										</li>
+										<li class="role-item">
+											<p class="label trim">PLATFORM</p>
+											<div class="txt-area">
+												<p class="tit trim">플랫폼</p>
+												<p class="sub trim">수시로 바뀌는 <br>네이버 로직을 뚫어내는 일</p>
+											</div>
+										</li>
+										<li class="role-item">
+											<p class="label trim">CONTENT</p>
+											<div class="txt-area">
+												<p class="tit trim">컨텐츠</p>
+												<p class="sub trim">클릭한 환자를 <br>설득하는 글을 쓰는 일</p>
+											</div>
+										</li>
+										<li class="role-item">
+											<p class="label trim">DATA</p>
+											<div class="txt-area">
+												<p class="tit trim">데이터</p>
+												<p class="sub trim">광고 데이터를 분석하고 <br>성과를 해석하는 일</p>
+											</div>
+										</li>
+									</ul>
+									<p class="issue-txt trim"><strong>환자가 무엇에 반응할지 전체 판을 기획하는 일과, 수시로 바뀌는 네이버 로직을 뚫어내는 일, 그리고 클릭한 환자를 설득하는 글을 쓰고 광고 데이터를 분석하는 일은 요구되는 능력 자체가 완전히 다릅니다.</strong> <br>병원에서도 진료 과목마다 전문의가 나뉘어 있듯, 마케팅 역시 한 사람이 이 모든 영역을 깊게 챙기는 것은 사실상 불가능에 가깝습니다.</p>
+									<div class="issue-img issue-img-wide"><img src="../assets/images/marketing03/article/img_article04.jpg" alt="서로 다른 분위기로 촬영된 세 컷의 인물 클로즈업 이미지" loading="lazy" width="1910" height="823"></div>
+									<p class="issue-txt trim">문제는 이 과정이 세분화되어 있지 않으면, 당장 약속한 개수를 채우는 데만 급급해져 정작 중요한 ‘디테일’을 다 놓치게 된다는 점입니다. <br>누구도 로직을 깊게 연구할 시간이 없고, 원고 하나를 두고 치열하게 고민할 여유가 없으니 <strong>처음에는 열심히 돌아가는 것 같아도 결국 마케팅이 산으로 갈 수밖에 없었던 것입니다.</strong></p>
+									<div class="issue-box issue-box-full">
+										<p class="issue-txt trim">결국 제대로 된 회사인지를 가르는 딱 한 가지, '세분화된 전담 체계'입니다.</p>
+										<p class="issue-txt trim">기획은 기획대로, 원고는 원고대로, 각 플랫폼과 광고는 또 그 분야만 매일 파고드는 전담팀(전문가)이 철저히 나뉘어 있으면서, <br>하나의 전략 아래 체계적으로 맞물려 돌아가는 구조인지를 봐야 합니다.</p>
+									</div>
+									<p class="issue-txt trim">한 사람이 모든 짐을 지는 구조가 아니라, 기획·콘텐츠·플랫폼·광고를 각각 전담하는 전문가들이 나뉘어 자기 영역의 디테일을 끝까지 파고드는 회사여야 합니다. <br>이 구조가 갖춰진 곳인지 아닌지, 딱 이 한 가지만 따져보셔도 제대로 된 파트너를 고르는 일은 결코 어렵지 않습니다. <br><br><strong>저희 핫이슈 메디컬이 타협 없이 끝까지 고집하고 지켜내는 것도 바로 이 '세분화된 시스템'입니다.</strong></p>
+									<blockquote class="issue-quote"><p class="trim">단순히 글 쓰는 사람과 이미지 만드는 사람을 나눠둔 수준을 말하는 것이 아닙니다.</p></blockquote>
+									<div class="issue-img issue-img-near"><img src="../assets/images/marketing03/article/img_article05.jpg" alt="인물 클로즈업 이미지" loading="lazy" width="1909" height="824"></div>
+									<p class="issue-txt trim">병원의 요구를 파악해 시장·타깃을 분석하고 예산을 배분하는 기획 파트부터, 데이터로 성과를 해석해 개선 방향을 잡는 파트, 채널별 콘텐츠와 카피·영상 크리에이티브를 구현하고 랜딩페이지까지 설계하는 파트까지 — <br>저희는 이 모든 과정을 빈틈없이 분담해 각자의 영역만 끝까지 파고듭니다.</p>
+									<blockquote class="issue-quote"><p class="trim">오랫동안 이 업을 해오면서, 급변하는 시장 때문에 저희라고 흔들릴 뻔한 순간이 아예 없었던 것은 아닙니다.</p></blockquote>
+									<p class="issue-txt trim">하지만 그때마다 무너지지 않고 병원의 성과를 안전하게 지켜낼 수 있었던 이유는, <strong>한두 사람의 감에 기대어 급하게 쳐내는 대신 각 분야의 전담팀이 맞물려 돌아가는 이 체계가 버텨주었기 때문</strong>입니다. <br><br>누군가에게 맡겨두고 운 좋게 잘되기를 바라는 시대는 지났습니다. <br>각 팀이 자기 역할에 맞게 얼마나 세분화되어 움직이는지, 딱 이 한 가지 구조만 확인해 보셔도 제대로 된 파트너를 고르는 일은 결코 어렵지 않습니다.</p>
+								</section>
+
+								<!-- issue 03 -->
+								<section id="issue03" class="sect-issue sect-issue-03">
+									<div class="issue-tit-area">
+										<p class="num-area"><span class="label trim">ISSUE</span><span class="num trim">03</span></p>
+										<h3 class="tit trim">병원마케팅회사, 시작은 비슷해 보여도 갈수록 성과가 갈리는 결정적인 차이.</h3>
+									</div>
+									<p class="issue-txt trim">이 업을 오래 해오면서 늘 생각하는 것이지만, 병원의 광고를 맡는다는 것은 단순히 세팅을 해주는 일이 아니라 '그 결과를 끝까지 책임지는 일' 에 가깝습니다. <br><br>그런데 다른 병원들의 사례를 들여다보면, 처음에는 반응이 꽤 잘 나오다가도 어느 순간 거짓말처럼 꺾이는 경우를 자주 보게 됩니다. <br>6개월, 1년이 지나서 떨어지기 시작하면 그나마 다행이지만, <strong>심할 때는 시작하고 불과 한 달 만에 반응이 뚝 끊기기도 하죠.</strong></p>
+									<div class="issue-img issue-img-line"><img src="../assets/images/marketing03/article/img_article06.jpg" alt="누적 반응, 최고 반응, 최근 반응 수치와 8주간 반응 추이를 나타낸 그래프 이미지" loading="lazy" width="1774" height="887"></div>
+									<p class="issue-txt trim">그럴 때면 원장님들께서는 갑자기 효과가 떨어졌다고 느끼시지만, 실제로는 갑자기 안 된 경우가 드뭅니다. <br>처음부터 '첫 단추'가 잘못 끼워져 있었는데, 그 문제가 한 달 뒤에야 수면 위로 드러난 확률이 높습니다. <br><br>더 큰 문제는 <strong>첫 단추가 어긋나서 반응이 뚝 떨어졌을 때, 정작 왜 안 되는지 그 이유조차 모른다는 점</strong>입니다. <br>첫 달에 잠깐 반응이 왔을 때도 '왜 잘됐는지'를 몰랐으니, 떨어졌을 때도 '왜 안 되는지' 알 리가 없는 것이죠. <br><br>결국 시작은 비슷해 보여도 시간이 갈수록 성과가 완전히 갈리는 이유는, 감이 아니라 '데이터 분석'으로 이 원인을 읽어낼 수 있느냐에 달려 있습니다.</p>
+									<blockquote class="issue-quote"><p class="trim">그렇다면 첫 단추를 제대로 끼운다는 '데이터 분석'은 실제로 무엇을 봐야 하는 걸까요?</p></blockquote>
+									<p class="issue-txt trim">이해하기 쉽게, 대부분의 원장님들이 운영하시는 '로컬 병원'을 기준으로 말씀드려 보겠습니다.</p>
+									<div class="issue-img"><img src="../assets/images/marketing03/article/img_article07.jpg" alt="책상 위에 놓인 분석 보고서와 펜 이미지" loading="lazy" width="1672" height="941"></div>
+									<p class="issue-txt trim">흔히 범하는 가장 큰 실수가, <strong>다른 지역에서 잘됐다는 마케팅 방식을 우리 병원에 그대로 가져다 쓰는 것</strong>입니다. <br><br><strong>사실 이건 말도 안 되는 이야기입니다.</strong> 대부분의 병원은 철저히 지역을 기반으로 하는 로컬 병원입니다. <br>상권마다 환자들의 특성이 전혀 다른데, 남의 옷을 그대로 가져다 입는다고 맞을 리가 없습니다. <br><br>같은 진료과목이라도 어떤 지역은 점심시간에 잠깐 들르는 직장인이 많고, 어떤 지역은 아이 손을 잡고 오는 엄마들이나 어르신들이 주를 이룹니다. <br>찾아오는 환자가 이렇게 다른데, 내세우는 강점이 같을 수 없고 말을 건네는 방식이 같을 수가 없겠죠.</p>
+									<blockquote class="issue-quote"><p class="trim">더군다나 마케팅이라는 게 단순히 블로그 글 몇 편 쓰는 일이 아니지 않습니까.</p></blockquote>
+									<ul class="compare-area compare-area-3">
+										<li class="compare-item">
+											<p class="label trim">WHO</p>
+											<div class="txt-area">
+												<p class="sub trim">핵심 타겟</p>
+												<p class="tit trim">누구를 만날 것인가</p>
+											</div>
+										</li>
+										<li class="compare-item">
+											<p class="label trim">WHERE</p>
+											<div class="txt-area">
+												<p class="sub trim">주요 매체</p>
+												<p class="tit trim">어디에서 만날 것인가</p>
+											</div>
+										</li>
+										<li class="compare-item">
+											<p class="label trim">HOW</p>
+											<div class="txt-area">
+												<p class="sub trim">컨텐츠와 말투</p>
+												<p class="tit trim">어떻게 이야기할 것인가</p>
+											</div>
+										</li>
+									</ul>
+									<p class="issue-txt trim">우리 동네 환자들을 제대로 만나려면 누구를 핵심 타깃으로 삼을지부터 시작해서, 그분들이 자주 보는 매체는 어디인지, 심지어 작게는 글이나 영상의 스타일과 말투 하나까지 그 타깃에 딱 맞춰서 다르게 가져가야 합니다. <br><br>당연한 이야기지만, 이런 세밀한 설정 없이 남들 하는 대로 똑같이 올리기만 하면 효과가 덜 나올 수밖에 없습니다.</p>
+									<div class="issue-img issue-img-line issue-img-tall"><img src="../assets/images/marketing03/article/img_article08.jpg" alt="지역·타깃 분석: 분석 기준점 주변의 활동인구 밀도를 나타낸 지도 이미지" loading="lazy" width="1671" height="941"></div>
+									<p class="issue-txt trim">저희가 말하는 '데이터 분석'이 바로 이 밑그림을 그리는 일입니다. <br>광고를 올리기 전에 우리 병원이 속한 지역과 상권 데이터부터 샅샅이 뜯어보고, <strong>우리 병원이 무엇을 내세워야 이길 수 있는지 그 첫 단추를 정확하게 맞추는 것</strong>이죠. <br><br>당연한 이야기지만, 이런 세밀한 설정 없이 남들 하는 대로 똑같이 올리기만 하면 효과가 덜 나올 수밖에 없습니다. <br><br>시작은 다 비슷해 보여도, 감으로 일단 올리고 보는 곳과 이렇게 데이터로 길을 다 내어놓고 시작하는 곳은 시간이 갈수록 결과가 완전히 달라질 수밖에 없습니다.</p>
+									<blockquote class="issue-quote"><p class="trim">물론 실제 마케팅 현장에는 워낙 변수가 많아서, 늘 흔들림 없이 안정적이기만 하다고 말씀드리기는 어렵습니다.</p></blockquote>
+									<p class="issue-txt trim">다만 그 변수를 얼마나 많이 알고 있는지, 또 흔들릴 때 바로잡을 수 있는 분석 체계를 제대로 갖추고 있는지에 따라 그다음 결과가 결정됩니다. <br>결국 마케팅 회사를 선택하실 때도 이 데이터와 체계를 얼마나 탄탄하게 갖추고 있는 곳인지를 확인해 보시는 것이 가장 확실한 기준이 될 것 같습니다.</p>
+								</section>
+
+								<!-- issue 04 -->
+								<section id="issue04" class="sect-issue sect-issue-04">
+									<div class="issue-tit-area">
+										<p class="num-area"><span class="label trim">ISSUE</span><span class="num trim">04</span></p>
+										<h3 class="tit trim">마케팅을 잘하는 회사와, '병원 마케팅'을 잘하는 회사는 완전히 다릅니다.</h3>
+									</div>
+									<p class="issue-txt trim">가끔 원장님들을 뵙다 보면, 다른 업종에서 꽤 유명하고 감각 있다는 대행사에 맡겼는데도 정작 병원에서는 아무런 효과를 보지 못해 답답해하시는 경우가 있습니다. <br><br>생각해 보면 당연한 일입니다. 옷이나 음식을 사고 싶게 만드는 일과, 아픈 환자가 내 몸을 맡길 병원을 고르게 만드는 일이 같을 수는 없으니까요. <br><br>문제는 이 디테일이 하루아침에 공부한다고 알 수 있는 영역이 아니라는 점입니다.</p>
+									<div class="issue-img"><img src="../assets/images/marketing03/article/img_article09.jpg" alt="회색 책상 위에 놓인 보고서와 노트, 펜 이미지" loading="lazy" width="1672" height="941"></div>
+									<p class="issue-txt trim">만약 그게 가능했다면 병원 마케팅이 이렇게까지 어렵지도 않았을 것이고, 어느 대행사에 맡겨도 다들 비슷하게 효과를 보셨을 겁니다. <br>저희 역시 굳이 이렇게 오랫동안 병원 하나만 고집스럽게 파고들 이유도 없었을 테고요. <br><br><strong>결국 여러 업종을 두루뭉술하게 하는 곳과, 처음부터 끝까지 병원만 다뤄온 병원마케팅회사의 차이는 오직 시간으로만 쌓을 수 있는 '통계'에서 갈립니다.</strong> <br><strong>이미 수없이 검증된 통계를 가지고 시작하는 것과, 원장님의 예산으로 이제부터 하나씩 부딪쳐 보며 찾아가겠다는 것은 출발선부터가 다를 수밖에 없습니다.</strong></p>
+									<blockquote class="issue-quote"><p class="trim">특히 병원 마케팅에서 가장 까다로운 벽은 단연 '의료법'일텐데요.</p></blockquote>
+									<div class="news-wrap">
+										<div class="news-area">
+											<p class="news-tit"><span class="box-tit trim">IN PRACTICE</span><span class="sub trim">·</span><span class="sub trim">보건복지부, 2024.03.11.</span></p>
+											<div class="news-cont">
+												<p class="tit trim">자발적 후기 가장 치료경험담 등 <br>불법의료광고 366건 적발</p>
+												<p class="txt trim">23.12월~24.2월 의료광고 모니터링 결과 <br>의료법 위반 소지가 있는 366건 지자체 조치 요청</p>
+											</div>
+										</div>
+										<p class="survey-txt trim">출처: 보건복지부, 「자발적 후기 가장 치료경험담 등 불법의료광고 366건 적발」, 2024.03.11. <br>공공누리 제1유형(출처표시) 이용 · 원문 제목 및 부제 발췌</p>
+									</div>
+									<p class="issue-txt trim">더 무서운 것은 이 의료법과 심의 기준조차 고정되어 있지 않고 계속해서 바뀐다는 점입니다. <br>어제까지는 아무 문제 없던 표현이 오늘은 갑자기 제재 대상이 되어 병원에 큰 부담으로 돌아오기도 합니다. <br><br>그렇다고 법에 걸리지 않기 위해 교과서 같은 말만 적어두면 환자는 절대 움직이지 않습니다. <br>끊임없이 바뀌는 기준을 실시간으로 잡아내 병원을 안전하게 지키면서, 동시에 환자가 내원을 결심하게 만드는 설득력까지 끌어내야 하는 것이죠. <br><br>사실 이런 기준은 어디에 정답처럼 적혀 있는 것이 아니다 보니, 잠깐 병원을 맡아봐서는 알기가 쉽지 않습니다. <br>오랫동안 여러 병원의 사례를 직접 겪어보면서, 어디까지가 안전한 선이고 어떤 설명에서 환자들이 안심하는지 차곡차곡 통계가 쌓여야만 잡을 수 있는 기준이기 때문입니다.</p>
+									<blockquote class="issue-quote"><p class="trim">처음에 말씀드렸듯, 병원마케팅회사를 고른다는 건 결국 '일하는 방식'을 고르는 일입니다.</p></blockquote>
+									<p class="issue-txt trim">요즘 돌아보면 병원 마케팅을 한다는 회사들이 참 많아진 듯합니다. 그만큼 그럴듯한 디자인이나 읽기 좋은 글을 만들어주는 곳도 흔해졌죠. <br><br>하지만 병원은 환자가 내 몸을 맡기기 위해 신중하게 고민하는 고관여 영역입니다. <br>단순히 '좋은 콘텐츠, 좋은 광고'를 만드는 데서 끝나면 환자는 정보만 확인하고 창을 닫아버립니다. <br>아무리 글이 좋고 광고가 화려해도, 환자가 다른 병원들과 비교한 끝에 결국 우리 병원을 '선택'하지 않으면 내원으로 이어지지 않습니다. <br><br>그래서 단순히 광고물을 깔끔하게 만들어 줄 회사가 아니라, 왜 환자가 예약 직전에 망설이는지 데이터로 짚어내고 우리 병원만의 강점으로 설득해 낼 수 있는 곳인지를 보셔야 합니다. <br>당장 계약서를 쓰시기 전에 이 일하는 방식부터 차분히 따져보신다면, 적어도 회사를 잘못 골라 시간과 비용을 허비하는 일은 훨씬 줄이실 수 있을 겁니다.</p>
+								</section>
+
+								<div class="article-end">
+									<p class="txt trim">END OF ARTICLE</p>
+									<button type="button" class="btn-article-top"><span class="trim">BACK TO TOP</span><picture><source media="(max-width:1279px)" srcset="../assets/images/marketing/mo/ico/ico_arrow_top.svg"><img src="../assets/images/marketing/ico/ico_arrow_top.svg" alt=""></picture></button>
+								</div>
+							</article>
+						</div>
+					</div>
+				</div>
+			</main>
+
+		<footer id="footer" class="footer">
+			<div class="inner inner-wide">
+				<div class="footer-area">
+					<div class="footer-tit">
+						<p class="tit trim">HOT<br>ISSUE<br>MEDICAL</p>
+						<p class="copy">© 2026 Hotissue-medical. All Rights Reserved.</p>
+					</div>
+					<div class="footer-txt">
+						<a href="https://hotissuemedical.com/data/file/config/5d1ef0591698f4536eb8da9277d54f29_UkdZfQEo_d2fd67064d3707cd9753b0d0bb7b5df5d5bef48a.pdf" class="footer-download"><span>회사소개서</span><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_download.svg"><img src="../assets/images/main/ico/ico_download.svg" alt=""></picture></a>
+						<div class="footer-wrap">
+							<div class="footer-info">
+								<div class="footer-info-block">
+									<p class="tit">COMPANY</p>
+									<p class="txt"><span class="name">주식회사 핫이슈메디컬</span><br>대표 : 홍봉기<br>사업자등록번호 : 475-81-02711<br>핫이슈메디컬(법인) : 서울특별시 구로구 디지털로34길 55, 304호<br>데이뷰마케팅그룹(법인) : 서울특별시 구로구 디지털로34길 55, 305호</p>
+								</div>
+								<div class="footer-info-block">
+									<p class="tit">CONTACT</p>
+									<p class="txt">대표번호 : 02-862-9236<br>이메일 : hotissue8254@naver.com</p>
+								</div>
+							</div>
+							<a href="javascript:void(0);" class="footer-contact">
+								<picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/btn_contact_circle.svg"><img src="../assets/images/main/ico/btn_contact_circle.svg" alt=""></picture>
+								<span class="txt trim">프로젝트 문의하기</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<div class="quick-menu">
+			<ul class="quick-menu-list">
+				<li><a href="tel:02-862-9236" class="quick-menu-link"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_tel.svg"><img src="../assets/images/main/ico/ico_quick_tel.svg" alt="전화 문의"></picture></a></li>
+				<li><a href="https://pf.kakao.com/_lxdCVK" class="quick-menu-link quick-menu-kakao"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_kakao.svg"><img src="../assets/images/main/ico/ico_quick_kakao.svg" alt="카카오톡 문의"></picture></a></li>
+			</ul>
+			<button type="button" class="btn-quick-toggle" aria-expanded="false" aria-label="빠른 문의 열기"><img src="../assets/images/main/mo/ico/ico_quick_close.svg" alt=""></button>
+		</div>
+		<button type="button" class="btn-quick-top"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_top.svg"><img src="../assets/images/main/ico/ico_quick_top.svg" alt="맨 위로"></picture></button>
+	</div>
+</body>
+</html>

@@ -1003,6 +1003,57 @@
 .compare-item .sub {color:var(--font-color-on-dark-primary); font-size:max(12px, calc(14 * var(--px))); letter-spacing:-0.05em; line-height:1.5;}
 .compare-item .tit {font-size:max(20px, calc(32 * var(--px))); font-weight:600; letter-spacing:-0.05em; line-height:1.3125;}
 
+/* =========================================================
+   marketing_03 (병원마케팅회사, html/marketing_03.html) — figma-values-medical-agency-pc.md 기준
+   marketing_01·02 구조·클래스를 그대로 쓰고, 다른 점과 새 컴포넌트만 추가 (본문 컴포넌트는 .medical-agency 없이 공통으로 둠)
+   1279px 이하는 marketing_01 반응형을 따름 — 파일 하단 responsive 블록
+   ========================================================= */
+.medical-agency .medical-visual-area .sub {font-weight:500;}
+@media screen and (min-width:1280px) {
+	.medical-agency .medical-visual-area .line-02 {justify-self:end; margin-left:0;}	/* AGENCY 오른쪽 끝 = 영역 오른쪽 끝 */
+	.medical-agency .sect-issue-01 .issue-quote {color:var(--font-color-black);}
+	.medical-agency .sect-issue-02 > .issue-mid-tit {margin-top:calc(130 * var(--px));}	/* 시안: 이미지 뒤 130 (기본 120) */
+	.sect-issue > .issue-quote + .compare-area-3,
+	.sect-issue > .issue-quote + .news-wrap {margin-top:calc(100 * var(--px));}	/* 시안: 인용 → 박스 100 */
+}
+.txt-gray {color:var(--font-color-on-dark-primary);}
+.issue-link {display:block; width:fit-content; color:var(--font-color-on-dark-primary); font-size:max(15px, calc(18 * var(--px))); letter-spacing:-0.05em; line-height:2.5556; transition:color 0.3s ease;}
+@media (hover:hover) and (min-width:1280px) {
+	.issue-link:hover {color:var(--font-color-black); text-decoration:underline; text-underline-offset:4px;}
+}
+.issue-img-line {border:1px solid var(--border-color-on-light-primary);}
+.issue-img-tall {aspect-ratio:1060 / 590;}
+.medical-agency .issue-img-wide {aspect-ratio:1060 / 457;}
+.sect-issue > .issue-img-near {margin-top:calc(90 * var(--px));}	/* 시안: 이 이미지 앞만 90 */
+
+/* 가운데 제목 2단 (작은 문구 + 큰 문구) */
+.issue-mid-tit-lead .txt-area {display:flex; flex-direction:column; align-items:center; gap:calc(30 * var(--px));}
+.issue-mid-tit-lead .sub {font-size:max(14px, calc(18 * var(--px))); font-weight:500; line-height:2.2222;}
+.issue-mid-tit-lead .tit {font-size:calc(32 * var(--px)); line-height:1.375;}
+.sect-issue > .issue-mid-tit-lead + * {margin-top:calc(67 * var(--px));}
+
+/* role: PLANNING / PLATFORM / CONTENT / DATA 4칸 */
+.role-area {display:flex; gap:calc(30 * var(--px)); padding:calc(40 * var(--px)) 0; border-top:1px solid var(--color-black); border-bottom:1px solid var(--color-black);}
+.role-item {display:flex; flex:1 0 0; flex-direction:column; gap:calc(40 * var(--px)); min-width:0; padding-right:calc(30 * var(--px)); border-right:1px solid var(--border-color-on-light-primary);}
+.role-item:last-child {border-right:0;}
+.role-item .label {font-family:var(--font-family-bebas); font-size:max(28px, calc(40 * var(--px))); letter-spacing:-0.01em; line-height:1;}
+.role-item .txt-area {display:flex; flex-direction:column; gap:calc(25 * var(--px));}
+.role-item .tit {font-size:max(18px, calc(24 * var(--px))); font-weight:600; letter-spacing:-0.05em; line-height:2;}
+.role-item .sub {color:var(--font-color-on-dark-primary); font-size:max(14px, calc(16 * var(--px))); letter-spacing:-0.05em; line-height:1.5; white-space:nowrap;}
+
+/* compare 3칸 (WHO / WHERE / HOW) — compare-area 2칸과 같은 구조, 큰 글만 30 */
+.compare-area-3 .compare-item .tit {font-size:max(18px, calc(30 * var(--px))); line-height:1.4; white-space:nowrap;}
+
+/* news: IN PRACTICE 뉴스 박스 + 출처 */
+.news-wrap > .survey-txt {margin-top:calc(20 * var(--px));}
+.sect-issue > .news-wrap + * {margin-top:calc(80 * var(--px));}
+.news-area {padding:calc(40 * var(--px)) 0 calc(10 * var(--px)); border-top:1px solid var(--color-black); border-bottom:1px solid var(--color-black);}
+.news-tit {display:flex; align-items:center; gap:8px;}
+.news-tit .sub {color:var(--font-color-on-dark-primary); font-size:max(12px, calc(14 * var(--px))); letter-spacing:-0.05em; line-height:2.8571;}
+.news-cont {display:flex; flex-direction:column; gap:calc(30 * var(--px)); margin-top:calc(20 * var(--px)); padding:calc(30 * var(--px)) 0; white-space:nowrap;}
+.news-cont .tit {font-size:calc(30 * var(--px)); font-weight:600; letter-spacing:-0.05em; line-height:1.4;}
+.news-cont .txt {font-size:max(14px, calc(16 * var(--px))); letter-spacing:-0.05em; line-height:1.625;}
+
 /* responsive: 태블릿·모바일 (1279px 이하) — figma-values-medical-ads-mo.md (MO 390 시안) 기준
    태블릿(768~1279)은 시안 없음 → MO 구조 그대로, 본문만 최대 1024 가운데 정렬
    목차는 화면 하단 고정 바(진행 막대 + 펼침 목록 + CONTENTS 바), 채널 표는 매체별 카드 7개 */
@@ -1233,4 +1284,38 @@
 	.compare-item .label {font-size:28px;}
 	.compare-item .sub {font-size:12px;}
 	.compare-item .tit {margin-top:5px; font-size:18px; line-height:1.4444;}
+
+	/* marketing_03 (병원마케팅회사): 시안 없음 → marketing_01 모바일 규칙에 맞춰 정함 */
+	.issue-link {font-size:15px; line-height:1.6;}
+	.sect-issue .issue-img.issue-img-line {aspect-ratio:1060 / 540;}	/* 글자가 든 그래프·지도 이미지라 잘리지 않게 PC 비율 유지 */
+	.sect-issue .issue-img.issue-img-tall {aspect-ratio:1060 / 590;}
+	.issue-mid-tit-lead .txt-area {gap:20px;}
+	.issue-mid-tit-lead .sub {font-size:14px; line-height:1.7143;}
+	.issue-mid-tit-lead .tit {font-size:22px; line-height:1.4545;}
+
+	/* role: 2x2 */
+	.role-area {display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:0; padding:0;}
+	.role-item {gap:20px; padding:25px 15px 25px 0; border-right:0; border-bottom:1px solid var(--border-color-on-light-primary);}
+	.role-item:nth-child(even) {padding:25px 0 25px 15px; border-left:1px solid var(--border-color-on-light-primary);}
+	.role-item:nth-last-child(-n+2) {border-bottom:0;}
+	.role-item .label {font-size:28px;}
+	.role-item .txt-area {gap:15px;}
+	.role-item .tit {font-size:18px;}
+	.role-item .sub {font-size:13px; line-height:1.5385; white-space:normal;}
+
+	/* compare 3칸: 세로로 쌓음 */
+	.compare-area-3 {flex-direction:column; padding:5px 0;}
+	.compare-area-3 .compare-item,
+	.compare-area-3 .compare-item + .compare-item {gap:15px; padding:25px 0; border-left:0;}
+	.compare-area-3 .compare-item + .compare-item {border-top:1px solid var(--border-color-on-light-primary);}
+	.compare-area-3 .compare-item .tit {font-size:18px; line-height:1.4444; white-space:normal;}
+
+	/* news */
+	.news-wrap > .survey-txt {margin-top:20px;}
+	.sect-issue > .news-wrap + * {margin-top:50px;}
+	.news-area {padding:30px 0 10px;}
+	.news-tit .sub {font-size:12px; line-height:2.5;}
+	.news-cont {gap:20px; margin-top:10px; padding:20px 0; white-space:normal;}
+	.news-cont .tit {font-size:20px; line-height:1.4;}
+	.news-cont .txt {font-size:13px; line-height:1.5385;}
 }
