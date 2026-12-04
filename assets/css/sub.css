@@ -1294,10 +1294,11 @@
 	.issue-mid-tit-lead .tit {font-size:22px; line-height:1.4545;}
 
 	/* role: 2x2 */
-	.role-area {display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:0; padding:0;}
-	.role-item {gap:20px; padding:25px 15px 25px 0; border-right:0; border-bottom:1px solid var(--border-color-on-light-primary);}
-	.role-item:nth-child(even) {padding:25px 0 25px 15px; border-left:1px solid var(--border-color-on-light-primary);}
-	.role-item:nth-last-child(-n+2) {border-bottom:0;}
+	.role-area {display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:40px 0; padding:25px 0;}
+	.role-item:nth-child(n+3) {position:relative;}
+	.role-item:nth-child(n+3)::before {content:""; position:absolute; top:-20px; right:15px; left:15px; height:1px; background:var(--border-color-on-light-primary);}
+	.role-item {gap:20px; padding:0 15px 0 0; border-right:1px solid var(--border-color-on-light-primary);}
+	.role-item:nth-child(even) {padding:0 0 0 15px; border-right:0;}
 	.role-item .label {font-size:28px;}
 	.role-item .txt-area {gap:15px;}
 	.role-item .tit {font-size:18px;}
@@ -1309,6 +1310,19 @@
 	.compare-area-3 .compare-item + .compare-item {gap:15px; padding:25px 0; border-left:0;}
 	.compare-area-3 .compare-item + .compare-item {border-top:1px solid var(--border-color-on-light-primary);}
 	.compare-area-3 .compare-item .tit {font-size:18px; line-height:1.4444; white-space:normal;}
+
+	/* marketing_03 (병원마케팅회사) · marketing_04 (피부과마케팅): compare-item 안 label / 텍스트 가로 정렬 */
+	.medical-agency .compare-area-3,
+	.medical-derma .compare-area-3 {padding:0;}
+	.medical-agency .compare-area-3 .compare-item,
+	.medical-derma .compare-area-3 .compare-item {flex-direction:row; align-items:center; gap:20px;}
+	.medical-agency .compare-area-3 .compare-item .label,
+	.medical-derma .compare-area-3 .compare-item .label {flex:0 0 55px; font-size:24px;}
+	.medical-agency .compare-area-3 .compare-item .txt-area,
+	.medical-derma .compare-area-3 .compare-item .txt-area {flex:1 1 0; min-width:0;}
+	.medical-agency .compare-area-3 .compare-item .tit,
+	.medical-derma .compare-area-3 .compare-item .tit {font-size:15px;}
+	.medical-derma .compare-area-3 .compare-item .label {flex:0 0 75px;}
 
 	/* news */
 	.news-wrap > .survey-txt {margin-top:20px;}
@@ -1359,6 +1373,9 @@
 	.search-list {margin-top:0;}
 	.search-item {flex-direction:column; gap:15px; padding:30px 0;}
 	.search-item .date {width:auto; font-size:40px;}
+	.medical-derma .search-item {gap:20px;}
+	.medical-derma .search-item .date {font-size:30px;}
+	.medical-derma .search-item .txt-area {gap:15px;}
 	.search-item .txt-area {flex:none; gap:10px;}
 	.search-item .tit {font-size:18px;}
 	.search-item .txt {font-size:13px; line-height:1.5385;}
@@ -1405,10 +1422,17 @@
 	.keyword-item {gap:15px; padding:25px 0;}
 	.step-item:not(:last-child),
 	.keyword-item:not(:last-child) {border-right:0; border-bottom:1px solid var(--border-color-on-light-primary);}
-	.step-item .num {font-size:36px;}
-	.step-item .txt-area {gap:10px;}
-	.step-item .tit {font-size:18px;}
+	/* step: marketing_01 line-list-num 모바일 규칙 참고 (번호 왼쪽 / 텍스트 오른쪽) */
+	.step-area {padding:0;}
+	.step-item {flex-direction:row; align-items:center; gap:0; padding:20px 0;}
+	.step-item .num {flex-shrink:0; width:40px; font-size:30px; line-height:1.5;}
+	.step-item .txt-area {flex:1 1 0; flex-direction:row; align-items:center; gap:15px; min-width:0;}
+	.step-item .tit {flex-shrink:0; font-size:15px; line-height:1.6;}
 	.step-item .sub {font-size:13px; line-height:1.5385;}
-	.keyword-item .label {font-size:28px;}
-	.keyword-item .tit {font-size:18px; line-height:1.4444;}
+	.step-item .sub br {display:none;}
+	/* keyword: marketing_01 line-list-media 모바일 규칙 참고 (키워드 왼쪽 / 텍스트 오른쪽) */
+	.keyword-area {padding:0;}
+	.keyword-item {flex-direction:row; align-items:center; gap:0; padding:25px 0;}
+	.keyword-item .label {flex-shrink:0; width:115px; font-size:24px; line-height:1.2;}
+	.keyword-item .tit {flex:1 1 0; min-width:0; font-size:15px; line-height:1.6;}
 }
