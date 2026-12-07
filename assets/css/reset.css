@@ -174,7 +174,7 @@ address {display:inline; font-style:normal;}
 .ui-corner-all, .ui-corner-bottom, .ui-corner-left, .ui-corner-bl {border-bottom-left-radius:0;}
 .ui-corner-all, .ui-corner-top, .ui-corner-right, .ui-corner-tr {border-top-right-radius:0;}
 .ui-corner-all, .ui-corner-top, .ui-corner-left, .ui-corner-tl {border-top-left-radius:0;}
-.ui-widget {font-family:"Pretendard",sans-serif; font-size:1.6em;}
+.ui-widget {font-family:"Pretendard",sans-serif; font-size:1rem;}
 .ui-widget-content {border:none; background:var(--color-white); color:var(--font-color-dark);}
 .ui-widget-header {border:none; background:none; color:var(--font-color-dark); font-weight:400;}
 .ui-widget-header a {color:var(--font-color-dark);}
@@ -187,7 +187,7 @@ address {display:inline; font-style:normal;}
 .ui-datepicker .ui-datepicker-prev span, 
 .ui-datepicker .ui-datepicker-next span {width:100%; height:100%; margin-top:unset; margin-left:unset; background:none; transform:translate(-50%,-50%);}
 .ui-datepicker .ui-datepicker-title {display:flex; justify-content:center; margin:unset; line-height:unset; text-align:left;}
-.ui-datepicker table {font-size:1.6rem; margin:unset;}
+.ui-datepicker table {font-size:1rem; margin:unset;}
 .ui-datepicker th {padding:unset; font-weight:700;}
 .ui-datepicker td {padding:unset;}
 .ui-datepicker td span, 
@@ -208,11 +208,11 @@ html .ui-button.ui-state-disabled:active {border:none; background:none; color:va
 .ui-button:focus {border:none; background:none; color:var(--font-color-dark); font-weight:400;}
 .ui-datepicker select.ui-datepicker-month, 
 .ui-datepicker select.ui-datepicker-year {width:unset;}
-.ui-datepicker .ui-datepicker-title select {margin:unset; font-size:1.6rem;}
+.ui-datepicker .ui-datepicker-title select {margin:unset; font-size:1rem;}
 .ui-widget input, 
 .ui-widget select, 
 .ui-widget textarea, 
-.ui-widget button {font-family:"Pretendard",sans-serif; font-size:1.6em;}
+.ui-widget button {font-family:"Pretendard",sans-serif; font-size:1rem;}
 .ui-widget select {max-height:unset; padding:unset; border:none; background-color:var(--color-white); -webkit-border-radius:0;}
 
 /* swiper reset */

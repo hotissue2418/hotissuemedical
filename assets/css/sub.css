@@ -381,6 +381,279 @@
 }
 
 /* =========================================================
+   platform_01 (데일리뷰, html/platform_01.html) — figma-values-dailyview-pc.md 기준
+   올인스튜디오(.studio) 구조·클래스를 그대로 쓰고(visual, point-list, cta, header/footer),
+   위치·크기가 다른 값과 새 컴포넌트만 .dailyview 아래에 추가. 단위 규칙(--px)은 .studio 와 동일
+   PC 시안만 있음 → 1279px 이하는 올인스튜디오 MO 규칙(390 기준)을 따라 구성 — 블록 하단 responsive
+   ========================================================= */
+/* sect-studio-visual: 원점 = 영역 윗선 y152(우상 이미지 top), 타이틀은 28 아래(y180) */
+.dailyview .studio-visual-tit {margin-top:calc(28 * var(--px));}
+.dailyview .studio-visual-tit .tit .reveal-mask-indent {padding-left:0.75em;}	/* VIEW 줄 들여쓰기 150 (200px 기준) */
+/* gallery: Figma (431,152) 1339x709 영역 → inner 기준 (281,0) */
+.dailyview .studio-visual-gallery {width:calc(1339 * var(--g)); height:calc(709 * var(--g)); margin:0 0 0 calc(281 * var(--px));}
+.dailyview .studio-visual-gallery .img-01 {width:calc(860 * var(--g)); height:calc(520 * var(--g)); margin:calc(170 * var(--g)) 0 0 calc(99 * var(--g));}
+.dailyview .studio-visual-gallery .img-02 {width:calc(320 * var(--g)); height:calc(240 * var(--g)); margin:0 0 0 calc(1019 * var(--g));}
+.dailyview .studio-visual-gallery .focus-frame {--corner:calc(40 * var(--g)); width:calc(900 * var(--g)); height:calc(560 * var(--g)); margin:calc(149 * var(--g)) 0 0 calc(79 * var(--g));}
+/* 문구: 오른쪽 끝 x1770(= 갤러리 오른쪽 끝), 세로 중심 y417.5(= 갤러리 기준 265.5) */
+.dailyview .studio-visual-copy {justify-self:end; margin:calc(265.5 * var(--g)) 0 0;}
+/* 테이프 "REAL & RAW": 바깥 166.574x79.6 @ 갤러리 (0,516), 안쪽 162x39 rotate -15 (크롭은 .deco-ai-visual-lab 과 같음) */
+.dailyview .studio-visual-gallery .deco-real-raw {position:static; z-index:3; width:calc(166.574 * var(--g)); height:calc(79.6 * var(--g)); margin:calc(516 * var(--g)) 0 0;}
+/* 테이프 공통 (데일리뷰 REAL & RAW, 비용안내 PRICE CHECK): 회전 각도만 다름 */
+.deco-real-raw .letter-deco,
+.deco-price-check .letter-deco {width:calc(162 * var(--g)); height:calc(39 * var(--g)); transform:rotate(-15deg); filter:drop-shadow(0 1px 0.5px rgba(0, 0, 0, 0.25));}
+.deco-price-check .letter-deco {transform:rotate(18deg);}
+.deco-real-raw .img,
+.deco-price-check .img {position:static; width:100%; height:calc(38 * var(--g));}
+.deco-real-raw .img img,
+.deco-price-check .img img {position:static; width:calc(231.255 * var(--g)); height:calc(155.648 * var(--g)); margin:calc(-60.488 * var(--g)) 0 0 calc(-38.232 * var(--g));}
+.deco-real-raw .txt,
+.deco-price-check .txt {justify-self:center; margin:calc(9 * var(--g)) 0 0; font-size:calc(30 * var(--g)); transform:none;}
+
+/* 공통 섹션 타이틀: [영문 100 | 한글 서브] 아래 맞춤, 간격은 섹션별 */
+.dv-tit-area {display:flex; align-items:flex-end; gap:calc(120 * var(--px));}
+.dv-tit-area .tit {flex-shrink:0; font-family:var(--font-family-bebas); font-size:calc(100 * var(--px)); font-weight:400; letter-spacing:-0.01em; line-height:1; text-transform:uppercase; white-space:nowrap;}
+.dv-tit-area .sub-area {display:flex; flex-direction:column; gap:calc(40 * var(--px)); padding:2px 0;}
+.dv-tit-area .sub-tit {font-size:calc(30 * var(--px)); font-weight:600; letter-spacing:-0.05em; line-height:calc(40 * var(--px)); white-space:nowrap;}
+.dv-tit-area .sub-txt {font-size:max(14px, calc(18 * var(--px))); letter-spacing:-0.05em; line-height:1.5556;}
+
+/* sect-dailyview-experience */
+.sect-dailyview-experience {overflow:hidden; padding:calc(200 * var(--px)) 0 calc(173 * var(--px)); border-radius:calc(50 * var(--px)) calc(50 * var(--px)) 0 0; background-color:var(--color-black); color:var(--font-color-white);}
+.experience-wrap {display:flex; align-items:flex-start; gap:calc(60 * var(--px)); margin-top:calc(100 * var(--px));}
+.experience-img-area {flex-shrink:0; width:calc(780 * var(--px));}
+.experience-img-area .img {display:block; aspect-ratio:780 / 517; overflow:hidden;}
+.experience-img-area .img img {display:block; width:100%; height:100%; object-fit:cover;}
+.experience-img-area .caption {margin-top:15px; color:var(--font-color-on-dark-secondary); font-size:max(12px, calc(16 * var(--px))); letter-spacing:-0.01em; line-height:normal; text-transform:uppercase;}
+/* 번호 리스트: 올인 point-list 를 세로로 (간격 없이 위 선만, 마지막은 아래 선도) */
+.dailyview .point-list-col {flex:1 0 0; flex-direction:column; align-items:stretch; gap:0; min-width:0; margin-top:0;}
+.dailyview .point-list-col .point-item {gap:calc(20 * var(--px)); padding:calc(40 * var(--px)) calc(20 * var(--px));}
+.point-list-col .point-item:last-child {border-bottom:1px solid var(--font-color-on-dark-primary);}
+
+/* sect-dailyview-campaign */
+.sect-dailyview-campaign {padding:calc(200 * var(--px)) 0; background-color:var(--color-white); color:var(--font-color-black);}
+.sect-dailyview-campaign .dv-tit-area {gap:calc(160 * var(--px));}
+.campaign-list {display:flex; align-items:flex-start; gap:calc(60 * var(--px)); margin-top:calc(100 * var(--px));}
+.campaign-item {display:flex; flex-direction:column; gap:calc(15 * var(--px)); width:calc(780 * var(--px));}
+.campaign-item:nth-child(2) {padding-top:calc(100 * var(--px));}
+.campaign-item.ani-slide-top.on:nth-child(2) {transition-delay:0.15s;}
+.campaign-head {display:flex; align-items:center; justify-content:space-between; gap:10px;}
+.campaign-head .badge {display:block; padding:10px 20px; border:1px solid var(--color-black); border-radius:100px; font-size:16px; letter-spacing:-0.05em; line-height:28px; white-space:nowrap;}
+.campaign-head .label {display:block; color:var(--font-color-on-dark-primary); font-size:14px; letter-spacing:-0.01em; line-height:normal; white-space:nowrap;}
+.campaign-body {display:flex; flex-direction:column; gap:calc(30 * var(--px));}
+.campaign-body .img {display:block; aspect-ratio:780 / 440; overflow:hidden;}
+.campaign-body .img img {display:block; width:100%; height:100%; object-fit:cover; transition:transform 0.6s ease;}
+.campaign-body .txt-area {display:flex; align-items:center; gap:calc(40 * var(--px));}
+.campaign-body .tit {flex-shrink:0; font-family:var(--font-family-bebas); font-size:calc(72 * var(--px)); letter-spacing:-0.01em; line-height:1; white-space:nowrap;}
+.campaign-body .txt {min-width:0; font-size:max(14px, calc(18 * var(--px))); letter-spacing:-0.05em; line-height:1.5556;}
+/* 이미지 hover (Figma 컴포넌트 dailyview-img_hover): 카드에 마우스를 올리면 이미지 살짝 확대, 마우스 환경 PC(1280px 이상)에서만 */
+@media (hover:hover) and (min-width:1280px) {
+	.campaign-item:hover .img img {transform:scale(1.05);}
+}
+
+/* sect-dailyview-process */
+.sect-dailyview-process {padding:calc(200 * var(--px)) 0; background-color:var(--color-black); color:var(--font-color-white);}
+.sect-dailyview-process .dv-tit-area .sub-tit {line-height:calc(50 * var(--px));}
+.flow-list {display:flex; margin-top:calc(100 * var(--px));}
+.flow-item {display:flex; flex:1 0 0; flex-direction:column; gap:calc(40 * var(--px)); min-width:0; padding:calc(50 * var(--px)) calc(40 * var(--px)); border-top:1px solid var(--font-color-on-dark-primary);}
+.flow-item:not(:last-child) {border-right:1px solid var(--font-color-on-dark-primary);}
+.flow-item.ani-slide-top.on:nth-child(2) {transition-delay:0.1s;}
+.flow-item.ani-slide-top.on:nth-child(3) {transition-delay:0.2s;}
+.flow-item.ani-slide-top.on:nth-child(4) {transition-delay:0.3s;}
+.flow-item .num-area {display:flex; align-items:flex-start; justify-content:space-between; gap:10px; padding-bottom:calc(20 * var(--px));}
+.flow-item .num {font-family:var(--font-family-bebas); font-size:calc(80 * var(--px)); letter-spacing:-0.01em; line-height:1;}
+.flow-item .icon {display:block; flex-shrink:0; width:15px; height:15px;}
+.flow-item .icon img {display:block; width:100%; height:100%;}
+.flow-item .eng {font-family:var(--font-family-bebas); font-size:calc(60 * var(--px)); letter-spacing:-0.01em; line-height:1; white-space:nowrap;}
+.flow-item .txt-area {display:flex; flex-direction:column; align-items:flex-start; gap:calc(30 * var(--px));}
+.flow-item .tit {font-size:calc(24 * var(--px)); font-weight:500; letter-spacing:-0.05em; line-height:normal;}
+.flow-item .txt {color:var(--border-color-on-light-primary); font-size:max(14px, calc(18 * var(--px))); letter-spacing:-0.05em; line-height:1.5556;}
+.flow-item .tag {margin-top:calc(10 * var(--px)); padding:0 15px; border:1px solid var(--color-white); border-radius:100px; font-size:14px; letter-spacing:-0.05em; line-height:20px; white-space:nowrap;}
+
+/* responsive: 태블릿·모바일 (1279px 이하) — MO 시안 없음, 올인스튜디오 MO 값(390 기준)에 맞춰 구성 */
+@media screen and (max-width:1279px) {
+	/* sect-studio-visual: 타이틀 → 갤러리(360x351, 타이틀 기준 top 220) */
+	.dailyview .studio-visual-tit {margin-top:0;}
+	.dailyview .studio-visual-gallery {width:calc(360 * var(--g)); height:calc(351 * var(--g)); margin:calc(220 * var(--m)) 0 0;}
+	.dailyview .studio-visual-gallery .img-01 {width:calc(340 * var(--g)); height:calc(206 * var(--g)); margin:calc(135 * var(--g)) 0 0 calc(10 * var(--g));}
+	.dailyview .studio-visual-gallery .img-02 {width:calc(140 * var(--g)); height:calc(105 * var(--g)); margin:0 0 0 calc(220 * var(--g));}
+	.dailyview .studio-visual-gallery .focus-frame {--corner:calc(25 * var(--g)); width:calc(360 * var(--g)); height:calc(226 * var(--g)); margin:calc(125 * var(--g)) 0 0;}
+	.dailyview .studio-visual-copy {margin:calc(115 * var(--g)) 0 0; font-size:calc(12 * var(--g));}
+	/* 테이프: 바깥 113x54 @ 갤러리 (0,290), 안쪽 110x26 */
+	.dailyview .studio-visual-gallery .deco-real-raw {width:calc(113 * var(--g)); height:calc(54 * var(--g)); margin:calc(290 * var(--g)) 0 0;}
+	.deco-real-raw .letter-deco,
+	.deco-price-check .letter-deco {width:calc(110 * var(--g)); height:calc(26 * var(--g));}
+	.deco-real-raw .img,
+	.deco-price-check .img {position:relative; height:100%;}
+	.deco-real-raw .img img,
+	.deco-price-check .img img {position:absolute; top:-159.18%; left:-23.6%; width:142.75%; height:409.6%; margin:0;}
+	.deco-real-raw .txt,
+	.deco-price-check .txt {position:relative; margin:calc(6 * var(--g)) 0 0; font-size:calc(20 * var(--g));}
+
+	/* 섹션 타이틀: 세로 배치 */
+	.dv-tit-area,
+	.sect-dailyview-campaign .dv-tit-area {flex-direction:column; align-items:flex-start; gap:50px;}
+	.dv-tit-area .tit {font-size:clamp(50px, 8vw, 100px); line-height:1.1;}
+	.dv-tit-area .sub-area {gap:30px;}
+	.dv-tit-area .sub-tit,
+	.sect-dailyview-process .dv-tit-area .sub-tit {font-size:20px; letter-spacing:-1px; line-height:30px;}
+	.dv-tit-area .sub-txt {font-size:16px; letter-spacing:-0.8px; line-height:24px;}
+
+	/* sect-dailyview-experience */
+	.sect-dailyview-experience {padding:116px 0 150px; border-radius:30px 30px 0 0;}
+	.experience-wrap {flex-direction:column; align-items:stretch; gap:60px; margin-top:80px;}
+	.experience-img-area {width:100%;}
+	.experience-img-area .caption {margin-top:10px; font-size:12px;}
+	.dailyview .point-list-col {flex:none;}
+	.dailyview .point-list-col .point-item {gap:15px; padding:40px 20px;}
+
+	/* sect-dailyview-campaign: 2열 유지, 지그재그 60 */
+	.sect-dailyview-campaign {padding:150px 0;}
+	.campaign-list {gap:20px; margin-top:80px;}
+	.campaign-item {flex:1 0 0; gap:15px; width:auto; min-width:0;}
+	.campaign-item:nth-child(2) {padding-top:60px;}
+	.campaign-head .badge {padding:8px 15px; font-size:14px; line-height:20px;}
+	.campaign-head .label {font-size:12px;}
+	.campaign-body {gap:20px;}
+	.campaign-body .txt-area {flex-direction:column; align-items:flex-start; gap:15px;}
+	.campaign-body .tit {font-size:clamp(40px, 5vw, 60px);}
+	.campaign-body .txt {font-size:16px; letter-spacing:-0.8px; line-height:24px;}
+
+	/* sect-dailyview-process: 2x2 */
+	.sect-dailyview-process {padding:150px 0;}
+	.flow-list {display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); margin-top:80px;}
+	.flow-item {gap:30px; padding:40px 30px;}
+	.flow-item:not(:last-child) {border-right:0;}
+	.flow-item:nth-child(odd) {border-right:1px solid var(--font-color-on-dark-primary);}
+	.flow-item:nth-child(n+3) {border-bottom:1px solid var(--font-color-on-dark-primary);}
+	.flow-item .num-area {padding-bottom:10px;}
+	.flow-item .num {font-size:50px;}
+	.flow-item .icon {width:10px; height:10px;}
+	.flow-item .eng {font-size:40px;}
+	.flow-item .txt-area {gap:20px;}
+	.flow-item .tit {font-size:20px; letter-spacing:-1px;}
+	.flow-item .txt {font-size:16px; letter-spacing:-0.8px; line-height:24px;}
+	.flow-item .tag {margin-top:10px; font-size:13px;}
+}
+
+/* responsive: 태블릿 (768~1279px) — experience 는 이미지 | 리스트 좌우 배치 유지 */
+@media screen and (min-width:768px) and (max-width:1279px) {
+	.experience-wrap {flex-direction:row; align-items:flex-start; gap:30px;}
+	.experience-img-area {flex:1 0 0; width:auto; min-width:0;}
+	.dailyview .point-list-col {flex:1 0 0;}
+	.dailyview .point-list-col .point-item {padding:30px 10px;}
+	.dailyview .point-list-col .point-item .txt {padding:0 30px;}
+}
+
+/* responsive: 모바일 (767px 이하) */
+@media screen and (max-width:767px) {
+	/* visual: --m 을 폭 기준(390)과 높이 기준 중 작은 값으로 → 내용 높이(220 + 351 = 571) + 위아래 여백(58x2)이 화면 안에 다 들어옴 */
+	.dailyview .sect-studio-visual .inner-wide {--m:min(calc(100cqw / 390), calc((100svh - 116px) / 571), 2px);}
+
+	/* campaign: 1열 */
+	.campaign-list {flex-direction:column; align-items:stretch; gap:60px;}
+	.campaign-item {flex:none;}
+	.campaign-item:nth-child(2) {padding-top:0;}
+	.campaign-body .txt {font-size:14px; letter-spacing:-0.7px; line-height:20px;}
+
+	/* process: 1열 */
+	.flow-list {grid-template-columns:minmax(0, 1fr);}
+	.flow-item {padding:40px 20px;}
+	.flow-item:nth-child(odd) {border-right:0;}
+	.flow-item:nth-child(n+3) {border-bottom:0;}
+	.flow-item:last-child {border-bottom:1px solid var(--font-color-on-dark-primary);}
+	.flow-item .num {font-size:40px;}
+	.flow-item .eng {font-size:36px;}
+	.flow-item .txt {font-size:14px; letter-spacing:-0.7px; line-height:20px;}
+}
+
+/* =========================================================
+   marketing_06 (비용안내, html/marketing_06.html) — figma-values-price-pc.md 기준
+   데일리뷰(.dailyview)와 같은 템플릿: sec01 구조(포커스 프레임·이미지·테이프)와 sec02 타이틀(.dv-tit-area) 재사용, 좌우 배치만 반대
+   sec01: 텍스트 등장(reveal, 올인·데일리뷰와 동일) + 이미지 1.1 → 1 축소, 물결(ripples) 없음 / sec02 는 화면에 들어올 때 등장(ani-slide-top)
+   ========================================================= */
+/* sect-studio-visual: 원점 = 타이틀 윗선 y230, 타이틀은 x1129(inner 기준 979) */
+.price-guide .studio-visual-tit {margin-left:calc(979 * var(--px));}
+.price-guide .studio-visual-tit .tit {gap:calc(30 * var(--px));}
+/* gallery: Figma (150,260) 976x560 → 원점 기준 top 30 */
+.price-guide .studio-visual-gallery {width:calc(976 * var(--g)); height:calc(560 * var(--g)); margin:calc(30 * var(--px)) 0 0;}
+.price-guide .studio-visual-gallery .img-01 {width:calc(860 * var(--g)); height:calc(520 * var(--g)); margin:calc(21 * var(--g)) 0 0 calc(20 * var(--g));}
+/* 메인 이미지만 지정 (.img 전체에 걸면 테이프 .letter-deco .img 의 크롭 이미지까지 덮어씀) */
+.price-guide .studio-visual-gallery .img-01 img {display:block; width:100%; height:100%; object-fit:cover; transform:scale(1.1); transition:transform 0.3s ease;}
+/* 이미지 축소: Figma dailyview-intro start(946x572, 1.1배) → end(860x520). 갤러리(.reveal-area)가 보이면 .on (sub.js revealTextAction) */
+.price-guide .studio-visual-gallery.on .img-01 img {transform:scale(1); transition:transform 1.5s cubic-bezier(0.22, 1, 0.36, 1);}
+.price-guide .studio-visual-gallery .focus-frame {--corner:calc(40 * var(--g)); width:calc(900 * var(--g)); height:calc(560 * var(--g)); margin:0;}
+/* 테이프 "PRICE CHECK": 바깥 166.123x87.152 @ 갤러리 (810,366), 안쪽 162x39 rotate 18 */
+.price-guide .studio-visual-gallery .deco-price-check {position:static; z-index:3; width:calc(166.123 * var(--g)); height:calc(87.152 * var(--g)); margin:calc(366 * var(--g)) 0 0 calc(810 * var(--g));}
+/* 문구: 왼쪽 끝 x150, 세로 중심 y850.5(= 갤러리 기준 590.5) */
+.price-guide .studio-visual-copy {justify-self:start; margin:calc(590.5 * var(--g)) 0 0;}
+
+/* sect-price-list */
+.sect-price-list {overflow:hidden; padding:calc(200 * var(--px)) 0 calc(217 * var(--px)); border-bottom:1px solid var(--font-color-on-dark-primary); border-radius:calc(50 * var(--px)) calc(50 * var(--px)) 0 0; background-color:var(--color-black); color:var(--font-color-white);}
+.price-table {margin-top:calc(100 * var(--px)); border-bottom:1px solid var(--font-color-on-dark-primary);}
+.price-head {display:flex; align-items:center; gap:8px; padding:calc(25 * var(--px)) 0; border-top:1px solid var(--color-white); white-space:nowrap;}
+.price-head .eng {font-family:var(--font-family-bebas); font-size:max(28px, calc(36 * var(--px))); letter-spacing:-0.01em; line-height:1;}
+.price-head .dot {font-size:max(14px, calc(18 * var(--px))); line-height:1.5556;}
+.price-head .kor {font-size:max(14px, calc(18 * var(--px))); letter-spacing:-0.05em; line-height:1.5556;}
+.price-item {display:flex; align-items:center; justify-content:space-between; gap:calc(40 * var(--px)); padding:calc(50 * var(--px)) calc(30 * var(--px)); border-top:1px solid var(--font-color-on-dark-primary);}
+.price-item .txt-area {display:flex; flex:1 1 0; flex-direction:column; gap:calc(25 * var(--px)); min-width:0;}
+.price-item .tit {font-size:max(20px, calc(32 * var(--px))); font-weight:500; letter-spacing:-0.05em; line-height:1.3;}
+.price-item .desc {color:var(--font-color-on-dark-secondary); font-size:max(14px, calc(18 * var(--px))); font-weight:500; letter-spacing:-0.05em; line-height:1.5556;}
+/* 가격: [기준 문구] 숫자 단위 — 아래 맞춤, "무료"는 숫자 높이(56) 안에서 세로 가운데 */
+.price-area {display:flex; flex-shrink:0; align-items:flex-end; justify-content:flex-end; gap:5px; white-space:nowrap;}
+.price-area.is-free {align-items:center; min-height:calc(56 * var(--px));}
+.price-area .base {padding-right:5px; color:var(--font-color-on-dark-secondary); font-size:max(14px, calc(18 * var(--px))); letter-spacing:-0.05em; line-height:1.5556;}
+.price-area .num {font-family:var(--font-family-bebas); font-size:calc(80 * var(--px)); letter-spacing:-0.01em; line-height:1;}
+.price-area .unit {font-size:max(16px, calc(24 * var(--px))); font-weight:500; letter-spacing:-0.05em; line-height:1.25;}
+.price-area .free {font-size:max(20px, calc(32 * var(--px))); font-weight:500; letter-spacing:-0.05em; line-height:1.3;}
+/* price-item hover: 배경 #000 → #222(surface/dark), 0.3s. 마우스 환경 PC(1280px 이상)에서만
+   등장 모션(ani-slide-top.on, all 0.75s)에 배경 전환이 묻히지 않도록 속성별로 지정 */
+@media (hover:hover) and (min-width:1280px) {
+	.price-item.ani-slide-top {transition:opacity 0.2s ease, transform 0.2s ease, background-color 0.3s ease;}
+	.price-item.ani-slide-top.on {transition:opacity 0.75s ease, transform 0.75s ease, background-color 0.3s ease;}
+	.price-item:hover {background-color:var(--color-surface-dark);}
+}
+
+/* responsive: 태블릿·모바일 (1279px 이하) — MO 시안 없음, 데일리뷰 MO 구성(390 기준)을 따름 */
+@media screen and (max-width:1279px) {
+	/* sect-studio-visual: 타이틀 → 갤러리(360x226, 타이틀 기준 top 220) */
+	.price-guide .studio-visual-tit {margin-left:0;}
+	.price-guide .studio-visual-tit .tit {gap:calc(20 * var(--m));}
+	/* 높이 253 = 문구(세로 중심 246, 12px)까지 포함 → 문구가 갤러리 밖으로 넘쳐 하단 여백(58)을 차지하지 않도록 */
+	.price-guide .studio-visual-gallery {width:calc(360 * var(--g)); height:calc(253 * var(--g)); margin:calc(220 * var(--m)) 0 0;}
+	.price-guide .studio-visual-gallery .img-01 {width:calc(340 * var(--g)); height:calc(206 * var(--g)); margin:calc(10 * var(--g)) 0 0 calc(10 * var(--g));}
+	.price-guide .studio-visual-gallery .focus-frame {--corner:calc(25 * var(--g)); width:calc(360 * var(--g)); height:calc(226 * var(--g));}
+	/* 테이프: 바깥 113x59 @ 갤러리 (245,180), 안쪽 110x26 */
+	.price-guide .studio-visual-gallery .deco-price-check {width:calc(113 * var(--g)); height:calc(59 * var(--g)); margin:calc(180 * var(--g)) 0 0 calc(245 * var(--g));}
+	.price-guide .studio-visual-copy {margin:calc(246 * var(--g)) 0 0; font-size:calc(12 * var(--g));}
+
+	/* sect-price-list */
+	.sect-price-list {padding:116px 0 150px; border-radius:30px 30px 0 0;}
+	.price-table {margin-top:80px;}
+	.price-head {padding:20px 0;}
+	.price-head .eng {font-size:28px;}
+	.price-head .dot,
+	.price-head .kor {font-size:14px;}
+	.price-item {gap:30px; padding:30px 10px;}
+	.price-item .txt-area {gap:15px;}
+	.price-item .tit {font-size:20px; letter-spacing:-1px; line-height:1.4;}
+	.price-item .desc {font-size:14px; letter-spacing:-0.7px; line-height:20px;}
+	.price-area.is-free {min-height:35px;}
+	.price-area .base {font-size:13px; letter-spacing:-0.65px; line-height:20px;}
+	.price-area .num {font-size:50px;}
+	.price-area .unit {font-size:16px; letter-spacing:-0.8px;}
+	.price-area .free {font-size:20px; letter-spacing:-1px;}
+}
+
+/* responsive: 모바일 (767px 이하) — 가격을 서비스명·설명 아래 오른쪽으로 */
+@media screen and (max-width:767px) {
+	/* visual: --m 을 폭 기준(390)과 높이 기준 중 작은 값으로 → 내용 높이(220 + 갤러리·문구 253 = 473) + 위아래 여백(58x2)이 화면 안에 다 들어옴 */
+	.price-guide .sect-studio-visual .inner-wide {--m:min(calc(100cqw / 390), calc((100svh - 116px) / 473), 2px);}
+
+	.price-item {flex-direction:column; align-items:stretch; gap:20px; padding:30px 5px;}
+	.price-area.is-free {min-height:0;}
+	.price-area .num {font-size:44px;}
+}
+
+/* =========================================================
    about (회사소개, html/about.html) — figma-values-about-pc.md / figma-values-about-mo.md 기준
    main.css 에 about-* 클래스가 있어 company-* 이름 사용. 단위 규칙(--px)은 .studio 와 동일
    ========================================================= */

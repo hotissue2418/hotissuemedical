@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<title>데일리뷰 | 핫이슈메디컬</title>
+	<meta name="viewport" id="meta_viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=3, user-scalable=no">
+	<link rel="stylesheet" href="../assets/style.css">
+	<script src="../assets/js/jquery-3.7.1.js"></script>
+	<script src="../assets/js/plugin/lenis/lenis.min.js"></script>
+	<script src="../assets/js/plugin/ripples/jquery.ripples.min.js"></script>
+	<script src="../assets/js/common.js"></script>
+	<script src="../assets/js/main.js"></script>
+	<script src="../assets/js/sub.js"></script>
+</head>
+<body>
+	<div id="skipMenu" class="skip-menu">
+		<a href="#container">본문 바로가기</a>
+	</div>
+	<div id="wrapper" class="wrapper">
+		<header id="header" class="header">
+			<div class="header-wrap">
+				<h1 class="logo">
+					<a href="./main.html">
+						<img class="part1" src="../assets/images/main/ico/logo_part1.svg" alt="">
+						<img class="part2" src="../assets/images/main/ico/logo_part2.svg" alt="">
+						<img class="part3" src="../assets/images/main/ico/logo_part3.svg" alt="">
+						<span class="blind">핫이슈메디컬</span>
+					</a>
+				</h1>
+				<nav class="gnb" aria-label="주요 메뉴">
+					<ul class="gnb-menu">
+						<li class="gnb-menu-item"><a href="./main.html" class="gnb-menu-link trim">HOME</a></li>
+						<li class="gnb-menu-item"><a href="./about.html" class="gnb-menu-link trim">ABOUT</a></li>
+						<li class="gnb-menu-item" data-depth="1">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PLATFORM</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="2">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">MARKETING</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="3">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PORTFOLIO</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="4">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">INQUIRY</a>
+						</li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="btn-contact trim">CONTACT</a>
+				<button type="button" class="btn-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="moMenu"><span></span><span></span></button>
+			</div>
+		</header>
+		<div class="gnb-depth-area">
+			<ul class="gnb-depth" data-depth="1">
+				<li><a href="./platform_01.html" aria-current="page">데일리뷰</a></li>
+				<li><a href="./platform_02.html">올인스튜디오</a></li>
+				<li><a href="javascript:void(0);">마켓뷰티</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="2">
+				<li><a href="./marketing_01.html">병원광고</a></li>
+				<li><a href="./marketing_02.html">병원마케팅</a></li>
+				<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+				<li><a href="./marketing_04.html">피부과마케팅</a></li>
+				<li><a href="./marketing_05.html">치과마케팅</a></li>
+				<li><a href="./marketing_06.html">비용안내</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="3">
+				<li><a href="javascript:void(0);">브랜드필름</a></li>
+				<li><a href="javascript:void(0);">홈페이지</a></li>
+				<li><a href="javascript:void(0);">SNS광고</a></li>
+				<li><a href="javascript:void(0);">브랜드블로그</a></li>
+				<li><a href="javascript:void(0);">이벤트비주얼</a></li>
+			</ul>
+		</div>
+
+		<nav id="moMenu" class="mo-menu" aria-label="모바일 메뉴" data-lenis-prevent>
+			<ul class="mo-menu-list">
+				<li class="mo-menu-item"><a href="./main.html" class="mo-menu-link trim">HOME</a></li>
+				<li class="mo-menu-item"><a href="./about.html" class="mo-menu-link trim">ABOUT</a></li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PLATFORM</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./platform_01.html" aria-current="page">데일리뷰</a></li>
+						<li><a href="./platform_02.html">올인스튜디오</a></li>
+						<li><a href="javascript:void(0);">마켓뷰티</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">MARKETING</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./marketing_01.html">병원광고</a></li>
+						<li><a href="./marketing_02.html">병원마케팅</a></li>
+						<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+						<li><a href="./marketing_04.html">피부과마케팅</a></li>
+						<li><a href="./marketing_05.html">치과마케팅</a></li>
+						<li><a href="./marketing_06.html">비용안내</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PORTFOLIO</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="javascript:void(0);">브랜드필름</a></li>
+						<li><a href="javascript:void(0);">홈페이지</a></li>
+						<li><a href="javascript:void(0);">SNS광고</a></li>
+						<li><a href="javascript:void(0);">브랜드블로그</a></li>
+						<li><a href="javascript:void(0);">이벤트비주얼</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item"><a href="javascript:void(0);" class="mo-menu-link trim">INQUIRY</a></li>
+			</ul>
+			<a href="javascript:void(0);" class="mo-menu-contact trim">CONTACT</a>
+		</nav>
+
+		<main id="container" class="container studio dailyview">
+			<!-- 01. visual -->
+			<section class="sect sect-studio-visual">
+				<div class="inner inner-wide">
+					<div class="studio-visual-tit reveal-area">
+						<h2 class="tit" aria-label="DAILY VIEW">
+							<span class="reveal-mask" aria-hidden="true"><span class="reveal-txt trim">DAILY</span></span>
+							<span class="reveal-mask reveal-mask-indent" aria-hidden="true"><span class="reveal-txt trim">VIEW</span></span>
+						</h2>
+						<p class="sub reveal-mask"><span class="reveal-txt">매일 새로 열리는 체험단, 데일리뷰.</span></p>
+					</div>
+					<div class="studio-visual-gallery">
+						<span class="img img-01 ripple-img" role="img" aria-label="카메라로 제품을 촬영하는 체험 현장" style="background-image:url(../assets/images/dailyview/visual/img_visual01.jpg);"></span>
+						<span class="img img-02 ripple-img" aria-hidden="true" style="background-image:url(../assets/images/dailyview/visual/img_visual02.jpg);"></span>
+						<div class="focus-frame" aria-hidden="true">
+							<span class="corner corner-lt"></span>
+							<span class="corner corner-rt"></span>
+							<span class="corner corner-lb"></span>
+							<span class="corner corner-rb"></span>
+						</div>
+						<div class="letter-deco-area deco-real-raw" aria-hidden="true">
+							<div class="letter-deco">
+								<span class="img"><img src="../assets/images/main/hero/img_tape_visual_edge.png" alt=""></span>
+								<span class="txt trim">REAL &amp; RAW</span>
+							</div>
+						</div>
+						<p class="studio-visual-copy">EVERY EXPERIENCE HAS A STORY.</p>
+					</div>
+				</div>
+			</section>
+
+			<!-- 02. experience -->
+			<section class="sect sect-dailyview-experience">
+				<div class="inner inner-wide">
+					<div class="dv-tit-area ani-slide-top">
+						<h2 class="tit trim">REAL EXPERIENCES.<br>LASTING IMPRESSIONS.</h2>
+						<div class="sub-area">
+							<p class="sub-tit trim">경험은 순간이지만,<br>브랜드의 인상은 오래도록.</p>
+							<p class="sub-txt trim">실제 경험에서 시작되는 컨텐츠의 힘.<br>일시적인 관심을 넘어 지속되는 연결을 만듭니다.</p>
+						</div>
+					</div>
+					<div class="experience-wrap">
+						<div class="experience-img-area ani-fade-in">
+							<span class="img"><img src="../assets/images/dailyview/experience/img_experience.jpg" alt="선글라스와 액세서리 제품 이미지"></span>
+							<p class="caption trim">GOOD STORIES BEGIN WITH REAL EXPERIENCES.</p>
+						</div>
+						<ul class="point-list point-list-col ani-group">
+							<li class="point-item ani-slide-top">
+								<div class="tit-area">
+									<p class="tit"><span class="num trim">01</span><span class="tit-txt trim">누가 경험하느냐부터 다르게.</span></p>
+									<picture class="icon"><source media="(max-width:1279px)" srcset="../assets/images/platform/mo/ico/ico_plus.svg"><img src="../assets/images/platform/ico/ico_plus.svg" alt=""></picture>
+								</div>
+								<p class="txt trim">단순한 참여보다 중요한 건 브랜드와의 핏.<br>콘텐츠의 결을 읽고, 어울리는 체험자를 연결합니다.</p>
+							</li>
+							<li class="point-item ani-slide-top">
+								<div class="tit-area">
+									<p class="tit"><span class="num trim">02</span><span class="tit-txt trim">직접 경험한 만큼, 더 생생하게.</span></p>
+									<picture class="icon"><source media="(max-width:1279px)" srcset="../assets/images/platform/mo/ico/ico_plus.svg"><img src="../assets/images/platform/ico/ico_plus.svg" alt=""></picture>
+								</div>
+								<p class="txt trim">공간의 무드부터 제품의 디테일까지.<br>직접 경험한 사람의 시선으로 전합니다.</p>
+							</li>
+							<li class="point-item ani-slide-top">
+								<div class="tit-area">
+									<p class="tit"><span class="num trim">03</span><span class="tit-txt trim">좋은 콘텐츠는 발견되어야 하니까.</span></p>
+									<picture class="icon"><source media="(max-width:1279px)" srcset="../assets/images/platform/mo/ico/ico_plus.svg"><img src="../assets/images/platform/ico/ico_plus.svg" alt=""></picture>
+								</div>
+								<p class="txt trim">블로그와 SNS를 통해 새로운 접점을 만들고,<br>브랜드가 발견될 기회를 넓혀갑니다.</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<!-- 03. campaign -->
+			<section class="sect sect-dailyview-campaign">
+				<div class="inner inner-wide">
+					<div class="dv-tit-area ani-slide-top">
+						<h2 class="tit trim">FROM EXPERIENCE<br>TO INFLUENCE.</h2>
+						<div class="sub-area">
+							<p class="sub-tit trim">브랜드가 다르면,<br>경험의 방식도 달라야 하니까.</p>
+							<p class="sub-txt trim">직접 방문하는 경험부터 일상 속 사용까지.<br>브랜드의 특성에 맞는 경험과 리뷰를 연결합니다.</p>
+						</div>
+					</div>
+					<ul class="campaign-list ani-group">
+						<li class="campaign-item ani-slide-top">
+							<div class="campaign-head">
+								<span class="badge trim">방문형 캠페인</span>
+								<span class="label trim">VISIT THE PLACE</span>
+							</div>
+							<div class="campaign-body">
+								<span class="img"><img src="../assets/images/dailyview/campaign/img_campaign_visit.jpg" alt="카페 테이블 위 아이스 커피"></span>
+								<div class="txt-area">
+									<p class="tit trim">VISIT &amp; EXPERIENCE</p>
+									<p class="txt trim">공간의 분위기부터 서비스의 디테일까지.<br>현장에서 경험한 순간을 생생한 리뷰로 전합니다.</p>
+								</div>
+							</div>
+						</li>
+						<li class="campaign-item ani-slide-top">
+							<div class="campaign-head">
+								<span class="badge trim">배송형 캠페인</span>
+								<span class="label trim">TRY THE PRODUCT</span>
+							</div>
+							<div class="campaign-body">
+								<span class="img"><img src="../assets/images/dailyview/campaign/img_campaign_try.jpg" alt="배송 상자 속 화장품 제품"></span>
+								<div class="txt-area">
+									<p class="tit trim">TRY &amp; REVIEW</p>
+									<p class="txt trim">제품의 디테일부터 일상 속 사용감까지.<br>직접 경험한 이야기를 생생한 리뷰로 전합니다.</p>
+								</div>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</section>
+
+			<!-- 04. process -->
+			<section class="sect sect-dailyview-process">
+				<div class="inner inner-wide">
+					<div class="dv-tit-area ani-slide-top">
+						<h2 class="tit trim">THE PROCESS<br>BEHIND THE STORY.</h2>
+						<div class="sub-area">
+							<p class="sub-tit trim">좋은 경험이 쌓여,<br>더 좋은 콘텐츠로 완성되기까지.</p>
+							<p class="sub-txt trim">참여자 모집부터 실제 체험, 리뷰 발행까지.<br>모든 과정을 하나의 흐름으로 연결합니다.</p>
+						</div>
+					</div>
+					<ol class="flow-list ani-group">
+						<li class="flow-item ani-slide-top">
+							<div class="num-area">
+								<p class="num trim">01</p>
+								<picture class="icon"><source media="(max-width:1279px)" srcset="../assets/images/platform/mo/ico/ico_plus.svg"><img src="../assets/images/platform/ico/ico_plus.svg" alt=""></picture>
+							</div>
+							<p class="eng trim">RECRUIT</p>
+							<div class="txt-area">
+								<p class="tit trim">참여자 모집</p>
+								<p class="txt trim">브랜드의 캠페인을 등록하고,<br>새로운 경험을 함께할<br>참여자를 모집합니다.</p>
+								<span class="tag">Open call</span>
+							</div>
+						</li>
+						<li class="flow-item ani-slide-top">
+							<div class="num-area">
+								<p class="num trim">02</p>
+								<picture class="icon"><source media="(max-width:1279px)" srcset="../assets/images/platform/mo/ico/ico_plus.svg"><img src="../assets/images/platform/ico/ico_plus.svg" alt=""></picture>
+							</div>
+							<p class="eng trim">MATCH</p>
+							<div class="txt-area">
+								<p class="tit trim">블로거 선정</p>
+								<p class="txt trim">컨텐츠와 활동 이력을 분석해,<br>브랜드에 적합한 블로거를<br>선정합니다.</p>
+								<span class="tag">Brand fit</span>
+							</div>
+						</li>
+						<li class="flow-item ani-slide-top">
+							<div class="num-area">
+								<p class="num trim">03</p>
+								<picture class="icon"><source media="(max-width:1279px)" srcset="../assets/images/platform/mo/ico/ico_plus.svg"><img src="../assets/images/platform/ico/ico_plus.svg" alt=""></picture>
+							</div>
+							<p class="eng trim">EXPERIENCE</p>
+							<div class="txt-area">
+								<p class="tit trim">방문 · 제품 체험</p>
+								<p class="txt trim">공간 방문부터 제품 사용까지,<br>직접 경험한 순간을<br>콘텐츠로 기록합니다.</p>
+								<span class="tag">Firsthand</span>
+							</div>
+						</li>
+						<li class="flow-item ani-slide-top">
+							<div class="num-area">
+								<p class="num trim">04</p>
+								<picture class="icon"><source media="(max-width:1279px)" srcset="../assets/images/platform/mo/ico/ico_plus.svg"><img src="../assets/images/platform/ico/ico_plus.svg" alt=""></picture>
+							</div>
+							<p class="eng trim">PUBLISH</p>
+							<div class="txt-area">
+								<p class="tit trim">리뷰 컨텐츠 발행</p>
+								<p class="txt trim">경험에서 나온 이야기를<br>블로그와 SNS를 통해<br>새로운 고객에게 전합니다.</p>
+								<span class="tag">Go live</span>
+							</div>
+						</li>
+					</ol>
+				</div>
+			</section>
+
+			<!-- 05. cta -->
+			<section class="sect sect-studio-cta">
+				<div class="inner inner-wide">
+					<div class="cta-area ani-group">
+						<h2 class="tit trim"><span class="line ani-slide-top">GO BEYOND</span><span class="line ani-slide-top">THE REVIEW.</span></h2>
+						<div class="cta-txt-area">
+							<p class="sub trim ani-slide-top">좋은 경험이 만드는 확실한 차이,<br>데일리뷰.</p>
+							<a href="javascript:void(0);" class="btn-shortcut ani-slide-top"><span class="trim">데일리뷰 바로가기</span><img src="../assets/images/platform/ico/ico_arrow_shortcut.svg" alt=""></a>
+							<p class="eng trim ani-slide-top">DAILY VIEW / REVIEW CONNECT.</p>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer id="footer" class="footer">
+			<div class="inner inner-wide">
+				<div class="footer-area">
+					<div class="footer-tit">
+						<p class="tit trim">HOT<br>ISSUE<br>MEDICAL</p>
+						<p class="copy">© 2026 Hotissue-medical. All Rights Reserved.</p>
+					</div>
+					<div class="footer-txt">
+						<a href="https://hotissuemedical.com/data/file/config/5d1ef0591698f4536eb8da9277d54f29_UkdZfQEo_d2fd67064d3707cd9753b0d0bb7b5df5d5bef48a.pdf" class="footer-download"><span>회사소개서</span><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_download.svg"><img src="../assets/images/main/ico/ico_download.svg" alt=""></picture></a>
+						<div class="footer-wrap">
+							<div class="footer-info">
+								<div class="footer-info-block">
+									<p class="tit">COMPANY</p>
+									<p class="txt"><span class="name">주식회사 핫이슈메디컬</span><br>대표 : 홍봉기<br>사업자등록번호 : 475-81-02711<br>핫이슈메디컬(법인) : 서울특별시 구로구 디지털로34길 55, 304호<br>데이뷰마케팅그룹(법인) : 서울특별시 구로구 디지털로34길 55, 305호</p>
+								</div>
+								<div class="footer-info-block">
+									<p class="tit">CONTACT</p>
+									<p class="txt">대표번호 : 02-862-9236<br>이메일 : hotissue8254@naver.com</p>
+								</div>
+							</div>
+							<a href="javascript:void(0);" class="footer-contact">
+								<picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/btn_contact_circle.svg"><img src="../assets/images/main/ico/btn_contact_circle.svg" alt=""></picture>
+								<span class="txt trim">프로젝트 문의하기</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<div class="quick-menu">
+			<ul class="quick-menu-list">
+				<li><a href="tel:02-862-9236" class="quick-menu-link"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_tel.svg"><img src="../assets/images/main/ico/ico_quick_tel.svg" alt="전화 문의"></picture></a></li>
+				<li><a href="https://pf.kakao.com/_lxdCVK" class="quick-menu-link quick-menu-kakao"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_kakao.svg"><img src="../assets/images/main/ico/ico_quick_kakao.svg" alt="카카오톡 문의"></picture></a></li>
+			</ul>
+			<button type="button" class="btn-quick-toggle" aria-expanded="false" aria-label="빠른 문의 열기"><img src="../assets/images/main/mo/ico/ico_quick_close.svg" alt=""></button>
+		</div>
+		<button type="button" class="btn-quick-top"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_top.svg"><img src="../assets/images/main/ico/ico_quick_top.svg" alt="맨 위로"></picture></button>
+	</div>
+</body>
+</html>
