@@ -236,8 +236,8 @@ ul.btn-area.btn-col > li:not(:nth-child(2n)) {margin-right:10px;}
 ul.btn-area.btn-col > li:nth-child(n+3) {margin-top:10px;}
 .btn {display:flex; flex-direction:row; justify-content:center; align-items:center; line-height:1.5; text-align:center; transition:all 0.2s ease;}
 .btn-sm {padding:0 10px; font-size:1.4rem;}
-.btn-md {padding:9px 15px; font-size:1.6rem;}
-.btn-lg {min-width:200px; padding:10px 30px; font-size:1.8rem; font-weight:500;}
+.btn-md {padding:9px 15px; font-size:1rem;}
+.btn-lg {min-width:200px; padding:10px 30px; font-size:1.125rem; font-weight:500;}
 .btn-xl {padding:9px 50px; font-size:2rem;}
 .btn-primary {background-color:var(--color-primary); border:1px solid var(--border-color-primary); color:var(--font-color-white);}
 .btn-secondary {background-color:var(--color-secondary); border:1px solid var(--border-color-secondary); color:var(--font-color-white);}
