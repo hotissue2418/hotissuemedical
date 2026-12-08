@@ -1,6 +1,9 @@
 @charset "utf-8";
 
 :root{
+	/* viewport: 스크롤바를 뺀 화면 폭의 1% (기본 1vw, common.js 가 실제 폭으로 덮어씀) */
+	--vw:1vw;
+
 	/* color */
 	--color-black:#000000;
 	--color-dark:#17191A;

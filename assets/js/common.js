@@ -1,5 +1,18 @@
 let lenis = null;
 
+/* --vw: 스크롤바를 뺀 화면 폭(html clientWidth)의 1% → CSS 에서 calc(N * var(--vw)) 로 사용
+   vw 는 PC 스크롤바 폭까지 포함해 실제 보이는 폭보다 커지므로 JS 로 보정 (JS 없으면 var.css 의 1vw 사용) */
+(function viewportUnitAction(){
+    const html = document.documentElement;
+
+    function update(){
+        html.style.setProperty("--vw", html.getBoundingClientRect().width / 100 + "px");	/* clientWidth 는 정수 반올림 → 소수점까지 */
+    }
+    update();
+    document.addEventListener("DOMContentLoaded", update);	/* body 가 생긴 뒤 스크롤바 반영 → 플러그인(ripples 등) 초기화 전에 값 확정 */
+    if(typeof ResizeObserver !== "undefined") new ResizeObserver(update).observe(html);
+})();
+
 $(function() {
     lenisAction();
     cursorFollowAction();

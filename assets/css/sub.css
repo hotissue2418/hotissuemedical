@@ -203,8 +203,8 @@
 	.studio .br-pc {display:none;}
 
 	/* sect-studio-visual (390x844): 원점 = 타이틀 글자 윗선 (15,125) */
-	.sect-studio-visual {height:auto; min-height:100vh; container-type:inline-size;}
-	.sect-studio-visual .inner-wide {--m:min(calc(100cqw / 390), 2px); grid-template-columns:calc(360 * var(--m)); justify-content:center; height:auto; padding-top:58px; padding-bottom:58px;}
+	.sect-studio-visual {height:auto; min-height:100vh;}
+	.sect-studio-visual .inner-wide {--m:min(calc(100 * var(--vw) / 390), 2px); grid-template-columns:calc(360 * var(--m)); justify-content:center; height:auto; padding-top:58px; padding-bottom:58px;}
 	/* 서브 문구: Figma 세로 중심 y333.5 (trim 없는 3줄 72px 기준 → 타이틀과 간격 23) */
 	.studio-visual-tit {gap:calc(23 * var(--m));}
 	.studio-visual-tit .tit {gap:calc(20 * var(--m)); font-size:calc(90 * var(--m));}
@@ -254,7 +254,7 @@
 	.standard-tit-area .sub-tit {font-size:1.25rem; letter-spacing:-1px; line-height:50px;}
 	.standard-tit-area .sub-txt {font-size:1rem; letter-spacing:-0.8px; line-height:24px;}
 	/* 이미지 영역: Figma 360x484, 값은 --g(=영역 폭/360) 기준 */
-	.standard-img-area {--g:calc(100cqw / 360); order:2; align-self:center; width:100%; max-width:600px; height:auto; aspect-ratio:360 / 484; margin-top:100px; container-type:inline-size;}
+	.standard-img-area {--g:min(calc(100 * var(--vw) / 390), calc(600px / 360)); order:2; align-self:center; width:100%; max-width:600px; height:auto; aspect-ratio:360 / 484; margin-top:100px;}
 	.standard-img-area .label {margin-top:calc(1 * var(--g)); font-size:0.75rem; letter-spacing:-0.12px;}
 	.standard-img-area .img-main {width:calc(275 * var(--g)); height:calc(340 * var(--g)); margin-top:calc(19 * var(--g));}
 	.standard-img-area .focus-frame {--corner:calc(20 * var(--g)); --corner-bw:1px; width:calc(215 * var(--g)); height:calc(260 * var(--g)); margin:calc(224 * var(--g)) 0 0 calc(145 * var(--g));}
@@ -346,7 +346,7 @@
 /* responsive: 모바일 (767px 이하) */
 @media screen and (max-width:767px) {
 	/* sect-studio-visual: --m 을 폭 기준(390)과 높이 기준 중 작은 값으로 → 내용 높이(갤러리 top 39 + 573 = 612) + 위아래 여백(58x2) + 하단 목차 바(60)가 화면 안에 다 들어옴 */
-	.sect-studio-visual .inner-wide {--m:min(calc(100cqw / 390), calc((100svh - 116px) / 612), 2px);}
+	.sect-studio-visual .inner-wide {--m:min(calc(100 * var(--vw) / 390), calc((100svh - 116px) / 612), 2px);}
 
 	/* standard-item: [before 45% | 화살표 20px 고정(양옆 5px) | after 텍스트 나머지] */
 	.standard-item .before {width:45%;}
@@ -560,7 +560,7 @@
 /* responsive: 모바일 (767px 이하) */
 @media screen and (max-width:767px) {
 	/* visual: --m 을 폭 기준(390)과 높이 기준 중 작은 값으로 → 내용 높이(121 + 433 = 554) + 위아래 여백(58x2)이 화면 안에 다 들어옴 */
-	.dailyview .sect-studio-visual .inner-wide {--m:min(calc(100cqw / 390), calc((100svh - 116px) / 554), 2px);}
+	.dailyview .sect-studio-visual .inner-wide {--m:min(calc(100 * var(--vw) / 390), calc((100svh - 116px) / 554), 2px);}
 
 	/* campaign: 1열 */
 	.campaign-list {flex-direction:column; align-items:stretch; gap:60px;}
@@ -662,7 +662,7 @@
 /* responsive: 모바일 (767px 이하) — 가격을 서비스명·설명 아래 오른쪽으로 */
 @media screen and (max-width:767px) {
 	/* visual: --m 을 폭 기준(390)과 높이 기준 중 작은 값으로 → 내용 높이(220 + 갤러리·문구 253 = 473) + 위아래 여백(58x2)이 화면 안에 다 들어옴 */
-	.price-guide .sect-studio-visual .inner-wide {--m:min(calc(100cqw / 390), calc((100svh - 116px) / 473), 2px);}
+	.price-guide .sect-studio-visual .inner-wide {--m:min(calc(100 * var(--vw) / 390), calc((100svh - 116px) / 473), 2px);}
 
 	.price-item {flex-direction:column; align-items:stretch; gap:20px; padding:30px 5px;}
 	.price-area.is-free {min-height:0;}
@@ -926,8 +926,8 @@
 	.company-tit-area .sub-txt {font-size:1rem; line-height:24px; white-space:normal;}
 
 	/* visual (390x844): 원점 (15,92), 360x634. --m 은 폭 기준 최대 2배 (sect-studio-visual 과 동일, 높이 기준은 767px 이하에서만) */
-	.sect-company-visual {height:auto; min-height:100vh; min-height:100svh; container-type:inline-size;}
-	.sect-company-visual .inner-wide {--m:min(calc(100cqw / 390), 2px); display:flex; justify-content:center; padding:58px 0;}
+	.sect-company-visual {height:auto; min-height:100vh; min-height:100svh;}
+	.sect-company-visual .inner-wide {--m:min(calc(100 * var(--vw) / 390), 2px); display:flex; justify-content:center; padding:58px 0;}
 	.sect-company-visual .inner-wide::after {display:none;}
 	.company-visual-area {--g:var(--m); width:calc(360 * var(--g)); height:calc(634 * var(--g)); margin-top:0;}
 	.company-visual-area .tit {font-size:calc(90 * var(--g));}
@@ -1038,7 +1038,7 @@
 /* responsive: 모바일 (767px 이하) */
 @media screen and (max-width:767px) {
 	/* visual: sect-studio-visual 과 같이 --m 을 폭 기준(390)과 높이 기준 중 작은 값으로 → 내용 높이(634) + 위아래 여백(58x2) + 하단 목차 바(60)가 화면 안에 다 들어옴 */
-	.sect-company-visual .inner-wide {--m:min(calc(100cqw / 390), calc((100svh - 116px) / 634), 2px);}
+	.sect-company-visual .inner-wide {--m:min(calc(100 * var(--vw) / 390), calc((100svh - 116px) / 634), 2px);}
 
 	/* team: 고정 중에는 화면 높이에 맞춰 여백·이미지를 축소 (--team-fit 은 sub.js companyTeamAction, 합계 530 = fitH) */
 	.sect-company-team.active .team-item {padding:calc(60px * var(--team-fit, 1)) 0;}
@@ -1354,8 +1354,8 @@
 	   MEDICAL 글자 위(40.1)를 잘라 영역 높이 495.8(MEDICAL 위 ~ ADVERTISING 아래), 안쪽 top 값은 시안 -40.1
 	   위아래 여백 = header 높이(58). --m 은 폭 기준(390) 배율, 최대 2배
 	   최소 높이 = 화면 높이(PC 와 같음), 남는 공간은 위아래로 똑같이 나뉨 */
-	.sect-medical-visual {border-bottom:1px solid var(--color-black); container-type:inline-size;}
-	.sect-medical-visual .inner-wide {--m:min(calc(100cqw / 390), 2px); align-items:center; margin-bottom:60px; padding:58px 0;}
+	.sect-medical-visual {border-bottom:1px solid var(--color-black);}
+	.sect-medical-visual .inner-wide {--m:min(calc(100 * var(--vw) / 390), 2px); align-items:center; margin-bottom:60px; padding:58px 0;}
 	.sect-medical-visual .inner-wide::after {display:none;}	/* 아래 선은 섹션 border-bottom 으로 */
 	.medical-visual-area {--g:var(--m); grid-template-rows:calc(495.8 * var(--g)); width:calc(360 * var(--g)); min-height:0;}	/* PC 의 최소 높이(화면 높이) 해제 */
 	.medical-visual-area .tit .reveal-mask {font-size:calc(90 * var(--g));}
