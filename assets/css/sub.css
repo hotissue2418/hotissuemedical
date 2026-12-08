@@ -422,7 +422,7 @@
 .experience-img-area {flex-shrink:0; width:calc(780 * var(--px));}
 .experience-img-area .img {display:block; aspect-ratio:780 / 517; overflow:hidden;}
 .experience-img-area .img img {display:block; width:100%; height:100%; object-fit:cover;}
-.experience-img-area .caption {margin-top:15px; color:var(--font-color-on-dark-secondary); font-size:max(0.75rem, calc(16 * var(--px))); letter-spacing:-0.01em; line-height:normal; text-transform:uppercase;}
+.experience-caption {margin-top:15px; color:var(--font-color-on-dark-secondary); font-size:max(0.75rem, calc(16 * var(--px))); letter-spacing:-0.01em; line-height:normal; text-transform:uppercase;}
 /* 번호 리스트: 올인 point-list 를 세로로 (간격 없이 위 선만, 마지막은 아래 선도) */
 .dailyview .point-list-col {flex:1 0 0; flex-direction:column; align-items:stretch; gap:0; min-width:0; margin-top:0;}
 .dailyview .point-list-col .point-item {gap:calc(20 * var(--px)); padding:calc(40 * var(--px)) calc(20 * var(--px));}
@@ -470,15 +470,20 @@
 
 /* responsive: 태블릿·모바일 (1279px 이하) — MO 시안 없음, 올인스튜디오 MO 값(390 기준)에 맞춰 구성 */
 @media screen and (max-width:1279px) {
-	/* sect-studio-visual: 타이틀 → 갤러리(360x351, 타이틀 기준 top 220) */
+	/* sect-studio-visual — figma-values-dailyview-mo.md 기준 (390x844)
+	   원점 = 타이틀 첫 마스크 윗선(Figma y≈136). 서브 문구 2줄은 HTML .br-mo */
 	.dailyview .studio-visual-tit {margin-top:0;}
-	.dailyview .studio-visual-gallery {width:calc(360 * var(--g)); height:calc(351 * var(--g)); margin:calc(220 * var(--m)) 0 0;}
-	.dailyview .studio-visual-gallery .img-01 {width:calc(340 * var(--g)); height:calc(206 * var(--g)); margin:calc(135 * var(--g)) 0 0 calc(10 * var(--g));}
-	.dailyview .studio-visual-gallery .img-02 {width:calc(140 * var(--g)); height:calc(105 * var(--g)); margin:0 0 0 calc(220 * var(--g));}
-	.dailyview .studio-visual-gallery .focus-frame {--corner:calc(25 * var(--g)); width:calc(360 * var(--g)); height:calc(226 * var(--g)); margin:calc(125 * var(--g)) 0 0;}
-	.dailyview .studio-visual-copy {margin:calc(115 * var(--g)) 0 0; font-size:calc(12 * var(--g));}
-	/* 테이프: 바깥 113x54 @ 갤러리 (0,290), 안쪽 110x26 */
-	.dailyview .studio-visual-gallery .deco-real-raw {width:calc(113 * var(--g)); height:calc(54 * var(--g)); margin:calc(290 * var(--g)) 0 0;}
+	.dailyview .studio-visual-tit .tit .reveal-mask-indent {padding-left:1em;}	/* VIEW 줄 들여쓰기 90 (90px 기준) */
+	/* gallery: Figma (15,257) 360x433 → 원점 기준 top 121. 우상 이미지 top(257) ~ 포커스 프레임 끝(690) */
+	.dailyview .studio-visual-gallery {width:calc(360 * var(--g)); height:calc(433 * var(--g)); margin:calc(121 * var(--m)) 0 0;}
+	.dailyview .studio-visual-gallery .img-01 {width:calc(330 * var(--g)); height:calc(199.535 * var(--g)); margin:calc(218.07 * var(--g)) 0 0 calc(15 * var(--g));}
+	/* 우상 이미지: 흰 테두리 1px, 오른쪽 끝 x376 (갤러리 밖 1). 타이틀(z-index 2) 아래에 깔림 */
+	.dailyview .studio-visual-gallery .img-02 {width:calc(200 * var(--g)); height:calc(150 * var(--g)); margin:0 0 0 calc(161 * var(--g)); border:1px solid var(--color-white);}
+	.dailyview .studio-visual-gallery .focus-frame {--corner:calc(25 * var(--g)); width:calc(360 * var(--g)); height:calc(230 * var(--g)); margin:calc(203 * var(--g)) 0 0;}
+	/* 문구: 오른쪽 끝 x376(= 우상 이미지 오른쪽 끝), 세로 중심 y426 (= 갤러리 기준 169) */
+	.dailyview .studio-visual-copy {margin:calc(169 * var(--g)) calc(-1 * var(--g)) 0 0; font-size:calc(12 * var(--g));}
+	/* 테이프: 바깥 112.981x53.584 @ 화면 (3,566) = 갤러리 (-12,309), 안쪽 110x26 rotate -15 */
+	.dailyview .studio-visual-gallery .deco-real-raw {width:calc(112.981 * var(--g)); height:calc(53.584 * var(--g)); margin:calc(309 * var(--g)) 0 0 calc(-12 * var(--g));}
 	.deco-real-raw .letter-deco,
 	.deco-price-check .letter-deco {width:calc(110 * var(--g)); height:calc(26 * var(--g));}
 	.deco-real-raw .img,
@@ -501,7 +506,10 @@
 	.sect-dailyview-experience {padding:116px 0 150px; border-radius:30px 30px 0 0;}
 	.experience-wrap {flex-direction:column; align-items:stretch; gap:60px; margin-top:80px;}
 	.experience-img-area {width:100%;}
-	.experience-img-area .caption {margin-top:10px; font-size:0.75rem;}
+	.experience-caption {margin-top:15px; font-size:0.75rem;}
+	/* 캡션 등장: PC 는 ani-fade-in(블러 페이드), 모바일·태블릿은 ani-slide-top 과 같은 슬라이드업 */
+	.experience-caption.ani-fade-in {filter:none; transform:translateY(100px);}
+	.experience-caption.ani-fade-in.on {transform:translateY(0);}
 	.dailyview .point-list-col {flex:none;}
 	.dailyview .point-list-col .point-item {gap:15px; padding:40px 20px;}
 
@@ -545,8 +553,8 @@
 
 /* responsive: 모바일 (767px 이하) */
 @media screen and (max-width:767px) {
-	/* visual: --m 을 폭 기준(390)과 높이 기준 중 작은 값으로 → 내용 높이(220 + 351 = 571) + 위아래 여백(58x2)이 화면 안에 다 들어옴 */
-	.dailyview .sect-studio-visual .inner-wide {--m:min(calc(100cqw / 390), calc((100svh - 116px) / 571), 2px);}
+	/* visual: --m 을 폭 기준(390)과 높이 기준 중 작은 값으로 → 내용 높이(121 + 433 = 554) + 위아래 여백(58x2)이 화면 안에 다 들어옴 */
+	.dailyview .sect-studio-visual .inner-wide {--m:min(calc(100cqw / 390), calc((100svh - 116px) / 554), 2px);}
 
 	/* campaign: 1열 */
 	.campaign-list {flex-direction:column; align-items:stretch; gap:60px;}
@@ -561,6 +569,7 @@
 	.flow-item:nth-child(n+3) {border-bottom:0;}
 	.flow-item:last-child {border-bottom:1px solid var(--font-color-on-dark-primary);}
 	.flow-item .num {font-size:2.5rem;}
+	.flow-item .txt br:nth-of-type(2) {display:none;}	/* 설명 3줄 → 2줄 (두 번째 줄바꿈만 숨김) */
 	.flow-item .eng {font-size:2.25rem;}
 	.flow-item .txt {font-size:0.875rem; letter-spacing:-0.7px; line-height:20px;}
 }

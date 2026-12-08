@@ -21,14 +21,3 @@
 	font-style:normal;
 	font-display:swap;
 }
-
-/* --------------------------------------------------------------------------
-   Tenor Sans
-   -------------------------------------------------------------------------- */
-@font-face{
-	font-family:"Tenor Sans";
-	src:url("./tenor-sans/TenorSans-Regular.ttf") format("truetype");
-	font-weight:400;
-	font-style:normal;
-	font-display:swap;
-}

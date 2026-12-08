@@ -123,7 +123,7 @@ textarea:focus {border-color:var(--border-color-secondary); transition:all 0.25s
 .form-area.form-reserve > .left-area {width:35%; height:100%; padding-right:95px;}
 .form-area.form-reserve > .right-area {width:calc(65% - 40px); height:100%; margin-left:40px;}
 .form-area.form-reserve .form-tit {position:relative; width:100%;}
-.form-area.form-reserve .form-tit .num {position:absolute; top:-20px; left:-20px; z-index:1; font-family:"Tenor Sans"; color:var(--font-color-pink); font-size:2.625rem; line-height:42px;}
+.form-area.form-reserve .form-tit .num {position:absolute; top:-20px; left:-20px; z-index:1; font-family:"Pretendard",sans-serif; color:var(--font-color-pink); font-size:2.625rem; line-height:42px;}
 .form-area.form-reserve .form-tit .tit {position:relative; z-index:2; font-size:1.25rem; font-weight:700;}
 .form-area.form-reserve .form-tit.form-req .tit::after {content:"*"; margin-left:2px; color:var(--color-secondary);}
 .form-area.form-reserve .form-cont {width:100%;}
@@ -485,7 +485,7 @@ i.ico-kakao {display:inline-block; width:13px; height:17px; margin-right:8px; ba
 .tit-area.tit-center {text-align:center;}
 .tit-area.tit-right {text-align:right;}
 .tit-area.tit-sect {position:relative;}
-.tit-area.tit-sect .tit {font-family:"Tenor Sans"; font-size:5rem;}
+.tit-area.tit-sect .tit {font-family:"Pretendard",sans-serif; font-size:5rem;}
 .tit-area.tit-sect .txt {margin:10px 0; font-size:1rem;}
 .tit-area.tit-sect .sub {font-size:1.5rem; font-weight:500;}
 .tit-area.tit-center-bar {position:relative; padding-top:175px;}
@@ -494,11 +494,11 @@ i.ico-kakao {display:inline-block; width:13px; height:17px; margin-right:8px; ba
 .tit-area.tit-default .tit {font-size:2.25rem; font-weight:600;}
 .tit-area.tit-default .txt {margin-top:25px; font-size:1.125rem;}
 .tit-area.tit-sub .txt {margin-bottom:15px; color:var(--font-color-white); font-size:1rem;}
-.tit-area.tit-sub .tit {margin-bottom:50px; font-family:"Tenor Sans"; color:var(--font-color-white); font-size:3.75rem; font-weight:400; line-height:60px;}
+.tit-area.tit-sub .tit {margin-bottom:50px; font-family:"Pretendard",sans-serif; color:var(--font-color-white); font-size:3.75rem; font-weight:400; line-height:60px;}
 .tit-area.tit-sub .tit .underline {display:inline-block; width:60px; height:60px; margin-left:20px; border-bottom:1px solid var(--border-color-white);}
 .tit-area.tit-sub .sub {margin-bottom:35px; color:var(--font-color-white); font-size:1.25rem; line-height:1.5;}
 .tit-area.tit-sub .tit + .sub {margin-top:-40px;} 
-.tit-area.tit-plus .tit {position:relative; padding-left:60px; font-family:"Tenor Sans"; font-size:1.875rem;}
+.tit-area.tit-plus .tit {position:relative; padding-left:60px; font-family:"Pretendard",sans-serif; font-size:1.875rem;}
 .tit-area.tit-plus .tit::before {content:""; position:absolute; top:50%; left:0; width:30px; height:2px; background-color:var(--color-dark); transform:translateY(-50%) rotate(0deg);}
 .tit-area.tit-plus .tit::after {content:""; position:absolute; top:50%; left:0; width:30px; height:2px; background-color:var(--color-dark); transform:translateY(-50%) rotate(90deg);}
 .tit-area.tit-plus .txt {padding-left:60px; margin-top:10px;}
@@ -510,7 +510,7 @@ i.ico-kakao {display:inline-block; width:13px; height:17px; margin-right:8px; ba
 .tit-area.tit-sect.tit-detail .txt {font-size:1rem;}
 .tit-area.tit-sect.tit-detail.tit-center-bar::before {height:120px;}
 .tit-area.tit-introduction .sub {font-size:1.125rem;}
-.tit-area.tit-introduction .tit {font-family:"Tenor Sans"; font-size:2.625rem;}
+.tit-area.tit-introduction .tit {font-family:"Pretendard",sans-serif; font-size:2.625rem;}
 .tit-area.tit-introduction .txt {position:relative; padding-top:130px;}
 .tit-area.tit-introduction .txt::before {content:""; position:absolute; top:40px; left:0; width:1px; height:50px; background-color:var(--color-dark);}
 .tit-area.tit-introduction .txt > strong {display:inline-block; width:100%; font-size:1.25rem; font-weight:600;}
@@ -597,7 +597,7 @@ i.ico-kakao {display:inline-block; width:13px; height:17px; margin-right:8px; ba
 .sect-location-list .location-area ul.btn-area.btn-list > li:not(:last-child) {margin-right:40px;}
 .sect-location-list .pc .notice-area {position:absolute; top:100%; left:50%; display:flex; flex-direction:row; justify-content:space-between; align-items:center; width:100%; max-width:1320px; padding:35px 60px; margin:0 auto; background-color:var(--color-white); box-shadow:0 0 5px 0 rgba(0,0,0,0.1); transform:translate(-50%,-50%);}
 .sect-location-list .pc .notice-area .txt-area {display:flex; flex-direction:row; justify-content:flex-start; align-items:center;}
-.sect-location-list .pc .notice-area .txt-area .txt {position:relative; width:max-content; padding-right:40px; color:var(--font-color-tertiary); font-family:"Tenor Sans"; font-size:1.375rem;}
+.sect-location-list .pc .notice-area .txt-area .txt {position:relative; width:max-content; padding-right:40px; color:var(--font-color-tertiary); font-family:"Pretendard",sans-serif; font-size:1.375rem;}
 .sect-location-list .pc .notice-area .txt-area .txt::before {content:""; position:absolute; top:50%; left:100%; width:40px; height:1px; background-color:var(--color-dark);}
 .sect-location-list .pc .notice-area .txt-area .tit {padding-left:80px; color:var(--font-color-gray01);}
 .sect-location-list .pc .notice-area .terms-list {display:flex; flex-direction:row; justify-content:flex-end; align-items:center; width:max-content; color:var(--font-color-gray01); font-size:0.875rem;}
@@ -607,7 +607,7 @@ i.ico-kakao {display:inline-block; width:13px; height:17px; margin-right:8px; ba
 .sect-location-list .mo .notice-area .notice-top {display:flex; flex-direction:row; justify-content:space-between; align-items:center; width:100%; padding:13px 25px; border-bottom:1px solid rgba(42,43,43,0.2);}
 .sect-location-list .mo .notice-area .notice-bottom {width:100%; padding:15px 25px;}
 .sect-location-list .mo .notice-area .txt-area {display:flex; flex-direction:row; justify-content:flex-start; align-items:center;}
-.sect-location-list .mo .notice-area .txt-area .txt {position:relative; width:max-content; color:var(--font-color-tertiary); font-family:"Tenor Sans"; font-size:1.125rem; font-weight:400;}
+.sect-location-list .mo .notice-area .txt-area .txt {position:relative; width:max-content; color:var(--font-color-tertiary); font-family:"Pretendard",sans-serif; font-size:1.125rem; font-weight:400;}
 .sect-location-list .mo .notice-area .txt-area .tit {color:var(--font-color-gray01); font-size:0.875rem;}
 .sect-location-list .mo .notice-area .terms-list {display:flex; flex-direction:row; justify-content:flex-end; align-items:censter; width:max-content; color:var(--font-color-gray01); font-size:0.75rem;}
 .sect-location-list .mo .notice-area .terms-list > li:not(:last-child) {position:relative; padding-right:10px; margin-right:10px;}
@@ -647,7 +647,7 @@ i.ico-kakao {display:inline-block; width:13px; height:17px; margin-right:8px; ba
 .board-area.board-gallery .board-list .txt-area .tit {font-size:1.125rem; font-weight:600;}
 .board-area.board-gallery .board-list .txt-area .etc {display:flex; flex-direction:row; justify-content:flex-start; align-items:center; width:100%;}
 .board-area.board-gallery .board-list .txt-area .etc .date {width:100%; color:var(--font-color-gray02); font-size:0.875rem;}
-.board-area.board-gallery .board-list .txt-area .etc .percent {color:var(--font-color-tertiary); font-family:"Tenor Sans"; font-size:1rem;}
+.board-area.board-gallery .board-list .txt-area .etc .percent {color:var(--font-color-tertiary); font-family:"Pretendard",sans-serif; font-size:1rem;}
 .board-area.board-gallery .board-list .txt-area .etc .percent > em {font-size:0.75rem;}
 .board-area.board-gallery .board-list > li > a:hover .img-area > img {transform:scale(1.1);}
 .board-area.board-gallery .board-list > li > a:hover .txt-area {background-color:var(--color-hover);}
