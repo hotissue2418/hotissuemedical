@@ -727,6 +727,7 @@ function portfolioSliderAction(){
             sliderMove:function(){
                 isDrag = true;
                 activeClear();
+                pressClear();
             },
             transitionEnd:function(){
                 if(isDrag || isMove) dragSync();
@@ -822,6 +823,32 @@ function portfolioSliderAction(){
         });
     }
 
+    /* 터치 누름 효과(1279px 이하): 카드를 누르면 PC 마우스 오버처럼 위로 올라옴(.is-press, sub.css)
+       - 손을 떼면 올라오는 움직임(0.3초)이 끝난 뒤 내려옴, 좌우로 끌기 시작하면 바로 내려옴(sliderMove)
+       - 카드 넓어짐(portfolio-hover-wide)이 켜진 페이지는 그 효과(.active)를 쓰므로 제외 */
+    const mqPress = window.matchMedia("(max-width:1279px)"),
+        pressTime = 300;
+    let pressTimer = null;
+
+    function pressClear(){
+        clearTimeout(pressTimer);
+        pressTimer = null;
+        $slider.find(".portfolio-link.is-press").removeClass("is-press");
+    }
+
+    if(!useWide){
+        $slider.on("touchstart", ".portfolio-link", function(){
+            if(!mqPress.matches) return;
+            pressClear();
+            $(this).addClass("is-press");
+        }).on("touchend touchcancel", function(){
+            clearTimeout(pressTimer);
+            pressTimer = setTimeout(pressClear, pressTime);
+        });
+        /* 상세로 갔다가 뒤로 가기로 돌아왔을 때(페이지 보관 복원) 올라간 채로 남지 않게 */
+        $(window).on("pageshow", pressClear);
+    }
+
     /* 순번(소수 포함)에 해당하는 Swiper 위치: 가운데 정렬 기준 snapGrid 사이를 보간 */
     function idxTranslate(pos){
         const grid = portfolioSwiper.snapGrid,
@@ -887,9 +914,11 @@ function portfolioSliderAction(){
             return;
         }
 
+        /* 고정 위치는 섹션이 화면 위로 잘리지 않는 범위(화면높이 - 섹션높이, 최대 0) 안에서만 올림
+           → 섹션이 화면 안에 다 들어오면(PC: sub.css 에서 --px 를 화면 높이에 맞춤) 0 → 타이틀~페이지 바가 고정 내내 한 화면에 보임 */
         const winH = window.innerHeight,
             center = $slider[0].offsetTop + $slider.outerHeight() / 2,
-            pinTop = Math.min(0, winH / 2 - center),
+            pinTop = Math.max(Math.min(0, winH / 2 - center), Math.min(0, Math.ceil(winH - $sect.outerHeight()))),	/* ceil: 1px 미만 차이(소수점 크기)는 무시 */
             grid = portfolioSwiper.snapGrid;
 
         distance = Math.round(Math.abs((grid[last] || 0) - (grid[first] || 0)) * scrollRate);
