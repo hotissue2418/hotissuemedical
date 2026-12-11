@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<title>문의 남기기 | 핫이슈메디컬</title>
+	<meta name="viewport" id="meta_viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=3, user-scalable=no">
+	<link rel="stylesheet" href="../assets/style.css">
+	<script src="../assets/js/jquery-3.7.1.js"></script>
+	<script src="../assets/js/plugin/lenis/lenis.min.js"></script>
+	<script src="../assets/js/plugin/swiper/swiper.min.js"></script>
+	<script src="../assets/js/common.js"></script>
+	<script src="../assets/js/main.js"></script>
+	<script src="../assets/js/sub.js"></script>
+</head>
+<body>
+	<div id="skipMenu" class="skip-menu">
+		<a href="#container">본문 바로가기</a>
+	</div>
+	<div id="wrapper" class="wrapper">
+		<header id="header" class="header">
+			<div class="header-wrap">
+				<div class="logo">
+					<a href="./main.html">
+						<img class="part1" src="../assets/images/main/ico/logo_part1.svg" alt="">
+						<img class="part2" src="../assets/images/main/ico/logo_part2.svg" alt="">
+						<img class="part3" src="../assets/images/main/ico/logo_part3.svg" alt="">
+						<span class="blind">핫이슈메디컬</span>
+					</a>
+				</div>
+				<nav class="gnb" aria-label="주요 메뉴">
+					<ul class="gnb-menu">
+						<li class="gnb-menu-item"><a href="./main.html" class="gnb-menu-link trim">HOME</a></li>
+						<li class="gnb-menu-item"><a href="./about.html" class="gnb-menu-link trim">ABOUT</a></li>
+						<li class="gnb-menu-item" data-depth="1">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PLATFORM</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="2">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">MARKETING</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="3">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PORTFOLIO</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="4">
+							<a href="./inquiry_list.html" class="gnb-menu-link trim" aria-current="page">INQUIRY</a>
+						</li>
+					</ul>
+				</nav>
+				<a href="./contact.html" class="btn-contact trim">CONTACT</a>
+				<button type="button" class="btn-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="moMenu"><span></span><span></span></button>
+			</div>
+		</header>
+		<div class="gnb-depth-area">
+			<ul class="gnb-depth" data-depth="1">
+				<li><a href="./platform_01.html">데일리뷰</a></li>
+				<li><a href="./platform_02.html">올인스튜디오</a></li>
+				<li><a href="./platform_03.html">마켓뷰티</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="2">
+				<li><a href="./marketing_01.html">병원광고</a></li>
+				<li><a href="./marketing_02.html">병원마케팅</a></li>
+				<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+				<li><a href="./marketing_04.html">피부과마케팅</a></li>
+				<li><a href="./marketing_05.html">치과마케팅</a></li>
+				<li><a href="./marketing_06.html">비용안내</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="3">
+				<li><a href="./portfolio_01.html">브랜드필름</a></li>
+				<li><a href="./portfolio_02.html">홈페이지</a></li>
+				<li><a href="./portfolio_03.html">SNS광고</a></li>
+				<li><a href="./portfolio_04.html">브랜드블로그</a></li>
+				<li><a href="./portfolio_05.html">이벤트비주얼</a></li>
+			</ul>
+		</div>
+
+		<nav id="moMenu" class="mo-menu" aria-label="모바일 메뉴" data-lenis-prevent>
+			<ul class="mo-menu-list">
+				<li class="mo-menu-item"><a href="./main.html" class="mo-menu-link trim">HOME</a></li>
+				<li class="mo-menu-item"><a href="./about.html" class="mo-menu-link trim">ABOUT</a></li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PLATFORM</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./platform_01.html">데일리뷰</a></li>
+						<li><a href="./platform_02.html">올인스튜디오</a></li>
+						<li><a href="./platform_03.html">마켓뷰티</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">MARKETING</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./marketing_01.html">병원광고</a></li>
+						<li><a href="./marketing_02.html">병원마케팅</a></li>
+						<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+						<li><a href="./marketing_04.html">피부과마케팅</a></li>
+						<li><a href="./marketing_05.html">치과마케팅</a></li>
+						<li><a href="./marketing_06.html">비용안내</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PORTFOLIO</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./portfolio_01.html">브랜드필름</a></li>
+						<li><a href="./portfolio_02.html">홈페이지</a></li>
+						<li><a href="./portfolio_03.html">SNS광고</a></li>
+						<li><a href="./portfolio_04.html">브랜드블로그</a></li>
+						<li><a href="./portfolio_05.html">이벤트비주얼</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item"><a href="./inquiry_list.html" class="mo-menu-link trim" aria-current="page">INQUIRY</a></li>
+			</ul>
+			<a href="./contact.html" class="mo-menu-contact trim">CONTACT</a>
+		</nav>
+
+		<main id="container" class="container studio inquiry">
+			<!-- INQUIRY 입력 — figma-values-inquiry-write-pc.md (head 는 inquiry_list.html 과 동일) -->
+			<section class="sect sect-inquiry sect-inquiry-write">
+				<div class="inner inner-wide">
+					<!-- head: 타이틀 + 설명 + 문의 남기기 -->
+					<div class="inquiry-head view-ani">
+						<div class="inquiry-head-tit">
+							<p class="sub reveal-mask" style="--i:0;"><span class="view-mask-txt">궁금한 이야기부터 새로운 프로젝트까지.</span></p>
+							<h1 class="tit" style="--i:1;" aria-label="LET'S TALK"><span class="reveal-mask" aria-hidden="true"><span class="view-mask-txt trim">LET'S TALK</span></span></h1>
+						</div>
+						<div class="inquiry-head-txt">
+							<p class="tit view-mask" style="--i:2;"><span class="view-mask-txt trim">모든 시작에는<br class="br-pc"> 질문이 있으니까.</span></p>
+							<p class="txt view-mask" style="--i:3;"><span class="view-mask-txt trim">브랜드의 다음 장면,<br class="br-pc"> 지금의 고민에서 시작하세요.</span></p>
+						</div>
+						<div class="view-mask btn-inquiry-mask" style="--i:4;">
+							<a href="#inquiryForm" class="btn-inquiry view-mask-txt" aria-current="page">
+								<span class="trim">문의 남기기</span>
+								<span class="ico" aria-hidden="true"><img src="../assets/images/inquiry/ico_arrow_btn.svg" alt=""><img class="ico-on" src="../assets/images/inquiry/ico_arrow_btn_on.svg" alt=""></span>
+							</a>
+						</div>
+					</div>
+
+					<!-- 입력 폼: 제출(문의하기)은 개발 연동 영역 → 퍼블리싱에서는 필수 항목 확인만 (sub.js inquiryWriteAction) -->
+					<form id="inquiryForm" class="inquiry-form view-ani-fade" style="--i:5;" action="javascript:void(0);">
+						<div class="inquiry-form-list">
+							<div class="inquiry-form-row inquiry-form-half">
+								<div class="inquiry-field">
+									<label for="inquiryName" class="inquiry-label">담당자명<span class="req" aria-hidden="true">*</span><span class="blind">(필수)</span></label>
+									<input type="text" id="inquiryName" name="name" class="inquiry-input" placeholder="성함을 입력해 주세요." autocomplete="name" required>
+								</div>
+								<div class="inquiry-field">
+									<label for="inquiryEmail" class="inquiry-label">이메일<span class="req" aria-hidden="true">*</span><span class="blind">(필수)</span></label>
+									<input type="email" id="inquiryEmail" name="email" class="inquiry-input" placeholder="이메일을 입력해 주세요." autocomplete="email" required>
+								</div>
+							</div>
+							<div class="inquiry-form-row">
+								<div class="inquiry-field">
+									<p id="inquiryCateLabel" class="inquiry-label">상담 분야<span class="req" aria-hidden="true">*</span><span class="blind">(필수)</span></p>
+									<ul class="inquiry-cate-list" role="radiogroup" aria-labelledby="inquiryCateLabel">
+										<li><label class="inquiry-cate-chip"><input type="radio" name="category" value="브랜드 블로그" checked><span>브랜드 블로그</span></label></li>
+										<li><label class="inquiry-cate-chip"><input type="radio" name="category" value="키워드 노출광고"><span>키워드 노출광고</span></label></li>
+										<li><label class="inquiry-cate-chip"><input type="radio" name="category" value="체험단"><span>체험단</span></label></li>
+										<li><label class="inquiry-cate-chip"><input type="radio" name="category" value="네이버 검색광고"><span>네이버 검색광고</span></label></li>
+										<li><label class="inquiry-cate-chip"><input type="radio" name="category" value="웹사이트 제작"><span>웹사이트 제작</span></label></li>
+										<li><label class="inquiry-cate-chip"><input type="radio" name="category" value="일반상담"><span>일반상담</span></label></li>
+									</ul>
+								</div>
+							</div>
+							<div class="inquiry-form-row">
+								<div class="inquiry-field">
+									<label for="inquiryKeyword" class="inquiry-label">관심 키워드</label>
+									<input type="text" id="inquiryKeyword" name="keyword" class="inquiry-input" placeholder="관심 있는 키워드를 입력해 주세요.">
+								</div>
+							</div>
+							<div class="inquiry-form-row">
+								<div class="inquiry-field">
+									<label for="inquiryContent" class="inquiry-label">문의 내용<span class="req" aria-hidden="true">*</span><span class="blind">(필수)</span></label>
+									<textarea id="inquiryContent" name="content" class="inquiry-textarea" placeholder="문의 내용을 입력해 주세요." required data-lenis-prevent></textarea>
+								</div>
+							</div>
+							<div class="inquiry-form-row">
+								<div class="inquiry-field">
+									<label for="inquiryPassword" class="inquiry-label">비밀번호<span class="req" aria-hidden="true">*</span><span class="blind">(필수)</span></label>
+									<input type="password" id="inquiryPassword" name="password" class="inquiry-input" placeholder="비밀번호를 입력해 주세요." autocomplete="new-password" required>
+								</div>
+							</div>
+						</div>
+
+						<div class="inquiry-submit-area">
+							<button type="submit" class="btn-submit">문의하기</button>
+							<div class="inquiry-agree">
+								<input type="checkbox" id="inquiryAgree" name="agree" class="chk-agree" required>
+								<label for="inquiryAgree" class="agree-label"><span class="box" aria-hidden="true"><img src="../assets/images/inquiry/ico_check_on.svg" alt=""></span><span class="txt">[필수] 개인정보 수집 및 이용에 동의합니다.</span></label>
+								<button type="button" class="btn-terms" aria-haspopup="dialog" aria-controls="inquiryTermsModal">약관확인</button>
+							</div>
+						</div>
+					</form>
+				</div>
+			</section>
+
+			<!-- 개인정보 처리 방침 모달: 약관확인을 누르면 .on (sub.js inquiryTermsAction) -->
+			<div id="inquiryTermsModal" class="inquiry-modal inquiry-terms-modal" role="dialog" aria-modal="true" aria-labelledby="inquiryTermsTit" aria-hidden="true" data-lenis-prevent>
+				<div class="inquiry-modal-dim"></div>
+				<div class="inquiry-modal-inner">
+					<div class="terms-head">
+						<div class="close-area"><button type="button" class="btn-close"><img src="../assets/images/inquiry/ico_close.svg" alt="닫기"></button></div>
+						<p id="inquiryTermsTit" class="tit trim">개인정보 처리 방침</p>
+					</div>
+					<ul class="terms-list">
+						<li>
+							<p class="tit trim">개인정보의 수집ㆍ이용 목적</p>
+							<p class="txt trim">핫이슈메디컬 상담 문의사항에 답변을 드리기 위한 목적으로 귀하의 개인정보를 수집 및 이용을 처리합니다.</p>
+						</li>
+						<li>
+							<p class="tit trim">수집하는 개인정보의 항목</p>
+							<p class="txt trim">문의자의 이름, 연락처, 이메일, 소속(회사명/직함)</p>
+						</li>
+						<li>
+							<p class="tit trim">개인정보의 보유 및 이용기간</p>
+							<p class="txt trim">핫이슈메디컬은 개인정보 수집 및 이용목적이 달성된 후에는 해당 정보를 지체없이 파기합니다.<br>단, 관계법령의 규정에 의하여 보존할 필요가 있는 경우 핫이슈메디컬은 관계법령이 정한 일정 기간동안 개인정보를 보관합니다.</p>
+						</li>
+						<li>
+							<p class="tit trim">개인정보 수집동의 거부</p>
+							<p class="txt trim">귀하는 개인정보 수집 동의를 거부할 수 있으며, 이 경우에는 상담문의 답변이 제한됩니다.</p>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</main>
+
+		<footer id="footer" class="footer">
+			<div class="inner inner-wide">
+				<div class="footer-area">
+					<div class="footer-tit">
+						<p class="tit trim">HOT<br>ISSUE<br>MEDICAL</p>
+						<p class="copy">© 2026 Hotissue-medical. All Rights Reserved.</p>
+					</div>
+					<div class="footer-txt">
+						<a href="https://hotissuemedical.com/data/file/config/5d1ef0591698f4536eb8da9277d54f29_UkdZfQEo_d2fd67064d3707cd9753b0d0bb7b5df5d5bef48a.pdf" class="footer-download"><span>회사소개서</span><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_download.svg"><img src="../assets/images/main/ico/ico_download.svg" alt=""></picture></a>
+						<div class="footer-wrap">
+							<div class="footer-info">
+								<div class="footer-info-block">
+									<p class="tit">COMPANY</p>
+									<p class="txt"><span class="name">주식회사 핫이슈메디컬</span><br>대표 : 홍봉기<br>사업자등록번호 : 475-81-02711<br>핫이슈메디컬(법인) : 서울특별시 구로구 디지털로34길 55, 304호<br>데이뷰마케팅그룹(법인) : 서울특별시 구로구 디지털로34길 55, 305호</p>
+								</div>
+								<div class="footer-info-block">
+									<p class="tit">CONTACT</p>
+									<p class="txt">대표번호 : 02-862-9236<br>이메일 : hotissue8254@naver.com</p>
+								</div>
+							</div>
+							<a href="./contact.html" class="footer-contact">
+								<picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/btn_contact_circle.svg"><img src="../assets/images/main/ico/btn_contact_circle.svg" alt=""></picture>
+								<span class="txt trim">프로젝트 문의하기</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<div class="quick-menu">
+			<ul class="quick-menu-list">
+				<li><a href="tel:02-862-9236" class="quick-menu-link"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_tel.svg"><img src="../assets/images/main/ico/ico_quick_tel.svg" alt="전화 문의"></picture></a></li>
+				<li><a href="https://pf.kakao.com/_lxdCVK" class="quick-menu-link quick-menu-kakao"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_kakao.svg"><img src="../assets/images/main/ico/ico_quick_kakao.svg" alt="카카오톡 문의"></picture></a></li>
+			</ul>
+			<button type="button" class="btn-quick-toggle" aria-expanded="false" aria-label="빠른 문의 열기"><img src="../assets/images/main/mo/ico/ico_quick_close.svg" alt=""></button>
+		</div>
+		<button type="button" class="btn-quick-top"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_top.svg"><img src="../assets/images/main/ico/ico_quick_top.svg" alt="맨 위로"></picture></button>
+	</div>
+</body>
+</html>

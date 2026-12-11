@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<title>홈페이지 | 핫이슈메디컬</title>
+	<meta name="viewport" id="meta_viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=3, user-scalable=no">
+	<link rel="stylesheet" href="../assets/style.css">
+	<script src="../assets/js/jquery-3.7.1.js"></script>
+	<script src="../assets/js/plugin/lenis/lenis.min.js"></script>
+	<script src="../assets/js/plugin/swiper/swiper.min.js"></script>
+	<script src="../assets/js/common.js"></script>
+	<script src="../assets/js/main.js"></script>
+	<script src="../assets/js/sub.js"></script>
+</head>
+<body>
+	<div id="skipMenu" class="skip-menu">
+		<a href="#container">본문 바로가기</a>
+	</div>
+	<div id="wrapper" class="wrapper">
+		<header id="header" class="header">
+			<div class="header-wrap">
+				<div class="logo">
+					<a href="./main.html">
+						<img class="part1" src="../assets/images/main/ico/logo_part1.svg" alt="">
+						<img class="part2" src="../assets/images/main/ico/logo_part2.svg" alt="">
+						<img class="part3" src="../assets/images/main/ico/logo_part3.svg" alt="">
+						<span class="blind">핫이슈메디컬</span>
+					</a>
+				</div>
+				<nav class="gnb" aria-label="주요 메뉴">
+					<ul class="gnb-menu">
+						<li class="gnb-menu-item"><a href="./main.html" class="gnb-menu-link trim">HOME</a></li>
+						<li class="gnb-menu-item"><a href="./about.html" class="gnb-menu-link trim">ABOUT</a></li>
+						<li class="gnb-menu-item" data-depth="1">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PLATFORM</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="2">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">MARKETING</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="3">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PORTFOLIO</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="4">
+							<a href="./inquiry_list.html" class="gnb-menu-link trim">INQUIRY</a>
+						</li>
+					</ul>
+				</nav>
+				<a href="./contact.html" class="btn-contact trim">CONTACT</a>
+				<button type="button" class="btn-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="moMenu"><span></span><span></span></button>
+			</div>
+		</header>
+		<div class="gnb-depth-area">
+			<ul class="gnb-depth" data-depth="1">
+				<li><a href="./platform_01.html">데일리뷰</a></li>
+				<li><a href="./platform_02.html">올인스튜디오</a></li>
+				<li><a href="./platform_03.html">마켓뷰티</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="2">
+				<li><a href="./marketing_01.html">병원광고</a></li>
+				<li><a href="./marketing_02.html">병원마케팅</a></li>
+				<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+				<li><a href="./marketing_04.html">피부과마케팅</a></li>
+				<li><a href="./marketing_05.html">치과마케팅</a></li>
+				<li><a href="./marketing_06.html">비용안내</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="3">
+				<li><a href="./portfolio_01.html">브랜드필름</a></li>
+				<li><a href="./portfolio_02.html" aria-current="page">홈페이지</a></li>
+				<li><a href="./portfolio_03.html">SNS광고</a></li>
+				<li><a href="./portfolio_04.html">브랜드블로그</a></li>
+				<li><a href="./portfolio_05.html">이벤트비주얼</a></li>
+			</ul>
+		</div>
+
+		<nav id="moMenu" class="mo-menu" aria-label="모바일 메뉴" data-lenis-prevent>
+			<ul class="mo-menu-list">
+				<li class="mo-menu-item"><a href="./main.html" class="mo-menu-link trim">HOME</a></li>
+				<li class="mo-menu-item"><a href="./about.html" class="mo-menu-link trim">ABOUT</a></li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PLATFORM</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./platform_01.html">데일리뷰</a></li>
+						<li><a href="./platform_02.html">올인스튜디오</a></li>
+						<li><a href="./platform_03.html">마켓뷰티</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">MARKETING</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./marketing_01.html">병원광고</a></li>
+						<li><a href="./marketing_02.html">병원마케팅</a></li>
+						<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+						<li><a href="./marketing_04.html">피부과마케팅</a></li>
+						<li><a href="./marketing_05.html">치과마케팅</a></li>
+						<li><a href="./marketing_06.html">비용안내</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PORTFOLIO</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./portfolio_01.html">브랜드필름</a></li>
+						<li><a href="./portfolio_02.html" aria-current="page">홈페이지</a></li>
+						<li><a href="./portfolio_03.html">SNS광고</a></li>
+						<li><a href="./portfolio_04.html">브랜드블로그</a></li>
+						<li><a href="./portfolio_05.html">이벤트비주얼</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item"><a href="./inquiry_list.html" class="mo-menu-link trim">INQUIRY</a></li>
+			</ul>
+			<a href="./contact.html" class="mo-menu-contact trim">CONTACT</a>
+		</nav>
+
+		<!-- 카드 정방형 넓어짐 애니메이션 임시 해제: 다시 쓰려면 아래 main 을 지우고 이 주석의 main 으로 되돌림 (sub.css·sub.js 의 portfolio-hover-wide 코드는 그대로 있음)
+		<main id="container" class="container studio portfolio portfolio-hover-wide">
+		-->
+		<main id="container" class="container studio portfolio">
+			<!-- 01. visual (portfolio list) -->
+			<section class="sect sect-portfolio-visual">
+				<div class="inner inner-wide">
+					<div class="portfolio-visual-tit reveal-area">
+						<h1 class="tit" aria-label="PORTFOLIO HOMEPAGE">
+							<span class="reveal-mask" aria-hidden="true"><span class="reveal-txt trim">PORTFOLIO</span></span>
+							<span class="reveal-mask" aria-hidden="true"><span class="reveal-txt trim">HOMEPAGE</span></span>
+						</h1>
+						<p class="sub reveal-mask"><span class="reveal-txt">감각을 넘어, 결과로.</span></p>
+					</div>
+				</div>
+				<div class="swiper-container portfolio-slider">
+					<ul class="swiper-wrapper portfolio-list">
+						<li class="swiper-slide portfolio-item"><a href="./portfolio_view_02.html" class="portfolio-link"><span class="img"><img src="../assets/images/portfolio/homepage/img_thumb01.jpg" alt="DAYBEAU CLINIC 홈페이지"></span><span class="tit" aria-hidden="true"><span class="tit-txt">DAYBEAU CLINIC</span></span></a></li>
+						<li class="swiper-slide portfolio-item"><a href="./portfolio_view_02.html" class="portfolio-link"><span class="img"><img src="../assets/images/portfolio/homepage/img_thumb02.jpg" alt="BEAUCUS CLINIC 홈페이지"></span><span class="tit" aria-hidden="true"><span class="tit-txt">BEAUCUS CLINIC</span></span></a></li>
+						<li class="swiper-slide portfolio-item"><a href="./portfolio_view_02.html" class="portfolio-link"><span class="img"><img src="../assets/images/portfolio/homepage/img_thumb03.jpg" alt="CURVE LINE CLINIC 홈페이지"></span><span class="tit" aria-hidden="true"><span class="tit-txt">CURVE LINE CLINIC</span></span></a></li>
+						<li class="swiper-slide portfolio-item"><a href="./portfolio_view_02.html" class="portfolio-link"><span class="img"><img src="../assets/images/portfolio/homepage/img_thumb04.jpg" alt="E THINK DENTAL CLINIC 홈페이지"></span><span class="tit" aria-hidden="true"><span class="tit-txt">E THINK DENTAL CLINIC</span></span></a></li>
+						<li class="swiper-slide portfolio-item"><a href="./portfolio_view_02.html" class="portfolio-link"><span class="img"><img src="../assets/images/portfolio/homepage/img_thumb05.jpg" alt="NEAUVIA KOREA 홈페이지"></span><span class="tit" aria-hidden="true"><span class="tit-txt">NEAUVIA KOREA</span></span></a></li>
+						<li class="swiper-slide portfolio-item"><a href="./portfolio_view_02.html" class="portfolio-link"><span class="img"><img src="../assets/images/portfolio/homepage/img_thumb06.jpg" alt="YOONJEEYONG CLINIC 홈페이지"></span><span class="tit" aria-hidden="true"><span class="tit-txt">YOONJEEYONG CLINIC</span></span></a></li>
+						<li class="swiper-slide portfolio-item"><a href="./portfolio_view_02.html" class="portfolio-link"><span class="img"><img src="../assets/images/portfolio/homepage/img_thumb07.jpg" alt="BEAYTYQUE CLINIC 홈페이지"></span><span class="tit" aria-hidden="true"><span class="tit-txt">BEAYTYQUE CLINIC</span></span></a></li>
+						<li class="swiper-slide portfolio-item"><a href="./portfolio_view_02.html" class="portfolio-link"><span class="img"><img src="../assets/images/portfolio/homepage/img_thumb08.jpg" alt="LIMDOSUN HEART CLINIC 홈페이지"></span><span class="tit" aria-hidden="true"><span class="tit-txt">LIMDOSUN HEART CLINIC</span></span></a></li>
+						<li class="swiper-slide portfolio-item"><a href="./portfolio_view_02.html" class="portfolio-link"><span class="img"><img src="../assets/images/portfolio/homepage/img_thumb09.jpg" alt="ANNEBLANC CLINIC 홈페이지"></span><span class="tit" aria-hidden="true"><span class="tit-txt">ANNEBLANC CLINIC</span></span></a></li>
+					</ul>
+				</div>
+				<div class="portfolio-progress" aria-hidden="true"><span class="bar"></span></div>
+			</section>
+		</main>
+
+		<footer id="footer" class="footer">
+			<div class="inner inner-wide">
+				<div class="footer-area">
+					<div class="footer-tit">
+						<p class="tit trim">HOT<br>ISSUE<br>MEDICAL</p>
+						<p class="copy">© 2026 Hotissue-medical. All Rights Reserved.</p>
+					</div>
+					<div class="footer-txt">
+						<a href="https://hotissuemedical.com/data/file/config/5d1ef0591698f4536eb8da9277d54f29_UkdZfQEo_d2fd67064d3707cd9753b0d0bb7b5df5d5bef48a.pdf" class="footer-download"><span>회사소개서</span><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_download.svg"><img src="../assets/images/main/ico/ico_download.svg" alt=""></picture></a>
+						<div class="footer-wrap">
+							<div class="footer-info">
+								<div class="footer-info-block">
+									<p class="tit">COMPANY</p>
+									<p class="txt"><span class="name">주식회사 핫이슈메디컬</span><br>대표 : 홍봉기<br>사업자등록번호 : 475-81-02711<br>핫이슈메디컬(법인) : 서울특별시 구로구 디지털로34길 55, 304호<br>데이뷰마케팅그룹(법인) : 서울특별시 구로구 디지털로34길 55, 305호</p>
+								</div>
+								<div class="footer-info-block">
+									<p class="tit">CONTACT</p>
+									<p class="txt">대표번호 : 02-862-9236<br>이메일 : hotissue8254@naver.com</p>
+								</div>
+							</div>
+							<a href="./contact.html" class="footer-contact">
+								<picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/btn_contact_circle.svg"><img src="../assets/images/main/ico/btn_contact_circle.svg" alt=""></picture>
+								<span class="txt trim">프로젝트 문의하기</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<div class="quick-menu">
+			<ul class="quick-menu-list">
+				<li><a href="tel:02-862-9236" class="quick-menu-link"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_tel.svg"><img src="../assets/images/main/ico/ico_quick_tel.svg" alt="전화 문의"></picture></a></li>
+				<li><a href="https://pf.kakao.com/_lxdCVK" class="quick-menu-link quick-menu-kakao"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_kakao.svg"><img src="../assets/images/main/ico/ico_quick_kakao.svg" alt="카카오톡 문의"></picture></a></li>
+			</ul>
+			<button type="button" class="btn-quick-toggle" aria-expanded="false" aria-label="빠른 문의 열기"><img src="../assets/images/main/mo/ico/ico_quick_close.svg" alt=""></button>
+		</div>
+		<button type="button" class="btn-quick-top"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_top.svg"><img src="../assets/images/main/ico/ico_quick_top.svg" alt="맨 위로"></picture></button>
+	</div>
+</body>
+</html>

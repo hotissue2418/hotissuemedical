@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<title>윤지영의원 | 홈페이지 | 핫이슈메디컬</title>
+	<meta name="viewport" id="meta_viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=3, user-scalable=no">
+	<link rel="stylesheet" href="../assets/style.css">
+	<!-- FONTS 항목의 글꼴 이름 표시용: 글꼴 이름에 쓰인 글자만 불러옴 (text=) -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=Gowun+Batang&text=Cormorant%20GaramondGowun%20Batang&display=swap">
+	<script src="../assets/js/jquery-3.7.1.js"></script>
+	<script src="../assets/js/plugin/lenis/lenis.min.js"></script>
+	<script src="../assets/js/plugin/swiper/swiper.min.js"></script>
+	<script src="../assets/js/common.js"></script>
+	<script src="../assets/js/main.js"></script>
+	<script src="../assets/js/sub.js"></script>
+</head>
+<body>
+	<div id="skipMenu" class="skip-menu">
+		<a href="#container">본문 바로가기</a>
+	</div>
+	<div id="wrapper" class="wrapper">
+		<header id="header" class="header">
+			<div class="header-wrap">
+				<div class="logo">
+					<a href="./main.html">
+						<img class="part1" src="../assets/images/main/ico/logo_part1.svg" alt="">
+						<img class="part2" src="../assets/images/main/ico/logo_part2.svg" alt="">
+						<img class="part3" src="../assets/images/main/ico/logo_part3.svg" alt="">
+						<span class="blind">핫이슈메디컬</span>
+					</a>
+				</div>
+				<nav class="gnb" aria-label="주요 메뉴">
+					<ul class="gnb-menu">
+						<li class="gnb-menu-item"><a href="./main.html" class="gnb-menu-link trim">HOME</a></li>
+						<li class="gnb-menu-item"><a href="./about.html" class="gnb-menu-link trim">ABOUT</a></li>
+						<li class="gnb-menu-item" data-depth="1">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PLATFORM</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="2">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">MARKETING</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="3">
+							<a href="javascript:void(0);" class="gnb-menu-link trim">PORTFOLIO</a>
+						</li>
+						<li class="gnb-menu-item" data-depth="4">
+							<a href="./inquiry_list.html" class="gnb-menu-link trim">INQUIRY</a>
+						</li>
+					</ul>
+				</nav>
+				<a href="./contact.html" class="btn-contact trim">CONTACT</a>
+				<button type="button" class="btn-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="moMenu"><span></span><span></span></button>
+			</div>
+		</header>
+		<div class="gnb-depth-area">
+			<ul class="gnb-depth" data-depth="1">
+				<li><a href="./platform_01.html">데일리뷰</a></li>
+				<li><a href="./platform_02.html">올인스튜디오</a></li>
+				<li><a href="./platform_03.html">마켓뷰티</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="2">
+				<li><a href="./marketing_01.html">병원광고</a></li>
+				<li><a href="./marketing_02.html">병원마케팅</a></li>
+				<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+				<li><a href="./marketing_04.html">피부과마케팅</a></li>
+				<li><a href="./marketing_05.html">치과마케팅</a></li>
+				<li><a href="./marketing_06.html">비용안내</a></li>
+			</ul>
+			<ul class="gnb-depth" data-depth="3">
+				<li><a href="./portfolio_01.html">브랜드필름</a></li>
+				<li><a href="./portfolio_02.html">홈페이지</a></li>
+				<li><a href="./portfolio_03.html">SNS광고</a></li>
+				<li><a href="./portfolio_04.html">브랜드블로그</a></li>
+				<li><a href="./portfolio_05.html">이벤트비주얼</a></li>
+			</ul>
+		</div>
+
+		<nav id="moMenu" class="mo-menu" aria-label="모바일 메뉴" data-lenis-prevent>
+			<ul class="mo-menu-list">
+				<li class="mo-menu-item"><a href="./main.html" class="mo-menu-link trim">HOME</a></li>
+				<li class="mo-menu-item"><a href="./about.html" class="mo-menu-link trim">ABOUT</a></li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PLATFORM</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./platform_01.html">데일리뷰</a></li>
+						<li><a href="./platform_02.html">올인스튜디오</a></li>
+						<li><a href="./platform_03.html">마켓뷰티</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">MARKETING</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./marketing_01.html">병원광고</a></li>
+						<li><a href="./marketing_02.html">병원마케팅</a></li>
+						<li><a href="./marketing_03.html">병원마케팅회사</a></li>
+						<li><a href="./marketing_04.html">피부과마케팅</a></li>
+						<li><a href="./marketing_05.html">치과마케팅</a></li>
+						<li><a href="./marketing_06.html">비용안내</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item">
+					<button type="button" class="mo-menu-btn" aria-expanded="false"><span class="tit trim">PORTFOLIO</span><span class="icon"></span></button>
+					<ul class="mo-submenu">
+						<li><a href="./portfolio_01.html">브랜드필름</a></li>
+						<li><a href="./portfolio_02.html">홈페이지</a></li>
+						<li><a href="./portfolio_03.html">SNS광고</a></li>
+						<li><a href="./portfolio_04.html">브랜드블로그</a></li>
+						<li><a href="./portfolio_05.html">이벤트비주얼</a></li>
+					</ul>
+				</li>
+				<li class="mo-menu-item"><a href="./inquiry_list.html" class="mo-menu-link trim">INQUIRY</a></li>
+			</ul>
+			<a href="./contact.html" class="mo-menu-contact trim">CONTACT</a>
+		</nav>
+
+		<main id="container" class="container studio portfolio-case">
+			<!-- 포트폴리오 > 홈페이지 상세 (figma-values-portfolio-homepage-detail-pc.md) -->
+			<!-- 01. brand : 병원 소개 + 대표 이미지 / 키워드 · 색 · 글꼴 · 로고 -->
+			<section class="sect sect-case-brand">
+				<div class="inner inner-wide">
+					<div class="case-brand-top">
+						<div class="case-brand-txt view-ani">
+							<div class="case-brand-area">
+								<p class="case-label view-mask" style="--i:0;"><span class="view-mask-txt trim">BRAND</span></p>
+								<div class="tit-area">
+									<h1 class="tit"><span class="en view-mask" style="--i:1;"><span class="view-mask-txt trim">YOONJEEYONG CLINIC</span></span><span class="kr view-mask" style="--i:2;"><span class="view-mask-txt trim">: 윤지영의원</span></span></h1>
+									<p class="txt view-mask" style="--i:3;"><span class="view-mask-txt trim">윤지영의원은 고급스러운, 세련됨, 편안함을 동시에 추구하며,<br class="br-pc"> 고객에게 신뢰감과 안정감을 주는 것을 목표로 합니다.</span></p>
+								</div>
+							</div>
+							<div class="case-type">
+								<h2 class="case-label view-mask" style="--i:4;"><span class="view-mask-txt trim">TYPE</span></h2>
+								<p class="val view-mask" style="--i:5;"><span class="view-mask-txt trim">Responsive Web</span></p>
+							</div>
+						</div>
+						<div class="case-brand-img view-ani-fade" style="--i:5;"><img src="../assets/images/portfolio/view/img_yjy_subtop.png" alt="윤지영의원 홈페이지 메인 화면"></div>
+					</div>
+					<div class="case-brand-info">
+						<div class="case-info-item case-info-keywords view-ani-up" style="--i:6;">
+							<h2 class="case-label trim">KEYWORDS</h2>
+							<ul class="case-keyword-list">
+								<li><span class="trim">모던</span></li>
+								<li><span class="trim">미니멀</span></li>
+								<li><span class="trim">편안함</span></li>
+								<li><span class="trim">자연</span></li>
+							</ul>
+						</div>
+						<div class="case-info-item case-info-colors view-ani-up" style="--i:7;">
+							<h2 class="case-label trim">COLORS</h2>
+							<ul class="case-color-list">
+								<li class="is-dark" style="--chip:#333333;"><span class="trim">#333333</span></li>
+								<li style="--chip:#C5AB97;"><span class="trim">#C5AB97</span></li>
+								<li style="--chip:#EAC8BB;"><span class="trim">#EAC8BB</span></li>
+								<li style="--chip:#F2F2F2;"><span class="trim">#F2F2F2</span></li>
+							</ul>
+						</div>
+						<div class="case-info-item case-info-fonts view-ani-up" style="--i:8;">
+							<h2 class="case-label trim">FONTS</h2>
+							<ul class="case-font-list">
+								<li class="trim font-cormorant">Cormorant Garamond</li>
+								<li class="trim">Pretendard</li>
+								<li class="trim font-gowun">Gowun Batang</li>
+							</ul>
+						</div>
+						<div class="case-info-item case-info-logo view-ani-up" style="--i:9;">
+							<h2 class="case-label trim">LOGO</h2>
+							<img src="../assets/images/portfolio/view/img_yjy_logo_black.png" alt="윤지영의원 로고">
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 02. design concept : 검정 배경, 왼쪽 큰 이미지 + 오른쪽 설명·이미지 2장(계단) / 하단 이미지 3장 -->
+			<section class="sect sect-case-concept">
+				<div class="inner inner-wide">
+					<div class="case-concept-top">
+						<div class="case-concept-main"><img src="../assets/images/portfolio/view/img_yjy_concept_left.png" alt="윤지영의원 홈페이지 전체 화면"></div>
+						<div class="case-concept-side">
+							<div class="case-concept-txt">
+								<h2 class="case-label trim">DESIGN CONCEPT</h2>
+								<div class="txt trim">
+									<p>불필요한 장식을 최소화하고 간결한 선과 여백을 활용하여 깔끔하고 현대적인 분위기를 연출했습니다.</p>
+									<p>베이지, 피치, 연한 갈색 등 따뜻하고 부드러운 색조와 자연 요소를 사용하여 편안하고 안정적인 느낌을 주었습니다.</p>
+								</div>
+							</div>
+							<ul class="case-concept-list">
+								<li><img src="../assets/images/portfolio/view/img_yjy_concept_right01.png" alt="윤지영의원 홈페이지 화면 1"></li>
+								<li><img src="../assets/images/portfolio/view/img_yjy_concept_right02.png" alt="윤지영의원 홈페이지 화면 2"></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="case-concept-bottom">
+						<li><img src="../assets/images/portfolio/view/img_yjy_concept_bottom01.png" alt="윤지영의원 홈페이지 화면 3"></li>
+						<li><img src="../assets/images/portfolio/view/img_yjy_concept_bottom02.png" alt="윤지영의원 홈페이지 화면 4"></li>
+						<li><img src="../assets/images/portfolio/view/img_yjy_concept_bottom03.png" alt="윤지영의원 홈페이지 화면 5"></li>
+					</ul>
+				</div>
+			</section>
+
+			<!-- 03. mobile : 휴대폰 화면 4장 x 2줄, 짝수 번째는 아래로 (계단) / BACK TO LIST -->
+			<section class="sect sect-case-mobile">
+				<div class="inner inner-wide">
+					<div class="case-mobile-area">
+						<ul class="case-mobile-list">
+							<li class="case-mobile-item"><img src="../assets/images/portfolio/view/img_yjy_mobile_top01.png" alt="윤지영의원 모바일 화면 1"></li>
+							<li class="case-mobile-item"><img src="../assets/images/portfolio/view/img_yjy_mobile_top02.png" alt="윤지영의원 모바일 화면 2"></li>
+							<li class="case-mobile-item"><img src="../assets/images/portfolio/view/img_yjy_mobile_top03.png" alt="윤지영의원 모바일 화면 3"></li>
+							<li class="case-mobile-item"><img src="../assets/images/portfolio/view/img_yjy_mobile_top04.png" alt="윤지영의원 모바일 화면 4"></li>
+						</ul>
+						<ul class="case-mobile-list">
+							<li class="case-mobile-item"><img src="../assets/images/portfolio/view/img_yjy_mobile_top01.png" alt="윤지영의원 모바일 화면 1"></li>
+							<li class="case-mobile-item"><img src="../assets/images/portfolio/view/img_yjy_mobile_top02.png" alt="윤지영의원 모바일 화면 2"></li>
+							<li class="case-mobile-item"><img src="../assets/images/portfolio/view/img_yjy_mobile_top03.png" alt="윤지영의원 모바일 화면 3"></li>
+							<li class="case-mobile-item"><img src="../assets/images/portfolio/view/img_yjy_mobile_top04.png" alt="윤지영의원 모바일 화면 4"></li>
+						</ul>
+					</div>
+					<a href="./portfolio_02.html" class="btn-back"><img src="../assets/images/portfolio/ico/ico_arrow_back.svg" alt=""><span class="trim">BACK TO LIST</span></a>
+				</div>
+			</section>
+		</main>
+
+		<footer id="footer" class="footer">
+			<div class="inner inner-wide">
+				<div class="footer-area">
+					<div class="footer-tit">
+						<p class="tit trim">HOT<br>ISSUE<br>MEDICAL</p>
+						<p class="copy">© 2026 Hotissue-medical. All Rights Reserved.</p>
+					</div>
+					<div class="footer-txt">
+						<a href="https://hotissuemedical.com/data/file/config/5d1ef0591698f4536eb8da9277d54f29_UkdZfQEo_d2fd67064d3707cd9753b0d0bb7b5df5d5bef48a.pdf" class="footer-download"><span>회사소개서</span><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_download.svg"><img src="../assets/images/main/ico/ico_download.svg" alt=""></picture></a>
+						<div class="footer-wrap">
+							<div class="footer-info">
+								<div class="footer-info-block">
+									<p class="tit">COMPANY</p>
+									<p class="txt"><span class="name">주식회사 핫이슈메디컬</span><br>대표 : 홍봉기<br>사업자등록번호 : 475-81-02711<br>핫이슈메디컬(법인) : 서울특별시 구로구 디지털로34길 55, 304호<br>데이뷰마케팅그룹(법인) : 서울특별시 구로구 디지털로34길 55, 305호</p>
+								</div>
+								<div class="footer-info-block">
+									<p class="tit">CONTACT</p>
+									<p class="txt">대표번호 : 02-862-9236<br>이메일 : hotissue8254@naver.com</p>
+								</div>
+							</div>
+							<a href="./contact.html" class="footer-contact">
+								<picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/btn_contact_circle.svg"><img src="../assets/images/main/ico/btn_contact_circle.svg" alt=""></picture>
+								<span class="txt trim">프로젝트 문의하기</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<div class="quick-menu">
+			<ul class="quick-menu-list">
+				<li><a href="tel:02-862-9236" class="quick-menu-link"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_tel.svg"><img src="../assets/images/main/ico/ico_quick_tel.svg" alt="전화 문의"></picture></a></li>
+				<li><a href="https://pf.kakao.com/_lxdCVK" class="quick-menu-link quick-menu-kakao"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_kakao.svg"><img src="../assets/images/main/ico/ico_quick_kakao.svg" alt="카카오톡 문의"></picture></a></li>
+			</ul>
+			<button type="button" class="btn-quick-toggle" aria-expanded="false" aria-label="빠른 문의 열기"><img src="../assets/images/main/mo/ico/ico_quick_close.svg" alt=""></button>
+		</div>
+		<button type="button" class="btn-quick-top"><picture><source media="(max-width:1279px)" srcset="../assets/images/main/mo/ico/ico_quick_top.svg"><img src="../assets/images/main/ico/ico_quick_top.svg" alt="맨 위로"></picture></button>
+	</div>
+</body>
+</html>
