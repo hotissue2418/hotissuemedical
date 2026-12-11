@@ -737,6 +737,7 @@
 	.sect-market-process .flow-item:nth-child(3) {border-right:0;}
 	.sect-market-process .flow-item:nth-child(n+3) {border-bottom:0;}
 	.sect-market-process .flow-item .txt br {display:none;}
+	.sect-market-cta .cta-area .tit .br-mo {display:none;}	/* CTA 타이틀 YOUR / BEAUTY. 줄바꿈은 모바일(767px 이하)에서만 */
 }
 
 /* responsive: 모바일 (767px 이하) */
