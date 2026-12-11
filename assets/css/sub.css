@@ -603,7 +603,8 @@
 /* sect-studio-visual: 원점 = (150, 200) 1620x680 영역 (MARKET 마스크 윗선 ~ 포커스 프레임 아랫선)
    타이틀(.studio-visual-tit)과 갤러리를 같은 칸에 겹치고, 각각 내부도 grid 1칸에 겹쳐 margin 으로 배치 (값은 --g 기준) */
 .marketbeauty .sect-studio-visual .inner-wide {--g:var(--px);}
-.marketbeauty .studio-visual-tit {display:grid; grid-template-columns:100%; grid-template-rows:100%; align-items:start; justify-items:start; width:calc(1620 * var(--g)); height:calc(680 * var(--g));}
+/* 타이틀 영역이 갤러리 전체(1620x680)를 덮고 z-index:2 로 위에 있음 → 마우스·터치가 이미지(.ripple-img)까지 내려가도록 통과 (물결 효과) */
+.marketbeauty .studio-visual-tit {display:grid; grid-template-columns:100%; grid-template-rows:100%; align-items:start; justify-items:start; width:calc(1620 * var(--g)); height:calc(680 * var(--g)); pointer-events:none;}
 .marketbeauty .studio-visual-tit > *,
 .marketbeauty .studio-visual-tit .tit > * {grid-area:1 / 1;}
 .marketbeauty .studio-visual-tit .tit {display:grid; grid-template-columns:100%; grid-template-rows:100%; align-items:start; justify-items:start; width:100%; height:100%;}
@@ -1949,7 +1950,7 @@
 /* responsive: 1279px 이하 — 390 시안 기준 (--m = 화면폭/390, 최대 2px)
    세로 흐름: 타이틀 129~288 / 서브 300.5~324.5 / 가운데 이미지 359~700 (양옆 379~720) / 페이지 바 802~804 / 아래 여백 40 */
 @media screen and (max-width:1279px) {
-	.sect-portfolio-visual {--m:min(calc(100 * var(--vw) / 390), 2px); padding:calc(58px + 71 * var(--m)) 0 calc(40 * var(--m));}
+	.sect-portfolio-visual {--m:min(calc(100 * var(--vw) / 390), 2px); position:relative; top:auto; padding:calc(58px + 71 * var(--m)) 0 calc(40 * var(--m));}	/* 세로 스크롤로 슬라이드를 넘기지 않으므로 고정(sticky) 해제 — sub.js portfolioSliderAction */
 	.portfolio-visual-tit {width:calc(360 * var(--m)); margin:0 auto; gap:calc(12.7 * var(--m));}
 	/* PORTFOLIO 왼쪽, HOMEPAGE 오른쪽 끝 (두 줄 마스크 사이 29.2) */
 	.portfolio-visual-tit .tit {flex-direction:column; gap:calc(29.2 * var(--m)); font-size:calc(90 * var(--m));}

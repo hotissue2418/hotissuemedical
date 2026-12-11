@@ -875,8 +875,18 @@ function portfolioSliderAction(){
         }
     }
 
-    /* 고정 위치·구간 계산: 슬라이드 영역(.portfolio-slider) 세로 중심 = 화면 세로 중심 */
+    /* 고정 위치·구간 계산: 슬라이드 영역(.portfolio-slider) 세로 중심 = 화면 세로 중심
+       - 1279px 이하(태블릿·모바일): 세로 스크롤로 슬라이드를 넘기지 않음 → 고정 구간 0 (슬라이드는 드래그로만 이동, 고정 해제는 sub.css) */
+    const mqMobile = window.matchMedia("(max-width:1279px)");
+
     function pinUpdate(){
+        if(mqMobile.matches){
+            distance = 0;
+            $sect[0].style.setProperty("--pin-top", "0px");
+            $main[0].style.setProperty("--pin-dist", "0px");
+            return;
+        }
+
         const winH = window.innerHeight,
             center = $slider[0].offsetTop + $slider.outerHeight() / 2,
             pinTop = Math.min(0, winH / 2 - center),
