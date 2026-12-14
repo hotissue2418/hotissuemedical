@@ -1934,7 +1934,7 @@
 .portfolio-slider {width:100%; margin-top:calc(-29 * var(--px)); padding:calc(49 * var(--px)) 0 calc(80 * var(--px)); opacity:0; transition:opacity 0.4s ease;}
 /* Swiper 준비 전(첫 카드 왼쪽 끝·물결 없음)이 보였다가 가운데로 튀는 깜빡임 방지: 준비가 끝나면 .on (sub.js portfolioSliderAction) */
 .portfolio-slider.on {opacity:1;}
-.portfolio-item {width:calc(240 * var(--px)); padding:0 calc(10 * var(--px)); transform:translateY(calc(min(var(--p, 0), 4) * 20 * var(--px))); transition-property:transform; transition-timing-function:ease;}
+.portfolio-slider .portfolio-item {width:calc(240 * var(--px)); padding:0 calc(10 * var(--px)); transform:translateY(calc(min(var(--p, 0), 4) * 20 * var(--px))); transition-property:transform; transition-timing-function:ease;}
 .portfolio-link {position:relative; display:block; color:var(--font-color-black);}
 .portfolio-item .img {display:block; height:calc(500 * var(--px)); overflow:hidden; transition:transform 0.3s ease-in-out;}
 .portfolio-item .img img {display:block; width:100%; height:100%; object-fit:cover;}
@@ -1968,7 +1968,7 @@
 	/* 위 여백 20 = 터치 시 카드가 올라오는 자리(.is-press, 슬라이드 영역 밖은 잘림) → 그만큼 margin-top 을 줄여 카드 위치는 그대로 (34.5 = 14.5 + 20) */
 	/* 아래 여백 80 = 물결 최대 이동(4칸 x 20) → 늘어난 60 만큼 페이지 바 margin-top 을 줄여 페이지 바 위치는 그대로 (82 = 22 + 60) */
 	.portfolio-slider {margin-top:calc(14.5 * var(--m)); padding:calc(20 * var(--m)) 0 calc(80 * var(--m));}
-	.portfolio-item {width:calc(165 * var(--m)); padding:0 calc(7.5 * var(--m)); transform:translateY(calc(min(var(--p, 0), 4) * 20 * var(--m)));}
+	.portfolio-slider .portfolio-item {width:calc(165 * var(--m)); padding:0 calc(7.5 * var(--m)); transform:translateY(calc(min(var(--p, 0), 4) * 20 * var(--m)));}
 	.portfolio-item .img {height:calc(341 * var(--m));}
 	/* 병원명: 가운데 카드 이미지 위에 겹침 (이미지 윗선에서 7 아래, 행간 24), 흰 글자 difference */
 	.portfolio-item .tit {top:calc(7 * var(--m)); bottom:auto; margin:0; color:var(--font-color-white); mix-blend-mode:difference; clip-path:none; opacity:0; transition:opacity 0.4s ease;}
