@@ -28,6 +28,8 @@
 /* main 의 sect-visual 처럼 화면에 고정(sticky) → 다음 섹션(sect-studio-compare)이 위로 덮으며 올라오는 모션
    --visual-top: 섹션이 화면보다 높으면 바닥까지 본 뒤 고정되도록 sub.js 에서 계산 (화면높이 - 섹션높이, 최대 0) */
 .sect-studio-visual {position:sticky; top:var(--visual-top, 0px); display:flex; flex-direction:column; justify-content:center; height:100vh; overflow:hidden; background-color:var(--color-white);}
+/* platform_02(올인스튜디오, main.allin)만 102vh — PC(1280 이상)에서만, 1279 이하는 아래 responsive 블록의 height:auto 유지 */ /* 2026-12-16_퍼블1차수정 : 추가 */
+@media screen and (min-width:1280px) {.allin .sect-studio-visual {height:102vh;}} /* 2026-12-16_퍼블1차수정 : 추가 */
 /* inner 안에서 타이틀·갤러리·문구를 같은 grid 칸(1 / 1)에 겹치고 margin으로 Figma 좌표에 배치 (기준점: 타이틀 시작 150,170) */
 .sect-studio-visual .inner-wide {display:grid; grid-template-columns:100%; grid-template-rows:auto; align-items:start; justify-items:start; width:100%; margin:0 auto;}
 .sect-studio-visual .inner-wide::after {display:none;}
@@ -863,7 +865,7 @@
 
 /* sect-company-visual: sticky 고정 → strength 섹션이 덮으며 올라옴 (--visual-top 은 sub.js visualStickyTop)
    Figma (150,153) 1620x802 영역을 grid 1칸에 겹치고 margin 으로 배치, 값은 --g 기준 */
-.sect-company-visual {position:sticky; top:var(--visual-top, 0px); display:flex; flex-direction:column; justify-content:center; height:100vh; min-height:calc(900 * var(--px)); overflow:hidden; background-color:var(--color-white);}
+.sect-company-visual {position:sticky; top:var(--visual-top, 0px); display:flex; flex-direction:column; justify-content:center; height:105vh; min-height:calc(900 * var(--px)); overflow:hidden; background-color:var(--color-white);} /* 2026-12-16_퍼블1차수정 : 수정 */
 .company-visual-area {--g:var(--px); display:grid; grid-template-columns:100%; grid-template-rows:100%; align-items:start; justify-items:start; height:calc(802 * var(--g)); margin-top:calc(28 * var(--g));}
 .company-visual-area > *,
 .company-visual-area .tit > * {grid-area:1 / 1;}

@@ -12,7 +12,7 @@
 .letter-deco .txt {grid-area:1 / 1; justify-self:start; color:var(--font-color-black); font-family:var(--font-family-bebas); font-size:1.875rem; line-height:normal; text-align:center; white-space:nowrap; transform:translateX(-50%);}
 
 /* sect-visual */
-.sect-visual {position:sticky; top:0; height:100vh; min-height:840px; overflow:hidden; background-color:var(--color-white);}
+.sect-visual {position:sticky; top:0; height:110vh; min-height:840px; overflow:hidden; background-color:var(--color-white);} /* 2026-12-16_퍼블1차수정 : 수정 */
 .visual-slider {position:absolute; top:calc(50% - 270px); left:0; width:100%;}
 .visual-list {display:flex; gap:30px; animation:visualSlide 17.5s linear infinite;}
 .visual-item {flex-shrink:0; width:420px; height:540px;}

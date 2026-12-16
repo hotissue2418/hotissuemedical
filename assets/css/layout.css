@@ -62,12 +62,12 @@
 .btn-contact {display:block; flex-shrink:0; text-align:center; padding:12px 26px; border:2px solid var(--color-white); border-radius:100px; color:var(--font-color-white); font-family:var(--font-family-bebas); font-size:1.5rem; letter-spacing:-0.24px; transition:color 0.3s ease, border-color 0.3s ease;}
 .btn-contact:hover {border-color:#646464; color:#646464;}
 /* [S] 2026-12-16_퍼블1차수정 : 추가 */
-/* header type02: mix-blend-mode 없이 기본 검정, 어두운 배경이 헤더에 닿으면 흰색으로 반전 (.on 은 headerColorAction 이 부여) */
-.header.header-type02 {color:var(--font-color-black); mix-blend-mode:normal;}
+/* header type02: mix-blend-mode 없이 흰 배경 + 검정 글자, 어두운 배경이 헤더에 닿으면 검정 배경 + 흰 글자로 반전 (.on 은 main.js bgColorReverseAction 이 부여) */
+.header.header-type02 {background-color:var(--color-white); color:var(--font-color-black); mix-blend-mode:normal; transition:background-color 0.3s ease;}
 .header-type02 .logo img {filter:invert(1); transition:filter 0.3s ease;}
 .header-type02 .gnb-menu-link {color:var(--font-color-black);}
 .header-type02 .btn-contact {border-color:var(--color-black); color:var(--font-color-black);}
-.header-type02.on {color:var(--font-color-white);}
+.header-type02.on {background-color:var(--color-black); color:var(--font-color-white);}
 .header-type02.on .logo img {filter:none;}
 .header-type02.on .gnb-menu-link {color:var(--font-color-white);}
 .header-type02.on .btn-contact {border-color:var(--color-white); color:var(--font-color-white);}
@@ -264,9 +264,10 @@
 	/* [S] 2026-12-16_퍼블1차수정 : 추가 */
 	.header-type02 .btn-menu span {background-color:var(--color-black); transition:transform 0.3s ease, background-color 0.3s ease;}
 	.header-type02.on .btn-menu span {background-color:var(--color-white);}
-	/* 모바일 메뉴(흰 배경)가 열려 있으면 배경과 관계없이 검정 */
+	/* 모바일 메뉴(흰 배경)가 열려 있으면 배경과 관계없이 흰 헤더 + 검정 로고·X */
 	.header-type02:has(.btn-menu.on) .logo img {filter:invert(1);}
 	.header-type02 .btn-menu.on span {background-color:var(--color-black); mix-blend-mode:normal;}
+	.header-type02:has(.btn-menu.on) {background-color:var(--color-white);}
 	/* [E] 2026-12-16_퍼블1차수정 : 추가 */
 	.mo-menu {position:fixed; top:0; left:0; z-index:99; display:flex; flex-direction:column; justify-content:space-between; width:100%; height:100%; height:100dvh; padding:93px 3.846% 35px; overflow-y:auto; background-color:var(--color-white); color:var(--font-color-black); visibility:hidden; opacity:0; transition:opacity 0.3s ease, visibility 0s linear 0.3s;}
 	.mo-menu.on {visibility:visible; opacity:1; transition-delay:0s;}
