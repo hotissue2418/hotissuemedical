@@ -75,7 +75,7 @@
 .about-item.ani-slide-top.on:nth-child(3) {transition-delay:0.2s;}
 .about-item .line {display:block; width:100%; height:0; margin-bottom:-1px; border-top:1px solid var(--font-color-on-dark-primary);}
 .about-item .tit-area {display:flex; align-items:center; gap:19px; padding-top:51px; height:81px;}
-.about-item .tit-area img {display:block; flex-shrink:0;}
+.about-item .tit-area img {display:block; flex-shrink:0; width:30px; height:30px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .about-item .tit {font-size:1.5rem; font-weight:600; letter-spacing:-1.2px; line-height:26px; text-transform:uppercase; white-space:nowrap;}
 .about-item .txt {margin-top:24px; font-size:1.125rem; letter-spacing:-0.9px; line-height:28px; text-transform:uppercase; white-space:nowrap;}
 .partner-area {margin-top:140px;}
@@ -192,7 +192,7 @@
 .process-item .line {display:block; width:100%; height:0; border-top:1px solid var(--color-black);}
 .process-item .num-area {display:flex; align-items:flex-start; justify-content:space-between; width:100%; padding:30px 0 50px;}
 .process-item .num {flex:1 0 0; min-width:1px; font-family:var(--font-family-bebas); font-size:7.5rem; letter-spacing:-1.2px; line-height:120px;}
-.process-item .arrow {display:block; flex-shrink:0;}
+.process-item .arrow {display:block; flex-shrink:0; width:16px; height:16px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .process-item .arrow-last {transform:rotate(-90deg);}
 .process-item .cont-area {width:100%; min-height:210px;}
 .process-item .tit {height:42px; font-family:var(--font-family-bebas); font-size:3.75rem; font-weight:400; letter-spacing:-0.6px; line-height:60px;}
@@ -371,6 +371,7 @@
 	.about-item .line {width:100%;}
 	.about-item .tit-area {align-items:center; gap:15px; height:auto;}
 	.about-item .tit-area picture {display:block; flex-shrink:0;}
+	.about-item .tit-area img {width:25px; height:25px;} /* 2026-12-16_퍼블1차수정 : 추가 */
 	.about-item .tit {font-size:1.25rem; letter-spacing:-1px; line-height:26px; white-space:normal;}
 	.about-item .txt {margin-top:13px; font-size:0.875rem; letter-spacing:-0.7px; line-height:24px; white-space:normal;}
 	.about-item .txt br {display:none;}
@@ -451,6 +452,7 @@
 	.process-item .num-area {min-width:0; padding:25px 0 35px;}
 	.process-item .num {font-size:5rem; letter-spacing:-0.8px; line-height:120px;}
 	.process-item .num-area picture {display:block; flex-shrink:0;}
+	.process-item .arrow {width:10px; height:10px;} /* 2026-12-16_퍼블1차수정 : 추가 */
 	.process-item .cont-area {width:auto; height:auto; min-height:0;}
 	.process-item .tit {height:auto; font-size:2.5rem; letter-spacing:-0.4px; line-height:60px;}
 	.process-item .sub {height:auto; margin-top:20px; font-size:1.125rem; letter-spacing:-0.9px; line-height:22px;}

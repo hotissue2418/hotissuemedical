@@ -71,7 +71,7 @@
 .compare-bar .line {display:block; flex-shrink:0; align-self:stretch; width:1px; height:100%;}
 .compare-bar .line img {display:block; width:100%; height:100%;}
 .compare-bar .arrow {display:flex; flex-shrink:0; align-items:center; justify-content:center; width:15px; height:15px;}
-.compare-bar .arrow img {display:block; flex:none;}
+.compare-bar .arrow img {display:block; flex:none; width:8px; height:13px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .compare-bar:focus-visible .line {box-shadow:0 0 0 2px var(--color-white);}
 .compare-tit-area {display:flex; flex:0 1 calc(500 * var(--px)); flex-direction:column; gap:calc(60 * var(--px)); min-width:0;}
 .compare-tit-area .tit {font-family:var(--font-family-bebas); font-size:calc(100 * var(--px)); font-weight:400; letter-spacing:-0.01em; line-height:1; text-transform:uppercase; white-space:nowrap;}
@@ -190,7 +190,7 @@
 /* 바로가기 버튼 hover: Figma shortcut btn 컴포넌트 "속성 1=hover" (배경 #000 → #646464, 글자·화살표 흰색 그대로)
    전환은 Figma 인터랙션 ON_HOVER · SMART_ANIMATE · EASE_IN 0.2s */
 .btn-shortcut {display:flex; align-items:center; justify-content:space-between; gap:20px; width:100%; margin-top:calc(50 * var(--px)); padding:20px 30px; background-color:var(--color-black); color:var(--font-color-white); font-size:1.25rem; font-weight:500; letter-spacing:-1px; line-height:30px; transition:background-color 0.2s ease-in;}
-.btn-shortcut img {display:block; flex-shrink:0;}
+.btn-shortcut img {display:block; flex-shrink:0; width:15px; height:15px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .btn-shortcut:hover,
 .btn-shortcut:focus-visible {background-color:var(--font-color-on-dark-primary);}
 .cta-txt-area .eng {margin-top:21px; color:var(--font-color-on-dark-primary); font-size:0.875rem; letter-spacing:-0.01em; line-height:normal;}
@@ -673,7 +673,7 @@
 .app-btn-list {display:flex; gap:10px; width:100%; margin-top:10px;}
 /* 앱 버튼 hover: Figma "속성 1=hover" (선·글자 #000 → #646464, 아이콘 그대로), EASE_OUT 0.3s */
 .btn-app {display:flex; flex:1 1 0; align-items:center; gap:15px; min-width:0; height:55px; padding:0 40px; border:1px solid var(--color-black); color:var(--font-color-black); font-size:1.25rem; letter-spacing:-1px; line-height:normal; white-space:nowrap; transition:border-color 0.3s ease-out, color 0.3s ease-out;}
-.btn-app img {display:block; flex-shrink:0;}
+.btn-app img {display:block; flex-shrink:0; width:auto; height:20px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .btn-app:hover,
 .btn-app:focus-visible {border-color:var(--font-color-on-dark-primary); color:var(--font-color-on-dark-primary);}
 
@@ -1310,8 +1310,8 @@
 .contents-area .tit {font-family:var(--font-family-bebas); font-size:calc(60 * var(--px)); letter-spacing:-0.01em; line-height:1;}
 .contents-area .page {display:flex; gap:3px; font-size:max(0.75rem, calc(14 * var(--px))); letter-spacing:-0.05em; line-height:1;}
 .contents-link {display:flex; align-items:center; height:calc(64 * var(--px)); padding:0 calc(15 * var(--px)); border-bottom:1px solid var(--border-color-on-light-primary); color:var(--font-color-on-dark-secondary); font-size:max(0.875rem, calc(18 * var(--px))); letter-spacing:-0.05em; line-height:2; transition:color 0.3s ease;}
-.contents-link::before {content:""; flex-shrink:0; width:4px; height:4px; margin-right:calc(15 * var(--px)); background:url("../images/marketing/ico/ico_dot.svg") center/100% no-repeat; opacity:0; transition:opacity 0.3s ease;}
-.contents-link::after {content:""; flex-shrink:0; width:calc(25 * var(--px)); height:calc(10 * var(--px)); margin-left:auto; background:url("../images/marketing/ico/ico_arrow_right.svg") center/100% no-repeat; opacity:0; transition:opacity 0.3s ease;}
+.contents-link::before {content:""; flex-shrink:0; width:4px; height:4px; margin-right:calc(15 * var(--px)); background:url("../images/marketing/ico/ico_dot.png") center/100% no-repeat; opacity:0; transition:opacity 0.3s ease;} /* 2026-12-16_퍼블1차수정 : 수정 */
+.contents-link::after {content:""; flex-shrink:0; width:calc(25 * var(--px)); height:calc(10 * var(--px)); margin-left:auto; background:url("../images/marketing/ico/ico_arrow_right.png") center/100% no-repeat; opacity:0; transition:opacity 0.3s ease;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .contents-link .num {width:20px; margin-right:3px; font-family:var(--font-family-bebas);}
 .contents-link .txt {white-space:nowrap;}
 .contents-item.on .contents-link {color:var(--font-color-black);}
@@ -1437,7 +1437,7 @@
 /* article end */
 .article-end {display:flex; align-items:center; justify-content:space-between; margin-top:calc(30 * var(--px)); font-family:var(--font-family-bebas); font-size:max(1.125rem, calc(24 * var(--px))); letter-spacing:-0.01em; line-height:1.25;}
 .btn-article-top {display:flex; align-items:flex-end; gap:10px; padding:10px 0; background:none; color:var(--font-color-black); font-family:inherit; letter-spacing:inherit; line-height:inherit;}
-.btn-article-top img {display:block; transition:transform 0.3s ease;}
+.btn-article-top img {display:block; width:15px; height:16px; transition:transform 0.3s ease;} /* 2026-12-16_퍼블1차수정 : 수정 */
 
 /* =========================================================
    marketing_02 (병원마케팅, html/marketing_02.html) — figma-values-medical-marketing-pc.md 기준
@@ -1592,15 +1592,15 @@
 	.contents-link {height:62px; padding:0 15px; font-size:1rem; line-height:2.25;}
 	.contents-item:last-child .contents-link {border-bottom:0;}
 	.contents-link::before {margin-right:15px;}
-	.contents-link::after {width:20px; height:8px; background-image:url("../images/marketing/mo/ico/ico_arrow_right.svg");}
+	.contents-link::after {width:20px; height:8px; background-image:url("../images/marketing/mo/ico/ico_arrow_right.png");} /* 2026-12-16_퍼블1차수정 : 수정 */
 	.contents-link .num {margin-right:0;}
 
 	/* 4. CONTENTS 바 */
 	.contents-area .tit-area {order:4; align-items:center; padding:15px; border-bottom:0; background-color:var(--color-black); color:var(--font-color-white);}
 	.contents-area .tit {position:relative; padding-left:35px; font-size:1.875rem;}
-	.contents-area .tit::before {content:""; position:absolute; bottom:0; left:0; width:20px; height:20px; background:url("../images/marketing/mo/ico/ico_contents.svg") center/100% no-repeat;}
+	.contents-area .tit::before {content:""; position:absolute; bottom:0; left:0; width:20px; height:20px; background:url("../images/marketing/mo/ico/ico_contents.png") center/100% no-repeat;} /* 2026-12-16_퍼블1차수정 : 수정 */
 	.contents-area .page {gap:4px; margin-left:auto; font-size:0.875rem; letter-spacing:-0.01em;}
-	.btn-contents {display:block; flex-shrink:0; width:30px; height:30px; margin-left:10px; background:url("../images/marketing/mo/ico/ico_chevron_down.svg") center/100% no-repeat; transform:rotate(var(--rot, 180deg)); transition:transform 0.4s ease; will-change:transform;}
+	.btn-contents {display:block; flex-shrink:0; width:30px; height:30px; margin-left:10px; background:url("../images/marketing/mo/ico/ico_chevron_down.png") center/100% no-repeat; transform:rotate(var(--rot, 180deg)); transition:transform 0.4s ease; will-change:transform;} /* 2026-12-16_퍼블1차수정 : 수정 */
 	/* 회전 각도는 sub.js(listToggle)가 --rot 로 정함: 열 때 시계 방향, 닫을 때 반시계 방향 */
 	.btn-contents:focus {transition:transform 0.4s ease;}	/* reset.css 의 button:focus {transition:none} 이 클릭(포커스) 순간 회전을 끊어서 다시 지정 */
 
@@ -1732,6 +1732,7 @@
 	/* article end */
 	.article-end {margin-top:10px; font-size:1.125rem; line-height:1.6667;}
 	.btn-article-top {gap:5px;}
+	.btn-article-top img {width:11px; height:12px;} /* 2026-12-16_퍼블1차수정 : 추가 */
 
 	/* marketing_02 (병원마케팅): 시안 없음 → marketing_01 모바일 규칙에 맞춰 정함 */
 	.medical-marketing .sect-issue-03 {padding-bottom:150px;}
@@ -2070,7 +2071,7 @@
 .portfolio-view-info .sub {font-size:max(calc(30 * var(--px)), 1.375rem); font-weight:600; letter-spacing:-0.05em; line-height:1.3;} /* 2026-12-16_퍼블1차수정 : 수정 */
 /* BACK TO LIST: 화살표 svg(위쪽 화살표)를 -90° 돌려 왼쪽으로 */
 .btn-back {display:flex; align-items:flex-end; gap:10px; align-self:flex-start; padding:10px 0; font-family:var(--font-family-bebas); font-size:max(calc(24 * var(--px)), 1.25rem); letter-spacing:-0.01em; line-height:1.25; white-space:nowrap;}
-.btn-back img {transform:rotate(-90deg);}
+.btn-back img {width:15px; height:16px; transform:rotate(-90deg);} /* 2026-12-16_퍼블1차수정 : 수정 */
 .portfolio-view-img {flex-shrink:0; width:calc(900 * var(--px)); margin:calc(100 * var(--px)) 0 calc(80 * var(--px));}
 .portfolio-view-img img {display:block; width:100%; height:auto;}
 
@@ -2309,7 +2310,7 @@
 
 /* VIEW MORE: 위쪽 화살표 svg 를 180° 돌려 아래로 */
 .btn-more {display:flex; align-items:flex-end; gap:10px; width:fit-content; margin:calc(30 * var(--px)) auto 0; padding:10px 0; background:none; color:var(--font-color-black); font-family:var(--font-family-bebas); font-size:max(calc(24 * var(--px)), 1.25rem); letter-spacing:-0.01em; line-height:1.25; white-space:nowrap;}
-.btn-more img {transform:rotate(180deg);}
+.btn-more img {width:15px; height:16px; transform:rotate(180deg);} /* 2026-12-16_퍼블1차수정 : 수정 */
 
 /* 박스 키보드 포커스: hover 와 같은 테두리 */
 .inquiry-link:focus-visible {border-color:var(--color-black);}
@@ -2340,6 +2341,7 @@
 .inquiry-modal-head .head-top {display:flex; justify-content:space-between; align-items:flex-start;}
 .inquiry-modal-head .state {padding:10px 20px; border:1px solid var(--color-black); border-radius:100px; font-size:1rem; letter-spacing:-0.05em; line-height:normal; white-space:nowrap;}
 .inquiry-modal-head .btn-close {padding:5px; margin:-5px; background:none; line-height:0;}
+.inquiry-modal-head .btn-close img {width:15px; height:15px;} /* 2026-12-16_퍼블1차수정 : 추가 */
 .inquiry-modal-head .txt {font-size:1.875rem; letter-spacing:-0.05em; line-height:1.4;}
 .inquiry-modal-head .info {display:flex; align-items:center; gap:8px; color:var(--font-color-on-dark-primary); font-size:0.875rem; letter-spacing:-0.05em; line-height:normal; white-space:nowrap;}
 .inquiry-modal-form {display:flex; flex-direction:column; gap:40px;}
@@ -2459,7 +2461,7 @@
 .inquiry-agree .chk-agree {display:block; position:absolute; top:0; left:0; width:1px; height:1px; opacity:0;}
 .agree-label {display:flex; align-items:center; gap:10px; color:var(--font-color-black); font-size:1rem; letter-spacing:-0.05em; line-height:normal; cursor:pointer;}
 .agree-label .box {display:flex; justify-content:center; align-items:center; flex-shrink:0; width:20px; height:20px; border:1px solid var(--border-color-on-light-primary); border-radius:4px; transition:background-color 0.3s ease, border-color 0.3s ease;}
-.agree-label .box img {display:block; opacity:0; transition:opacity 0.3s ease;}
+.agree-label .box img {display:block; width:13px; height:11px; opacity:0; transition:opacity 0.3s ease;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .chk-agree:checked + .agree-label .box {border-color:var(--color-black); background-color:var(--color-black);}
 .chk-agree:checked + .agree-label .box img {opacity:1;}
 .chk-agree:focus-visible + .agree-label .box {outline:2px solid var(--color-black); outline-offset:2px;}
@@ -2474,6 +2476,7 @@
 .terms-head {display:flex; flex-direction:column;}
 .terms-head .close-area {display:flex; justify-content:flex-end;}
 .terms-head .btn-close {padding:5px; margin:-5px; background:none; line-height:0;}
+.terms-head .btn-close img {width:15px; height:15px;} /* 2026-12-16_퍼블1차수정 : 추가 */
 .terms-head .tit {padding-bottom:20px; border-bottom:1px solid var(--border-color-on-light-primary); font-size:1.25rem; font-weight:500; letter-spacing:-0.05em; line-height:1.5;}
 .terms-list {display:flex; flex-direction:column; gap:30px;}
 .terms-list li {display:flex; flex-direction:column; gap:15px;}
@@ -2555,7 +2558,7 @@
 .contact-file .inquiry-input {flex:1 1 0; min-width:0; text-overflow:ellipsis; cursor:pointer;}
 .contact-file-input {position:absolute; top:0; left:0; width:1px; height:1px; overflow:hidden; opacity:0;}
 .btn-file {display:flex; align-items:center; gap:10px; flex-shrink:0; padding:10px 25px; border:1px solid var(--color-black); border-radius:100px; color:var(--font-color-black); font-size:1rem; letter-spacing:-0.05em; line-height:normal; white-space:nowrap; cursor:pointer;}
-.btn-file img {display:block;}
+.btn-file img {display:block; width:13px; height:12px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .contact-file-input:focus-visible + .btn-file {outline:2px solid var(--color-black); outline-offset:2px;}
 /* 문의하기(폭 100%) + 동의·안내 (간격 10, 안내는 체크박스 20 + 간격 10 만큼 들여씀) */
 .contact .contact-submit {align-items:stretch; margin-top:0;}
