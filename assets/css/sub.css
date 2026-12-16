@@ -793,9 +793,9 @@
 .price-area {display:flex; flex-shrink:0; align-items:flex-end; justify-content:flex-end; gap:5px; white-space:nowrap;}
 .price-area.is-free {align-items:center; min-height:calc(56 * var(--px));}
 .price-area .base {padding-right:5px; color:var(--font-color-on-dark-secondary); font-size:max(0.875rem, calc(18 * var(--px))); letter-spacing:-0.05em; line-height:1.5556;}
-.price-area .num {font-family:var(--font-family-bebas); font-size:calc(80 * var(--px)); letter-spacing:-0.01em; line-height:1;}
+.price-area .num {color:var(--color-red); font-family:var(--font-family-bebas); font-size:calc(80 * var(--px)); letter-spacing:-0.01em; line-height:1;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .price-area .unit {font-size:max(1rem, calc(24 * var(--px))); font-weight:500; letter-spacing:-0.05em; line-height:1.25;}
-.price-area .free {font-size:max(1.25rem, calc(32 * var(--px))); font-weight:500; letter-spacing:-0.05em; line-height:1.3;}
+.price-area .free {color:var(--color-red); font-size:max(1.25rem, calc(32 * var(--px))); font-weight:500; letter-spacing:-0.05em; line-height:1.3;} /* 2026-12-16_퍼블1차수정 : 수정 */
 /* price-item hover: 배경 #000 → #222(surface/dark), 0.3s. 마우스 환경 PC(1280px 이상)에서만
    등장 모션(ani-slide-top.on, all 0.75s)에 배경 전환이 묻히지 않도록 속성별로 지정 */
 @media (hover:hover) and (min-width:1280px) {
@@ -958,9 +958,12 @@
    등장 시간차(--d)는 opacity·transform 에만 걸어 hover 가 늦게 시작되지 않도록 함 */
 .strength-item.ani-slide-top.on {transition:opacity 0.75s ease var(--d, 0s), transform 0.75s ease var(--d, 0s), background-color 0.35s ease-out, border-color 0.35s ease-out, color 0.35s ease-out;}
 .strength-item .strength-icon img {transition:filter 0.35s ease-out;}
+.strength-item .strength-icon {transition:color 0.35s ease-out;} /* 2026-12-16_퍼블1차수정 : 추가 */
 .strength-item .tag {transition:border-color 0.35s ease-out;}
+/* hover·active 시 아이콘(선·점 currentColor)은 포인트 컬러 */ /* 2026-12-16_퍼블1차수정 : 추가 */
 @media (hover:hover) and (min-width:1280px) {
 	.strength-item:hover {border-color:var(--color-white); background-color:var(--color-white); color:var(--font-color-black);}
+	.strength-item:hover .strength-icon {color:var(--color-red);} /* 2026-12-16_퍼블1차수정 : 추가 */
 	.strength-item:hover .strength-icon img {filter:invert(1);}
 	.strength-item:hover .tag {border-color:var(--color-black);}
 	.strength-item:hover .strength-icon-01 .dot {animation:strengthDotGrow 1.8s ease-in-out infinite;}
@@ -970,6 +973,7 @@
 /* 1279px 이하: 터치·마우스 오버 시 .active (sub.js strengthTouchAction) → PC hover 와 같은 효과 */
 @media screen and (max-width:1279px) {
 	.strength-item.active {border-color:var(--color-white); background-color:var(--color-white); color:var(--font-color-black);}
+	.strength-item.active .strength-icon {color:var(--color-red);} /* 2026-12-16_퍼블1차수정 : 추가 */
 	.strength-item.active .strength-icon img {filter:invert(1);}
 	.strength-item.active .tag {border-color:var(--color-black);}
 	.strength-item.active .strength-icon-01 .dot {animation:strengthDotGrow 1.8s ease-in-out infinite;}
@@ -1076,6 +1080,7 @@
 .growth-item .icon img {display:block; width:100%; height:auto;}
 /* 라인 이미지 위에 겹친 움직이는 점·막대 (경로·속도는 about.html 의 animate, animateMotion) */
 .growth-item .icon-dot {position:absolute; top:50%; left:0; display:block; width:100%; height:auto; overflow:visible; transform:translateY(-50%);}
+.growth-item .icon-dot circle {fill:var(--color-red);} /* 2026-12-16_퍼블1차수정 : 추가 */
 
 /* sect-company-partner: 로고 grid */
 .sect-company-partner {padding:calc(200 * var(--px)) 0; background-color:var(--color-white); color:var(--font-color-black);}
@@ -1085,10 +1090,19 @@
 /* 등장: .synergy-area 가 화면 아래에서 1/3 지점에 닿으면 .active (sub.js detailImgAction) → 로고 목록 전체가 한 번에 올라옴 */
 .synergy-list {display:grid; grid-template-columns:repeat(6, minmax(0, 1fr)); margin-top:calc(100 * var(--px)); border-top:1px solid var(--color-black); border-bottom:1px solid var(--color-black); opacity:0; transform:translateY(100px); transition:opacity 0.2s ease, transform 0.2s ease;}
 .synergy-area.active .synergy-list {opacity:1; transform:translateY(0); transition-duration:0.5s;}
-.synergy-item {padding:0 calc(50 * var(--px)); border-top:1px solid var(--border-color-on-light-primary); border-right:1px solid var(--border-color-on-light-primary);}
+/* [S] 2026-12-16_퍼블1차수정 : 수정 */
+/* 줄 구분선은 각 박스의 아래 선으로 그림 → 로고 수가 열 수의 배수가 아니어서 마지막 줄이 비어도 위 줄 박스의 아래 선은 유지
+   마지막 줄 박스만 목록의 검정 아래 선(.synergy-list border-bottom)과 겹치지 않게 아래 선을 없앰 */
+.synergy-item {padding:0 calc(50 * var(--px)); border-right:1px solid var(--border-color-on-light-primary); border-bottom:1px solid var(--border-color-on-light-primary);}
+/* [E] 2026-12-16_퍼블1차수정 : 수정 */
 .synergy-item img {display:block; width:100%; height:calc(100 * var(--px)); object-fit:contain;}
 .synergy-item:nth-child(6n) {border-right:0;}
-.synergy-item:nth-child(-n+6) {border-top:0;}
+/* [S] 2026-12-16_퍼블1차수정 : 수정 */
+@media screen and (min-width:1280px) {
+	.synergy-item:nth-child(6n+1):nth-last-child(-n+6),
+	.synergy-item:nth-child(6n+1):nth-last-child(-n+6) ~ .synergy-item {border-bottom:0;}
+}
+/* [E] 2026-12-16_퍼블1차수정 : 수정 */
 
 /* responsive: 태블릿·모바일 (1279px 이하) — figma-values-about-mo.md (390 기준) */
 @media screen and (max-width:1279px) {
@@ -1188,15 +1202,14 @@
 	.growth-item .txt {font-size:1rem; line-height:24px;}
 	.growth-item .icon {align-self:flex-end; width:127px; height:100px;}
 
-	/* partner (390x1111): 3열, 빈 칸 없음 */
+	/* partner (390x1111): 3열. 마지막 줄 박스만 아래 선 없음 (줄이 덜 차도 위 줄 박스 아래 선 유지) */ /* 2026-12-16_퍼블1차수정 : 수정 */
 	.sect-company-partner {padding:150px 0 200px;}
 	.synergy-list {grid-template-columns:repeat(3, minmax(0, 1fr)); margin-top:80px;}
 	.synergy-item {padding:0 20px;}
 	.synergy-item img {height:70px;}
 	.synergy-item:nth-child(3n) {border-right:0;}
-	.synergy-item:nth-child(4),
-	.synergy-item:nth-child(5),
-	.synergy-item:nth-child(6) {border-top:1px solid var(--border-color-on-light-primary);}
+	.synergy-item:nth-child(3n+1):nth-last-child(-n+3), /* 2026-12-16_퍼블1차수정 : 수정 */
+	.synergy-item:nth-child(3n+1):nth-last-child(-n+3) ~ .synergy-item {border-bottom:0;} /* 2026-12-16_퍼블1차수정 : 수정 */
 }
 
 /* responsive: 태블릿 (768~1279px) — 팀 슬라이드는 텍스트·이미지를 좌우로 배치 */
@@ -1923,7 +1936,14 @@
    (폭 기준만 쓰면 1920x1080 보다 납작한 화면에서 아래 페이지 바가 잘림)
    높이 기준: 서브 문구 높이 29px 는 --px 를 따르지 않는 고정값 → 1080 에서 빼고 계산 (29 + 1051 x --px = 화면 높이) */
 @media screen and (min-width:1280px) {
-	.portfolio .sect-portfolio-visual {--px:min(1px, calc(100vw / 1920), calc((100vh - 29px) / 1051));}
+	/* [S] 2026-12-16_퍼블1차수정 : 수정 */
+	/* 네 번째 값: 위아래 여백이 최소 100(상단 메뉴 80 + 20)씩 남도록 → 낮은 화면(높이 약 1049 미만)에서 타이틀이 로고·메뉴에 붙지 않게 조금 더 줄임 */
+	.portfolio .sect-portfolio-visual {--px:min(1px, calc(100vw / 1920), calc((100vh - 29px) / 1051), calc((100vh - 29px - 200px) / 845));}
+	/* 내용(타이틀~페이지 바)을 화면 세로 정가운데에 둠 — 화면 축소(브라우저 줌 아웃)로 화면이 커져도, 브라우저 메뉴 때문에 화면이 납작해도 위아래 여백이 같음
+	   내용 높이 = 29px + 845 x --px (타이틀 윗선~페이지 바 아랫선) → 위 여백 = (화면높이 - 내용 높이) / 2, 아래 여백은 섹션 높이(화면높이)가 채움
+	   (시안 위 160 / 아래 46 을 위아래 103 씩으로 나눈 셈 → 1920x1080 에서 타이틀이 시안보다 57 위) */
+	.sect-portfolio-visual {min-height:100vh; padding-top:calc((100vh - 29px - 845 * var(--px)) / 2);}
+	/* [E] 2026-12-16_퍼블1차수정 : 수정 */
 }
 .portfolio-visual-tit {display:flex; flex-direction:column; align-items:flex-end; gap:calc(18 * var(--px));}
 .portfolio-visual-tit .tit {display:flex; justify-content:space-between; width:100%; font-family:var(--font-family-bebas); font-size:calc(200 * var(--px)); font-weight:400; letter-spacing:-0.01em; line-height:normal; white-space:nowrap;}
@@ -2038,11 +2058,14 @@
 .portfolio-view-wrap {display:flex; justify-content:space-between; align-items:flex-start; padding-top:calc(60 * var(--px));}
 /* 높이 1000 안에서 제목 묶음은 위, BACK TO LIST 는 아래 / 창 높이가 낮으면 창 높이에 맞춰 BACK TO LIST 가 잘리지 않게 함 */
 .portfolio-view-txt {position:sticky; top:0; display:flex; flex-direction:column; justify-content:space-between; flex-shrink:0; width:calc(503 * var(--px)); height:min(calc(1000 * var(--px)), 100vh); padding:calc(100 * var(--px)) 0 calc(80 * var(--px));}
-.portfolio-view-info {display:flex; flex-direction:column; gap:calc(60 * var(--px));}
-.portfolio-view-info .info-area {display:flex; flex-direction:column; gap:calc(15 * var(--px)); font-size:max(calc(24 * var(--px)), 1.125rem); font-weight:600; letter-spacing:-0.05em; line-height:1;}
+/* [S] 2026-12-16_퍼블1차수정 : 수정 */
+/* 텍스트가 길면 열 폭(503) 안에서 줄바꿈: 한글은 단어 단위(keep-all), 아주 긴 영문 한 단어는 넘치지 않게 끊음 */
+.portfolio-view-info {display:flex; flex-direction:column; gap:calc(60 * var(--px)); word-break:keep-all; overflow-wrap:break-word;}
+.portfolio-view-info .info-area {display:flex; flex-direction:column; gap:calc(15 * var(--px)); font-size:max(calc(24 * var(--px)), 1.125rem); font-weight:600; letter-spacing:-0.05em; line-height:1.3;}
+/* [E] 2026-12-16_퍼블1차수정 : 수정 */
 .portfolio-view-info .tit-area {display:flex; flex-direction:column; gap:calc(25 * var(--px));}
-.portfolio-view-info .tit {font-family:var(--font-family-bebas); font-size:calc(90 * var(--px)); font-weight:400; letter-spacing:-0.01em; line-height:1; white-space:nowrap;}
-.portfolio-view-info .sub {font-size:max(calc(30 * var(--px)), 1.375rem); font-weight:600; letter-spacing:-0.05em; line-height:1;}
+.portfolio-view-info .tit {font-family:var(--font-family-bebas); font-size:calc(90 * var(--px)); font-weight:400; letter-spacing:-0.01em; line-height:1;} /* 2026-12-16_퍼블1차수정 : 수정 */
+.portfolio-view-info .sub {font-size:max(calc(30 * var(--px)), 1.375rem); font-weight:600; letter-spacing:-0.05em; line-height:1.3;} /* 2026-12-16_퍼블1차수정 : 수정 */
 /* BACK TO LIST: 화살표 svg(위쪽 화살표)를 -90° 돌려 왼쪽으로 */
 .btn-back {display:flex; align-items:flex-end; gap:10px; align-self:flex-start; padding:10px 0; font-family:var(--font-family-bebas); font-size:max(calc(24 * var(--px)), 1.25rem); letter-spacing:-0.01em; line-height:1.25; white-space:nowrap;}
 .btn-back img {transform:rotate(-90deg);}
@@ -2270,6 +2293,11 @@
 .inquiry-cate .en {font-family:var(--font-family-bebas); font-size:max(calc(28 * var(--px)), 1.5rem); letter-spacing:-0.01em; line-height:normal;}
 .inquiry-cate .bar,
 .inquiry-cate .kr {color:var(--font-color-on-dark-primary); font-size:1rem; letter-spacing:-0.05em; line-height:normal;}
+/* [S] 2026-12-16_퍼블1차수정 : 추가 */
+/* 박스 윗줄: 분류(왼쪽) + 작성일(오른쪽) */
+.inquiry-top {display:flex; justify-content:space-between; align-items:center; gap:10px;}
+.inquiry-top .date {flex-shrink:0; color:var(--font-color-on-dark-secondary); font-size:0.875rem; letter-spacing:-0.01em; line-height:normal; white-space:nowrap;}
+/* [E] 2026-12-16_퍼블1차수정 : 추가 */
 /* 본문: 3줄 말줄임, 3줄 높이(4.2em) + 아래 0.4667em = 140 (30 기준) 고정 → 줄 수가 달라도 박스 높이 같음, 4번째 줄이 비치지 않게 높이는 3줄만 */
 .inquiry-txt {display:-webkit-box; overflow:hidden; height:4.2em; margin-bottom:0.4667em; font-size:max(calc(30 * var(--px)), 1.375rem); letter-spacing:-0.05em; line-height:1.4; -webkit-box-orient:vertical; -webkit-line-clamp:3;}
 .inquiry-info {display:flex; justify-content:space-between; align-items:center; color:var(--font-color-on-dark-primary); font-size:1rem; letter-spacing:-0.05em; line-height:normal; white-space:nowrap;}
@@ -2321,6 +2349,13 @@
 .inquiry-modal-form .input-pw::placeholder {color:var(--font-color-on-dark-secondary);}
 .inquiry-modal-form .input-pw:focus {border-bottom-color:var(--color-black);}
 .inquiry-modal .btn-submit {width:100%; padding:15px 0; border-radius:100px; background-color:var(--color-black); color:var(--font-color-white); font-size:1.125rem; font-weight:500; letter-spacing:-0.05em; line-height:normal; transition:background-color 0.3s ease;}
+/* [S] 2026-12-16_퍼블1차수정 : 추가 */
+/* 답변 상태 뱃지: 답변중(is-ing) 검정 · 답변대기(is-wait) 회색 · 답변완료(is-done) 포인트 컬러. 모달(.inquiry-modal-head .state)에도 같은 색을 씀 */
+.inquiry-info .state {padding:6px 14px; border:1px solid var(--color-black); border-radius:100px; color:var(--font-color-black);}
+.state.is-ing {border-color:var(--color-black); color:var(--font-color-black);}
+.state.is-wait {border-color:var(--font-color-on-dark-primary); color:var(--font-color-on-dark-primary);}
+.state.is-done {border-color:var(--color-red); color:var(--color-red);}
+/* [E] 2026-12-16_퍼블1차수정 : 추가 */
 
 @media (prefers-reduced-motion:reduce) {
 	.inquiry-link,

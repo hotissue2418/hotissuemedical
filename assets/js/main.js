@@ -7,6 +7,7 @@ $(function() {
     accordionAction();
     gnbDepthAction();
     moMenuAction();
+    bgColorReverseAction(); // 2026-12-16_퍼블1차수정 : 추가
     partnerHoverAction();
     flowScrollDirection();
     quickMenuGoToTop();
@@ -359,3 +360,49 @@ function moMenuAction(){
         if(window.innerWidth > 1279 && $btn.hasClass("on")) menuToggle(false);
     });
 }
+
+// [S] 2026-12-16_퍼블1차수정 : 추가
+/* 배경 반전: 대상 요소 바로 아래에 있는 요소의 배경색을 읽어 어두우면 .on(흰색), 밝으면 검정으로 전환
+   - 대상: .header-type02(헤더 가운데 기준), .btn-quick-top(버튼 가운데 기준)
+   - 배경색이 투명이면 부모로 올라가며 처음 만나는 배경색을 기준으로 판단
+   - 이미지·비디오처럼 배경색으로 판단할 수 없는 영역은 data-header="dark" / "light" 로 직접 지정 */
+function bgColorReverseAction(){
+    const $targets = $(".header-type02, .btn-quick-top"),
+        skipArea = ".header, .gnb-depth-area, .quick-menu, .btn-quick-top";
+    let ticking = false;
+
+    if(!$targets.length) return;
+
+    function darkCheck(el){
+        for(; el && el !== document.documentElement; el = el.parentElement){
+            const mark = el.getAttribute("data-header"),
+                rgb = getComputedStyle(el).backgroundColor.match(/[\d.]+/g);
+
+            if(mark) return mark === "dark";
+            if(rgb && (rgb.length < 4 || Number(rgb[3]) > 0)){
+                return (rgb[0] * 299 + rgb[1] * 587 + rgb[2] * 114) / 1000 < 128;
+            }
+        }
+        return false;
+    }
+
+    function colorUpdate(){
+        ticking = false;
+        $targets.each(function(){
+            const rect = this.getBoundingClientRect(),
+                under = document.elementsFromPoint(rect.left + rect.width / 2, rect.top + rect.height / 2).find(function(el){
+                    return !$(el).closest(skipArea).length;
+                });
+
+            $(this).toggleClass("on", darkCheck(under));
+        });
+    }
+
+    $(window).on("scroll resize load", function(){
+        if(ticking) return;
+        ticking = true;
+        requestAnimationFrame(colorUpdate);
+    });
+    colorUpdate();
+}
+// [E] 2026-12-16_퍼블1차수정 : 추가

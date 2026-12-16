@@ -42,12 +42,11 @@
 /* header */
 .header {position:fixed; top:0; left:0; z-index:100; width:100%; height:80px; color:var(--font-color-white); mix-blend-mode:difference;}
 .header-wrap {display:flex; align-items:center; justify-content:space-between; height:100%; padding:0 30px;}
-.header .logo {width:74px; height:50px;}
-.header .logo > a {position:relative; width:74px; height:50px;}
-.header .logo img {position:absolute; max-width:none;}
-.header .logo .part1 {left:55.1%; top:54.33%; width:29.77%; height:44.72%;}
-.header .logo .part2 {left:63.27%; top:3.97%; width:11.99%; height:11.37%;}
-.header .logo .part3 {left:0; top:0; width:100%; height:100%;}
+/* [S] 2026-12-16_퍼블1차수정 : 수정 */
+.header .logo {width:145px; height:50px;}
+.header .logo > a,
+.header .logo img {width:100%; height:100%;}
+/* [E] 2026-12-16_퍼블1차수정 : 수정 */
 .gnb {display:flex; align-items:center; justify-content:center; height:80px; padding:14px 20px;}
 .gnb-menu {display:flex; align-items:center; gap:50px;}
 .gnb-menu-item {position:relative; display:flex; align-items:center; justify-content:center; height:31px;}
@@ -62,6 +61,27 @@
 .gnb-depth.on{max-height:300px; padding:20px 30px; visibility:visible; transition-delay:0s;}
 .btn-contact {display:block; flex-shrink:0; text-align:center; padding:12px 26px; border:2px solid var(--color-white); border-radius:100px; color:var(--font-color-white); font-family:var(--font-family-bebas); font-size:1.5rem; letter-spacing:-0.24px; transition:color 0.3s ease, border-color 0.3s ease;}
 .btn-contact:hover {border-color:#646464; color:#646464;}
+/* [S] 2026-12-16_퍼블1차수정 : 추가 */
+/* header type02: mix-blend-mode 없이 기본 검정, 어두운 배경이 헤더에 닿으면 흰색으로 반전 (.on 은 headerColorAction 이 부여) */
+.header.header-type02 {color:var(--font-color-black); mix-blend-mode:normal;}
+.header-type02 .logo img {filter:invert(1); transition:filter 0.3s ease;}
+.header-type02 .gnb-menu-link {color:var(--font-color-black);}
+.header-type02 .btn-contact {border-color:var(--color-black); color:var(--font-color-black);}
+.header-type02.on {color:var(--font-color-white);}
+.header-type02.on .logo img {filter:none;}
+.header-type02.on .gnb-menu-link {color:var(--font-color-white);}
+.header-type02.on .btn-contact {border-color:var(--color-white); color:var(--font-color-white);}
+.header-type02 .gnb-menu-item:hover .gnb-menu-link,
+.header-type02 .gnb-menu-item.on .gnb-menu-link {color:var(--font-color-on-dark-primary);}
+.header-type02 .btn-contact:hover {border-color:var(--font-color-on-dark-primary); color:var(--font-color-on-dark-primary);}
+/* header type02 의 depth 메뉴: 기본 검정, 헤더가 반전(.on)되면 흰 배경 + 검정 글자 */
+.header-type02 + .gnb-depth-area .gnb-depth {transition:max-height 0.5s ease, padding 0.5s ease, visibility 0s linear 0.5s, background-color 0.3s ease;}
+.header-type02 + .gnb-depth-area .gnb-depth.on {transition:max-height 0.5s ease, padding 0.5s ease, visibility 0s linear 0s, background-color 0.3s ease;}
+.header-type02 + .gnb-depth-area .gnb-depth a {transition:color 0.3s ease;}
+.header-type02.on + .gnb-depth-area .gnb-depth {background-color:var(--color-white);}
+.header-type02.on + .gnb-depth-area .gnb-depth a {color:var(--font-color-black);}
+.header-type02.on + .gnb-depth-area .gnb-depth a:hover {color:rgba(0,0,0,0.8);}
+/* [E] 2026-12-16_퍼블1차수정 : 추가 */
 .header-inner {display:flex; align-items:center; gap:24px; height:100%; padding:16px 24px;}
 .header .logo {display:block; flex-shrink:0; line-height:0;}
 .header .logo > a {display:block;}
@@ -143,10 +163,17 @@
 .quick-menu-list {display:flex; flex-direction:column; gap:10px;}
 .quick-menu-link {display:block; width:60px; height:60px; line-height:0;}
 .quick-menu-link img {display:block;}
-.quick-menu-kakao {padding:18px 0 0 18px; border-radius:100px; background-color:var(--color-surface-dark);}
+.quick-menu-kakao {padding:18px 0 0 18px; border-radius:100px; background-color:var(--color-red);} /* 2026-12-16_퍼블1차수정 : 수정 */
 .quick-menu-kakao img {width:25px; height:24.7px;}
-.btn-quick-top {position:fixed; right:30px; bottom:calc(50px + var(--quick-lift, 0px)); z-index:90; display:flex; align-items:center; justify-content:center; padding-left:1px; width:60px; height:60px; border:1px solid var(--color-white); border-radius:100px; background:none; mix-blend-mode:difference;}
-.btn-quick-top img {display:block; flex:none; max-width:none;}
+/* [S] 2026-12-16_퍼블1차수정 : 수정 */
+.quick-menu-insta {padding:17px 0 0 18px; border-radius:100px; background-color:var(--color-red);}
+.quick-menu-insta img {width:25px; height:25px;}
+.btn-quick-top {position:fixed; right:30px; bottom:calc(50px + var(--quick-lift, 0px)); z-index:90; display:flex; align-items:center; justify-content:center; padding-left:1px; width:60px; height:60px; border:1px solid var(--color-black); border-radius:100px; background:none; transition:border-color 0.3s ease;}
+.btn-quick-top img {display:block; flex:none; max-width:none; filter:invert(1); transition:filter 0.3s ease;}
+/* 어두운 배경 위(.on, bgColorReverseAction 이 부여)에서는 흰색 테두리·아이콘 */
+.btn-quick-top.on {border-color:var(--color-white);}
+.btn-quick-top.on img {filter:none;}
+/* [E] 2026-12-16_퍼블1차수정 : 수정 */
 .btn-quick-toggle {display:none;}
 
 /* section */
@@ -226,7 +253,7 @@
 	.header {height:58px;}
 	.header-wrap {padding:0 3.846%;}
 	.header .logo,
-	.header .logo > a {width:50px; height:34px;}
+	.header .logo > a {width:99px; height:34px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 	.gnb,
 	.btn-contact {display:none;}
 	.btn-menu {display:flex; flex-direction:column; justify-content:center; gap:4px; width:24px; height:24px; background:none;}
@@ -234,6 +261,13 @@
 	.btn-menu.on span {mix-blend-mode:difference;}
 	.btn-menu.on span:first-child {transform:translateY(3px) rotate(45deg);}
 	.btn-menu.on span:last-child {transform:translateY(-3px) rotate(-45deg);}
+	/* [S] 2026-12-16_퍼블1차수정 : 추가 */
+	.header-type02 .btn-menu span {background-color:var(--color-black); transition:transform 0.3s ease, background-color 0.3s ease;}
+	.header-type02.on .btn-menu span {background-color:var(--color-white);}
+	/* 모바일 메뉴(흰 배경)가 열려 있으면 배경과 관계없이 검정 */
+	.header-type02:has(.btn-menu.on) .logo img {filter:invert(1);}
+	.header-type02 .btn-menu.on span {background-color:var(--color-black); mix-blend-mode:normal;}
+	/* [E] 2026-12-16_퍼블1차수정 : 추가 */
 	.mo-menu {position:fixed; top:0; left:0; z-index:99; display:flex; flex-direction:column; justify-content:space-between; width:100%; height:100%; height:100dvh; padding:93px 3.846% 35px; overflow-y:auto; background-color:var(--color-white); color:var(--font-color-black); visibility:hidden; opacity:0; transition:opacity 0.3s ease, visibility 0s linear 0.3s;}
 	.mo-menu.on {visibility:visible; opacity:1; transition-delay:0s;}
 	.header:has(.btn-menu.on) {pointer-events:none;}
@@ -281,6 +315,8 @@
 	.quick-menu-link picture {display:block;}
 	.quick-menu-kakao {padding:12px 0 0 12px;}
 	.quick-menu-kakao img {width:22px; height:21.744px;}
+	.quick-menu-insta {padding:12px 0 0 12px;} /* 2026-12-16_퍼블1차수정 : 추가 */
+	.quick-menu-insta img {width:22px; height:22px;} /* 2026-12-16_퍼블1차수정 : 추가 */
 	.btn-quick-top {right:15px; bottom:calc(15px + var(--quick-lift, 0px)); width:45px; height:45px;}
 }
 

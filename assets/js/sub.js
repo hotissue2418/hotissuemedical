@@ -1082,7 +1082,8 @@ function inquiryModalAction(){
         const $item = $link.closest(".inquiry-item");
 
         $opener = $link;
-        $modal.find(".state").text($link.find(".state").text());
+        const $state = $link.find(".state"); // 2026-12-16_퍼블1차수정 : 추가
+        $modal.find(".state").text($state.text()).attr("class", $state.attr("class")); // 상태 색(is-done·is-ing·is-wait)도 같이 옮김 // 2026-12-16_퍼블1차수정 : 수정
         $("#inquiryModalTxt").text($link.find(".inquiry-txt").text());
         $modal.find(".date").text($item.data("date"));
         $modal.find(".writer").text($item.data("writer"));
