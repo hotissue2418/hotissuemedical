@@ -106,26 +106,34 @@
 /* footer */
 .footer {width:100%; background-color:var(--color-black); color:var(--font-color-white);}
 .footer .inner-wide {max-width:1920px; padding:0 150px;}
-.footer-area {display:flex; flex-direction:row; padding:100px 0;}
+.footer-area {display:flex; flex-direction:row; padding:100px 0 62px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .footer-tit {width:50%; white-space:nowrap;}
 .footer-tit .tit {font-family:var(--font-family-bebas); font-size:11.25rem; font-weight:400; letter-spacing:-1.8px; line-height:160px;}
-.footer-tit .copy {padding-top:30px; color:var(--font-color-on-dark-secondary); font-size:1.125rem; letter-spacing:-1px; line-height:20px;}
+/* [S] 2026-12-16_퍼블1차수정 : 수정 */
+.footer-bottom {border-top:1px solid var(--font-color-on-dark-primary);}
+.footer-bottom .inner-wide {display:flex; align-items:center; justify-content:space-between; gap:20px; padding-top:25px; padding-bottom:25px;}
+.footer-bottom .copy {color:var(--font-color-on-dark-secondary); font-size:1.125rem; letter-spacing:-0.05em; line-height:20px;}
+.footer-privacy {display:flex; align-items:center; flex-shrink:0; gap:5px; color:var(--font-color-white); font-size:1.125rem; font-weight:500; letter-spacing:-0.01em; line-height:20px; transition:color 0.3s ease;}
+.footer-privacy img {display:block; width:12px; height:12px; transition:filter 0.3s ease;}
+.footer-privacy:hover {color:#A2A2A2;}
+.footer-privacy:hover img {filter:brightness(0.635);}
+/* [E] 2026-12-16_퍼블1차수정 : 수정 */
 .footer-txt {display:flex; flex-direction:column; width:50%; text-align:left;}
 .footer-download {display:flex; align-self:flex-end; align-items:center; justify-content:center; gap:10px; width:max-content; padding:15px 30px; border:1.5px solid var(--color-white); border-radius:100px; color:var(--font-color-white); font-size:1.25rem; font-weight:500; letter-spacing:-1px; line-height:20px; transition:color 0.3s ease, border-color 0.3s ease;}
 .footer-download:hover {border-color:#A2A2A2; color:#A2A2A2;}
 .footer-download img {display:block; width:20px; height:18px; transition:filter 0.3s ease;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .footer-download:hover img {filter:brightness(0.635);}
-.footer-wrap {display:flex; align-items:flex-end; justify-content:space-between; gap:20px; margin-top:63px;}
+.footer-wrap {display:flex; align-items:flex-end; justify-content:space-between; gap:20px; margin-top:58px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .footer-info {display:flex; flex-direction:column; gap:40px; width:411px;}
-.footer-info-block {display:flex; flex-direction:column; gap:10px;}
-.footer-info .tit {font-family:var(--font-family-bebas); font-size:1.875rem; font-weight:400; letter-spacing:-0.3px; line-height:30px;}
-.footer-info .txt {font-size:1rem; letter-spacing:-0.8px; line-height:30px;}
+.footer-info-block {display:flex; flex-direction:column; gap:25px;} /* 2026-12-16_퍼블1차수정 : 수정 */
+.footer-info .tit {font-family:var(--font-family-bebas); font-size:1.875rem; font-weight:400; letter-spacing:-0.3px; line-height:30px; text-box-trim:trim-both; text-box-edge:cap alphabetic;} /* 2026-12-16_퍼블1차수정 : 수정 */
+.footer-info .txt {font-size:1rem; letter-spacing:-0.8px; line-height:30px; text-box-trim:trim-both; text-box-edge:cap alphabetic;} /* 2026-12-16_퍼블1차수정 : 수정 */
 .footer-info .txt .name {font-size:1.125rem; font-weight:600;}
 .footer-contact {flex-shrink:0; width:200px; color:var(--font-color-white); transition:color 0.3s ease;}
+.footer-contact picture {display:block;} /* 2026-12-16_퍼블1차수정 : 추가 */
 .footer-contact img {display:block; transition:opacity 0.3s ease;}
 .footer-contact:hover {color:rgba(255,255,255,0.7);}
 .footer-contact:hover img {opacity:0.7;}
-.footer-contact .txt {display:block; margin-top:20px; font-size:1.125rem; font-weight:500; letter-spacing:-0.9px; text-align:center;}
 .footer .footer-pc,
 .footer .footer-mo {width:100%; vertical-align:top;}
 .footer .logo {line-height:0;}
@@ -289,22 +297,29 @@
 
 	/* footer */
 	.footer .inner-wide {padding:0 3.846%;}
-	.footer-area {position:relative; flex-direction:column; padding:80px 0;}
+	.footer-area {position:relative; flex-direction:column; padding:80px 0 50px;} /* 2026-12-16_퍼블1차수정 : 수정 */
 	.footer-tit {width:100%;}
 	.footer-tit .tit {font-size:clamp(7.5rem, 20vw, 11.25rem); letter-spacing:-0.01em; line-height:0.9167;}
-	.footer-tit .copy {padding-top:0; margin-top:22px; font-size:0.875rem; letter-spacing:-0.7px;}
+	/* [S] 2026-12-16_퍼블1차수정 : 수정 */
+	/* 하단 바: 모바일 시안(footer_mobile) 기준 — 한 줄, 좁아서 안 들어가면 다음 줄로 */
+	.footer-bottom .inner-wide {flex-wrap:wrap; gap:8px 10px; padding-top:20px; padding-bottom:20px;}
+	.footer-bottom .copy {font-size:0.75rem;}
+	.footer-privacy {gap:3px; font-size:0.75rem; line-height:18px;}
+	.footer-privacy img {width:9px; height:9px;}
+	/* [E] 2026-12-16_퍼블1차수정 : 수정 */
 	.footer-txt,
 	.footer-wrap {display:contents;}
 	.footer-info {width:100%; margin-top:96px;}
 	.footer-info .tit {font-size:1.625rem; letter-spacing:-0.26px;}
 	.footer-info-block {gap:15px;}
+	.footer-info .tit,
+	.footer-info .txt {text-box-trim:none;} /* 2026-12-16_퍼블1차수정 : 추가 */
 	.footer-info .txt {font-size:0.875rem; letter-spacing:-0.8px; line-height:26px;}
 	.footer-info .txt .name {font-size:1rem;}
 	.footer-download {order:2; align-self:flex-start; margin-top:27px; padding:8px 20px; gap:8px; font-size:1rem; letter-spacing:-0.8px;}
 	.footer-download picture {display:block; flex-shrink:0;}
 	.footer-download img {width:15px; height:13px;} /* 2026-12-16_퍼블1차수정 : 추가 */
 	.footer-contact {position:absolute; top:80px; right:1px; width:100px; height:auto; margin-top:0;}
-	.footer-contact .txt {margin-top:15px; font-size:0.75rem; letter-spacing:-0.6px;}
 
 	/* quick menu */
 	.quick-menu {right:15px; bottom:calc(65px + var(--quick-lift, 0px));}
